@@ -1546,6 +1546,20 @@ function Animus() {
                   </div>
                 </>}
               />
+              <TalentoCard
+                titulo="Fuga Autônoma"
+                tags="Animus"
+                prerequisito="Protocolo de Estabilização."
+                descricao="Quando seu núcleo se apaga, as articulações ainda respondem. Um circuito de reserva move seu chassi pelo chão, um impulso de cada vez."
+                efeito={<>
+                  <p>Enquanto estiver Unconscious por ter sido reduzido a 0 Pontos de Vida e ainda estiver com 0 Pontos de Vida, você ignora a penalidade de status de Unconscious à sua CA e aos seus salvamentos de Reflexos.</p>
+                  <p>Nesse estado, você pode usar Stride uma vez no seu turno, após resolver seu teste de recuperação, se houver. Você pode usar esse Stride mesmo estando Prone e permanece Prone durante e após o movimento. A ação mantém o traço Move e não desencadeia reações de criaturas pelo uso de uma ação de movimento nem pela entrada ou saída de um quadrado.</p>
+                  <div className="talento-otimizacao">
+                    <span className="talento-otimizacao-label">Otimização</span>
+                    <p>Após o primeiro Stride concedido por este talento no seu turno, você pode realizar uma ação adicional. Escolha entre usar um segundo Stride nas mesmas condições ou usar Take Cover mesmo estando Unconscious.</p>
+                  </div>
+                </>}
+              />
             </>
           }}
         </TalentosNiveis>
