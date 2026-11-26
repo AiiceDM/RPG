@@ -1540,6 +1540,10 @@ function Animus() {
                   <p><strong>(Reação)</strong> <em>Uma vez por hora, quando você estiver prestes a sofrer dano de um ou mais dos tipos escolhidos.</em></p>
                   <p>Escolha um dos tipos selecionados presentes no dano desencadeador. Reduza o dano desse tipo em um valor igual ao seu nível.</p>
                   <p>Após resolver o dano desencadeador, você ganha resistência ao tipo escolhido igual à metade do seu nível, arredondada para baixo, por 1 minuto.</p>
+                  <div className="talento-otimizacao">
+                    <span className="talento-otimizacao-label">Otimização · Conversão de Energia</span>
+                    <p>Enquanto estiver sob o efeito da resistência concedida por Blindagem Adaptativa, uma vez em cada um dos seus turnos, quando causar dano direto a uma criatura com uma ação ou atividade que tenha apenas essa criatura como alvo, você pode causar dano adicional a ela. O dano adicional é do tipo escolhido na reação e tem valor igual à resistência concedida pelo talento.</p>
+                  </div>
                 </>}
               />
             </>
