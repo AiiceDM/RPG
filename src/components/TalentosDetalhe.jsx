@@ -1529,6 +1529,19 @@ function Animus() {
                   </div>
                 </>}
               />
+            </>,
+            9: <>
+              <TalentoCard
+                titulo="Blindagem Adaptativa"
+                tags="Animus"
+                descricao="As placas do seu chassi se reorganizam ao receber uma descarga de energia conhecida. O revestimento amortece o primeiro impacto e mantém a nova configuração por tempo suficiente para proteger você dos próximos."
+                efeito={<>
+                  <p>Durante suas preparações diárias, escolha três tipos de dano entre ácido, elétrico, fogo, frio, sônico e força.</p>
+                  <p><strong>(Reação)</strong> <em>Uma vez por hora, quando você estiver prestes a sofrer dano de um ou mais dos tipos escolhidos.</em></p>
+                  <p>Escolha um dos tipos selecionados presentes no dano desencadeador. Reduza o dano desse tipo em um valor igual ao seu nível.</p>
+                  <p>Após resolver o dano desencadeador, você ganha resistência ao tipo escolhido igual à metade do seu nível, arredondada para baixo, por 1 minuto.</p>
+                </>}
+              />
             </>
           }}
         </TalentosNiveis>
