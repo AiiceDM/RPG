@@ -1590,6 +1590,22 @@ function Animus() {
                   </div>
                 </>}
               />
+              <TalentoCard
+                titulo="Metamorfose Adaptativa"
+                tags="Animus"
+                descricao="Pelas marcas de desgaste no metal, você reconhece a forma da peça que falta. As juntas do seu chassi se soltam e se rearranjam. Um dedo se torna a chave de um ferrolho. Parte de um braço se torna o eixo de uma comporta. Quando a máquina volta a funcionar, você sente no próprio corpo o vazio da peça que deixou para trás."
+                efeito={<>
+                  <p>Você pode desprender uma parte do seu chassi e moldá-la para reproduzir a forma e a função mecânica de um componente físico. A peça moldada deve ser <strong>pelo menos uma categoria de tamanho menor que você</strong>. A metamorfose é inviável se a função pretendida depender de uma propriedade mágica da peça, como o poder de uma runa arcana ou o encantamento de uma chave. Você pode ter apenas uma peça desprendida por este talento de cada vez.</p>
+                  <p><strong>Análise Prévia.</strong> Passe 1 minuto examinando o encaixe que a peça ocupará, a peça original ou um molde fiel. Para reproduzir uma chave, você precisa examinar a original ou um molde fiel dela. Você pode <strong>manter apenas um objeto analisado por vez</strong>. A análise pode ser reutilizada para reproduzir a mesma forma, e concluir uma nova análise substitui a anterior. Antes de você desprender a peça, o Mestre informa se há matéria suficiente no chassi, se a transformação é viável e qual valor de Drained, de 1 a 3, ela exige, conforme a complexidade da peça e o esforço que ela precisa suportar.</p>
+                  <p><strong>Moldagem</strong> (2 ações) <code>[Manipulate]</code>. Desprenda uma parte do seu chassi, molde-a na forma analisada e receba o Drained determinado pelo Mestre. Você ou outra criatura pode encaixar e usar a peça. Ela mantém a forma moldada por até 10 minutos ou até ser reencaixada no seu chassi. Ao fim da transformação, a peça volta à forma original onde estiver.</p>
+                  <p><strong>Recomposição.</strong> Com a peça recuperada em mãos, você pode gastar 1 ação com o traço Manipulate para reencaixá-la e encerrar o Drained causado por este talento. Se a peça continuar faltando nas suas próximas preparações diárias, seu chassi a reconstrói e a condição termina. O Drained deste talento só termina por reencaixe ou reconstrução, e seu valor não pode ser reduzido por outros meios.</p>
+                  <div className="talento-otimizacao">
+                    <span className="talento-otimizacao-label">Otimização</span>
+                    <p>A Moldagem passa a custar <strong>1 ação</strong>, e a peça pode manter a forma moldada por <strong>até 1 hora</strong>.</p>
+                    <p>Se a peça que falta no seu chassi estiver na sua linha de visão e a até <strong>18 metros (60 pés)</strong>, você pode gastar 1 ação com o traço Manipulate para atraí-la de volta. Para isso, a peça deve ter um trajeto livre até você após reassumir a forma original. Ela volta à forma original, percorre o trajeto e se reencaixa no seu chassi, encerrando o Drained causado por este talento.</p>
+                  </div>
+                </>}
+              />
             </>
           }}
         </TalentosNiveis>
