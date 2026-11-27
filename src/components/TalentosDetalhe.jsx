@@ -1621,6 +1621,15 @@ function Animus() {
                   </div>
                 </>}
               />
+              <TalentoCard
+                titulo="Atualização Avançada"
+                tags="Animus"
+                descricao="Você desmonta os módulos mais complexos do seu chassi e refaz suas conexões. Quando volta a montá-los, funções que antes estavam fora do seu alcance passam a fazer parte de você."
+                efeito={<>
+                  <p>Escolha 2 talentos de ancestralidade Animus de <strong>5º nível</strong> que você possua. Você recebe permanentemente a Otimização de cada um deles.</p>
+                  <p>Você pode deixar uma das escolhas em aberto e defini-la mais tarde, durante quaisquer preparações diárias. Uma Otimização já instalada não pode ser trocada depois. Você pode selecionar este talento mais de uma vez, escolhendo talentos diferentes a cada vez.</p>
+                </>}
+              />
             </>
           }}
         </TalentosNiveis>
