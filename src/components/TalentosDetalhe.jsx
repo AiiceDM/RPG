@@ -1799,6 +1799,21 @@ function Animus() {
                 </div>
               </>}
             />
+            <TalentoCard
+              titulo="Vestígios Arcanos"
+              tags="Animus · Metódica"
+              prerequisito="Essência Metódica."
+              descricao="Quando uma magia termina, quase todo mundo só enxerga o que ela fez. Você enxerga o que ela deixou: uma distorção no ar, um brilho preso às fibras de um tecido, uma ordem que a matéria ainda não esqueceu. Às vezes, esse fragmento basta para reconstruir a fórmula inteira."
+              efeito={<>
+                <p>Passe <strong>10 minutos</strong> examinando um local ou objeto que tenha sido afetado por uma magia nas últimas <strong>24 horas</strong>. Você não precisa ter presenciado a conjuração. Faça um teste de <em>Recall Knowledge</em> com a perícia apropriada à tradição da magia, contra a CD padrão do Rank dela. Em um sucesso, você identifica a magia, o Rank em que foi conjurada e há quanto tempo ela deixou o vestígio. Você só pode tentar analisar o mesmo vestígio uma vez.</p>
+                <p><strong>Reprodução.</strong> Uma vez por dia, ao identificar uma magia dessa forma, você pode armazená-la se o Rank em que foi conjurada for igual ou inferior à <strong>metade do seu nível</strong>. Você pode conjurá-la <strong>uma vez antes das suas próximas preparações diárias</strong>, no Rank original, gastando as ações normais da magia e usando a CD e o modificador de ataque de magia do seu Algoritmo de Mimetismo.</p>
+                <p>Analisar outros vestígios não apaga a magia armazenada. Você pode analisar vestígios das suas próprias magias, mas não pode armazená-las com este talento. A reprodução não conta como uma magia armazenada pelo Algoritmo de Mimetismo para efeitos de outros talentos.</p>
+                <div className="talento-otimizacao">
+                  <span className="talento-otimizacao-label">Otimização</span>
+                  <p>Ao conjurar a magia armazenada, você pode elevá-la (<em>Heightened</em>) a um Rank igual à <strong>metade do seu nível</strong>. Isso não altera o limite de Rank para armazenar uma magia.</p>
+                </div>
+              </>}
+            />
           </>
         }}
       />
