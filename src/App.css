@@ -2136,6 +2136,10 @@ body {
   font-size: 0.9rem;
 }
 
+.talento-tabela-rolagem {
+  overflow-x: auto;
+}
+
 /* ── OTIMIZAÇÃO (Animus) ────────────────────────────────────── */
 .talento-otimizacao {
   background: rgba(62,74,80,0.16);

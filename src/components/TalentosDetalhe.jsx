@@ -1767,6 +1767,38 @@ function Animus() {
                 </div>
               </>}
             />
+          </>,
+          9: <>
+            <TalentoCard
+              titulo="Geometria Arcana"
+              tags="Animus · Metódica"
+              prerequisito="Essência Metódica e capacidade de conjurar magias por meio de espaços de magia."
+              descricao="Você enxerga a geometria de uma magia antes que ela tome forma. Seu núcleo recalcula a trajetória da energia no instante da conjuração: um raio se abre em leque, uma explosão se estreita num feixe e uma onda de energia se fecha ao seu redor."
+              efeito={<>
+                <p><strong>Geometria Arcana</strong> (1 ação) <code>[Spellshape]</code></p>
+                <p>Se sua próxima ação for conjurar uma magia instantânea cuja área seja uma linha, um cone, uma explosão ou uma emanação, você pode remodelar essa área em uma <strong>linha, cone ou emanação</strong>, desde que a nova forma seja diferente da original. Uma explosão pode ser remodelada, mas nunca pode ser a forma resultante.</p>
+                <div className="talento-tabela-rolagem" role="region" aria-label="Conversões de área da Geometria Arcana" tabIndex={0}>
+                  <table>
+                    <thead>
+                      <tr><th scope="col">Área original</th><th scope="col">Nova linha</th><th scope="col">Novo cone</th><th scope="col">Nova emanação</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td><strong>Linha de comprimento X</strong></td><td>Não se aplica</td><td>X ÷ 2</td><td>Raio X ÷ 4</td></tr>
+                      <tr><td><strong>Cone de comprimento X</strong></td><td>X × 2</td><td>Não se aplica</td><td>Raio X ÷ 2</td></tr>
+                      <tr><td><strong>Explosão de raio X</strong></td><td>X × 4</td><td>X × 2</td><td>Raio X</td></tr>
+                      <tr><td><strong>Emanação de raio X</strong></td><td>X × 4</td><td>X × 2</td><td>Não se aplica</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p>Arredonde a medida resultante para baixo até o múltiplo de 5 pés mais próximo. A nova área tem um máximo de <strong>60 pés de comprimento</strong> para uma linha, <strong>30 pés de comprimento</strong> para um cone ou <strong>15 pés de raio</strong> para uma emanação.</p>
+                <p>A nova área se origina no seu espaço, independentemente do alcance original da magia. Os demais efeitos da magia não mudam, incluindo o dano, o teste de resistência e quais tipos de criatura ela pode afetar.</p>
+                <div className="talento-otimizacao">
+                  <span className="talento-otimizacao-label">Otimização</span>
+                  <p>Depois de converter a área e aplicar o limite normal, aumente o comprimento da nova linha em <strong>20 pés</strong>, o comprimento do novo cone em <strong>10 pés</strong> ou o raio da nova emanação em <strong>5 pés</strong>. Essa ampliação faz parte da mesma ação.</p>
+                  <p>Além disso, <strong>uma vez por hora</strong>, você pode usar Geometria Arcana como <strong>ação livre</strong> em vez de gastar 1 ação. Ela mantém o traço Spellshape e deve ser usada imediatamente antes de conjurar a magia.</p>
+                </div>
+              </>}
+            />
           </>
         }}
       />
