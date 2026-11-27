@@ -1576,6 +1576,20 @@ function Animus() {
                   </div>
                 </>}
               />
+              <TalentoCard
+                titulo="Protocolo de Continuidade"
+                tags="Animus"
+                descricao="Quando um circuito falha, seu núcleo transfere suas funções para componentes de reserva. O ajuste mantém o corpo e a mente em operação sob pressão."
+                efeito={<>
+                  <p><strong>(Reação)</strong> <em>Quando um efeito estiver prestes a aplicar Clumsy, Enfeebled ou Stupefied a você.</em></p>
+                  <p>Escolha uma dessas condições que o efeito aplicaria e reduza o valor dela em 1 para essa aplicação. Se o valor chegar a 0, você evita essa aplicação da condição.</p>
+                  <p>Depois de usar esta reação, você deve gastar 1 ação com o traço Manipulate para recalibrar seu chassi antes de poder usá-la novamente.</p>
+                  <div className="talento-otimizacao">
+                    <span className="talento-otimizacao-label">Otimização</span>
+                    <p>Quando você usar Protocolo de Continuidade para reduzir uma condição imposta por uma criatura inimiga ou por um perigo, recupere Pontos de Vida iguais à metade do seu nível. Você também recebe essa cura se a redução impedir a aplicação da condição.</p>
+                  </div>
+                </>}
+              />
             </>
           }}
         </TalentosNiveis>
