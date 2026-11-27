@@ -1533,6 +1533,7 @@ function Animus() {
             9: <>
               <TalentoCard
                 titulo="Blindagem Adaptativa"
+                img="https://i.imgur.com/gEgOhsd.jpeg"
                 tags="Animus"
                 descricao="As placas do seu chassi se reorganizam ao receber uma descarga de energia conhecida. O revestimento amortece o primeiro impacto e mantém a nova configuração por tempo suficiente para proteger você dos próximos."
                 efeito={<>
@@ -1548,6 +1549,7 @@ function Animus() {
               />
               <TalentoCard
                 titulo="Fuga Autônoma"
+                img="https://i.imgur.com/48WnqaS.jpeg"
                 tags="Animus"
                 prerequisito="Protocolo de Estabilização."
                 descricao="Quando seu núcleo se apaga, as articulações ainda respondem. Um circuito de reserva move seu chassi pelo chão, um impulso de cada vez."
@@ -1562,6 +1564,7 @@ function Animus() {
               />
               <TalentoCard
                 titulo="Compartimento Ressonante"
+                img="https://i.imgur.com/Q0D1EsT.jpeg"
                 tags="Animus"
                 prerequisito="Compartimento de Estoque."
                 descricao="Seus circuitos conduzem a energia de itens mágicos pelo chassi. Você pode acelerar uma ativação ou alimentar de novo uma fórmula que já se esgotou."
@@ -1578,6 +1581,7 @@ function Animus() {
               />
               <TalentoCard
                 titulo="Protocolo de Continuidade"
+                img="https://i.imgur.com/lKoxoTV.jpeg"
                 tags="Animus"
                 descricao="Quando um circuito falha, seu núcleo transfere suas funções para componentes de reserva. O ajuste mantém o corpo e a mente em operação sob pressão."
                 efeito={<>
@@ -1592,6 +1596,7 @@ function Animus() {
               />
               <TalentoCard
                 titulo="Metamorfose Adaptativa"
+                img="https://i.imgur.com/T0Hm9mH.jpeg"
                 tags="Animus"
                 descricao="Pelas marcas de desgaste no metal, você reconhece a forma da peça que falta. As juntas do seu chassi se soltam e se rearranjam. Um dedo se torna a chave de um ferrolho. Parte de um braço se torna o eixo de uma comporta. Quando a máquina volta a funcionar, você sente no próprio corpo o vazio da peça que deixou para trás."
                 efeito={<>
@@ -1608,6 +1613,7 @@ function Animus() {
               />
               <TalentoCard
                 titulo="Centelha Errante"
+                img="https://i.imgur.com/Q7pmNQZ.jpeg"
                 tags="Animus"
                 descricao="Você recolhe a Centelha do seu chassi e a faz despertar num corpo vazio. Os dedos de uma armadura esquecida voltam a se mover, e por um instante você vê o mundo do lugar onde ela passou anos imóvel."
                 efeito={<>
@@ -1625,6 +1631,7 @@ function Animus() {
               />
               <TalentoCard
                 titulo="Atualização Avançada"
+                img="https://i.imgur.com/FoSL9i4.jpeg"
                 tags="Animus"
                 descricao="Você desmonta os módulos mais complexos do seu chassi e refaz suas conexões. Quando volta a montá-los, funções que antes estavam fora do seu alcance passam a fazer parte de você."
                 efeito={<>
@@ -1771,6 +1778,7 @@ function Animus() {
           9: <>
             <TalentoCard
               titulo="Geometria Arcana"
+              img="https://i.imgur.com/Crs2QRh.jpeg"
               tags="Animus · Metódica"
               prerequisito="Essência Metódica e capacidade de conjurar magias por meio de espaços de magia."
               descricao="Você enxerga a geometria de uma magia antes que ela tome forma. Seu núcleo recalcula a trajetória da energia no instante da conjuração: um raio se abre em leque, uma explosão se estreita num feixe e uma onda de energia se fecha ao seu redor."
@@ -1801,6 +1809,7 @@ function Animus() {
             />
             <TalentoCard
               titulo="Vestígios Arcanos"
+              img="https://i.imgur.com/t0vnqSa.jpeg"
               tags="Animus · Metódica"
               prerequisito="Essência Metódica."
               descricao="Quando uma magia termina, quase todo mundo só enxerga o que ela fez. Você enxerga o que ela deixou: uma distorção no ar, um brilho preso às fibras de um tecido, uma ordem que a matéria ainda não esqueceu. Às vezes, esse fragmento basta para reconstruir a fórmula inteira."
