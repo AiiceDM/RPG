@@ -1560,6 +1560,22 @@ function Animus() {
                   </div>
                 </>}
               />
+              <TalentoCard
+                titulo="Compartimento Ressonante"
+                tags="Animus"
+                prerequisito="Compartimento de Estoque."
+                descricao="Seus circuitos conduzem a energia de itens mágicos pelo chassi. Você pode acelerar uma ativação ou alimentar de novo uma fórmula que já se esgotou."
+                efeito={<>
+                  <p>Você ganha as duas habilidades abaixo. Cada uma pode ser usada <strong>uma vez por dia</strong>, e você só pode aplicar <strong>uma delas por ativação</strong>.</p>
+                  <p>Para usar qualquer uma dessas habilidades, o item mágico deve ser de nível igual ou inferior ao seu e estar guardado no Compartimento de Estoque ou em suas mãos. Se usar uma dessas habilidades em um item guardado, você pode ativá-lo diretamente do compartimento, sem precisar sacá-lo ou segurá-lo. Você deve cumprir os demais requisitos da ativação.</p>
+                  <p><strong>Ativação Rápida.</strong> Durante seu turno, ative o item usando uma ativação que normalmente custe de 1 a 3 ações. Reduza o custo em 1 ação, até o mínimo de 1 ação, e remova o traço Manipulate se a ativação o possuir.</p>
+                  <p><strong>Reativação.</strong> Use uma vez adicional uma ativação do item com frequência de uma vez por dia cujo uso já tenha sido gasto naquele dia. Pague os custos normais e aplique os traços habituais da ativação. Se o item for uma varinha, sua sobrecarga diária deve estar disponível. A Reativação consome essa sobrecarga e dispensa o teste de sobrecarga.</p>
+                  <div className="talento-otimizacao">
+                    <span className="talento-otimizacao-label">Otimização</span>
+                    <p>Uma vez por dia, você pode aplicar Ativação Rápida e Reativação à mesma ativação. Você deve cumprir os requisitos de ambas as habilidades. A combinação tem seu próprio uso diário, sem gastar os usos individuais, e pode ser usada mesmo que eles já estejam gastos.</p>
+                  </div>
+                </>}
+              />
             </>
           }}
         </TalentosNiveis>
