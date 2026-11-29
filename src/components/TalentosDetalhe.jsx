@@ -2489,9 +2489,9 @@ function Drakan() {
                 img="https://i.imgur.com/BzelJAo.jpeg"
                 tags="Drakan · Movimento"
                 prerequisito="Especialista em Atletismo."
-                descricao="Você toma impulso, baixa o ombro e joga todo o peso do corpo contra o alvo."
+                descricao="Você toma impulso e põe todo o peso do corpo no impacto."
                 efeito={<>
-                  <p><strong>2 ações.</strong> Uma vez por hora, faça dois <em>Strides</em>. Ao terminar o movimento, você pode fazer um <em>Strike</em> desarmado corpo a corpo contra uma criatura, um objeto ou uma estrutura ao seu alcance. Você só pode alvejar objetos que estejam livres, sem que nenhuma criatura os vista, empunhe ou carregue. Contra um objeto ou uma estrutura imóvel sem CA, role o dano de um acerto normal.</p>
+                  <p><strong>2 ações.</strong> Uma vez por hora, faça dois <em>Strides</em>. Ao terminar o movimento, você pode fazer um <em>Strike</em> corpo a corpo contra uma criatura, um objeto ou uma estrutura ao seu alcance. Use um ataque desarmado ou uma arma que cause dano base de Concussão nesse golpe. Você só pode alvejar objetos que estejam livres, sem que nenhuma criatura os vista, empunhe ou carregue. Contra um objeto ou uma estrutura imóvel sem CA, role o dano de um acerto normal.</p>
                   <p>Em um acerto, o golpe causa <strong>dano adicional de Concussão</strong> conforme seu nível e o alvo.</p>
                   <div className="talento-tabela-rolagem" role="region" aria-label="Dano adicional de Demolidor" tabIndex={0}>
                     <table>
