@@ -2470,6 +2470,125 @@ function Drakan() {
                   <p>As magias de cada Culto são reveladas ao personagem durante o jogo, conforme seu envolvimento com a organização se aprofunda.</p>
                 </>}
               />
+            </>,
+            9: <>
+              <TalentoCard
+                titulo="Escudo de Asas"
+                img="https://i.imgur.com/8M7Tu7c.jpeg"
+                tags="Drakan · Defesa"
+                prerequisito="Voo Rascunhado"
+                descricao="O mesmo movimento que abre suas asas para o voo permite recolhê-las num instante para proteger o rosto e o peito."
+                efeito={<>
+                  <p>Ao concluir o voo de 1 ação de <strong>Voo Rascunhado</strong> ou a <strong>Rajada de Asas</strong>, você pode usar a reação abaixo até o início do seu próximo turno.</p>
+                  <p><strong>Escudo de Asas (Reação)</strong><br /><em>Gatilho:</em> Você é alvo de um ataque contra sua CA ou está prestes a fazer um salvamento de Reflexos.</p>
+                  <p>Antes da rolagem, você recebe <strong>+2 de circunstância na CA contra o ataque</strong> ou <strong>+2 de circunstância no salvamento de Reflexos</strong> que acionou a reação. Se você habilitou esta reação com <strong>Rajada de Asas</strong>, o bônus aumenta para <strong>+3</strong>.</p>
+                </>}
+              />
+              <TalentoCard
+                titulo="Demolidor"
+                img="https://i.imgur.com/BzelJAo.jpeg"
+                tags="Drakan · Movimento"
+                prerequisito="Especialista em Atletismo."
+                descricao="Você toma impulso, baixa o ombro e joga todo o peso do corpo contra o alvo."
+                efeito={<>
+                  <p><strong>2 ações.</strong> Uma vez por hora, faça dois <em>Strides</em>. Ao terminar o movimento, você pode fazer um <em>Strike</em> desarmado corpo a corpo contra uma criatura, um objeto ou uma estrutura ao seu alcance. Você só pode alvejar objetos que estejam livres, sem que nenhuma criatura os vista, empunhe ou carregue. Contra um objeto ou uma estrutura imóvel sem CA, role o dano de um acerto normal.</p>
+                  <p>Em um acerto, o golpe causa <strong>dano adicional de Concussão</strong> conforme seu nível e o alvo.</p>
+                  <div className="talento-tabela-rolagem" role="region" aria-label="Dano adicional de Demolidor" tabIndex={0}>
+                    <table>
+                      <thead>
+                        <tr><th scope="col">Nível</th><th scope="col">Outras criaturas</th><th scope="col">Constructos, objetos e estruturas</th></tr>
+                      </thead>
+                      <tbody>
+                        <tr><th scope="row">9º a 12º</th><td>+1d6</td><td>+3d6</td></tr>
+                        <tr><th scope="row">13º a 16º</th><td>+2d6</td><td>+6d6</td></tr>
+                        <tr><th scope="row">17º em diante</th><td>+3d6</td><td>+9d6</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <p>Ao calcular o dano desse golpe contra um <strong>objeto ou estrutura</strong>, reduza a Dureza do alvo em um valor igual ao seu nível, até o mínimo de 0. A redução vale apenas para esse impacto.</p>
+                </>}
+              />
+              <TalentoCard
+                titulo="Devorador de Elementos"
+                img="https://i.imgur.com/TNaDMre.jpeg"
+                tags="Drakan · Defesa"
+                prerequisito="Inalar Elemento"
+                descricao="Você prende no peito um elemento que seu corpo nunca produziu. Suas escamas se ajustam à energia retida, e você pode devolvê-la numa baforada."
+                efeito={<>
+                  <p>Você ganha o seguinte uso alternativo de <strong>Inalar Elemento</strong>.</p>
+                  <p>
+                    <strong>Devorador de Elementos (Reação)</strong><br />
+                    <em>Frequência:</em> Uma vez por dia, com um uso separado de <strong>Inalar Elemento</strong>, recuperado nas suas preparações diárias.<br />
+                    <em>Gatilho:</em> Você está prestes a sofrer dano de <strong>Ácido, Elétrico, Fogo, Frio, Sônico ou Veneno</strong> de um tipo diferente do Elemento da sua herança. Deve restar pelo menos <strong>1 ponto de dano desse tipo</strong> após aplicar suas imunidades, fraquezas e resistências.
+                  </p>
+                  <p>Escolha um único tipo de dano que satisfaça o gatilho. Reduza o dano desse tipo em um valor igual ao seu nível, até o mínimo de 0.</p>
+                  <p>Após resolver o dano, você ganha <strong>resistência ao tipo inalado igual à metade do seu nível</strong>, arredondada para baixo, por <strong>1 minuto</strong>. Durante esse minuto, você pode usar <strong>Baforada Devorada</strong> uma vez. Você recebe ambos os benefícios mesmo que a reação reduza o dano do tipo escolhido a 0.</p>
+                  <p>Apenas o uso normal de <strong>Inalar Elemento</strong> aciona as recargas vinculadas à reação, incluindo a da <strong>Arma de Sopro</strong>.</p>
+                  <p><strong>Baforada Devorada (2 ações)</strong></p>
+                  <p>Você exala o elemento inalado em um <strong>cone de 4,5 metros (15 pés)</strong> ou em uma <strong>linha de 9 metros (30 pés)</strong>, à sua escolha. A baforada causa dano do <strong>tipo inalado</strong> e usa os <strong>dados de dano da versão base da sua Arma de Sopro</strong>. No nível 9, são <strong>6d6</strong>.</p>
+                  <p>Cada criatura na área faz um <strong>salvamento básico</strong> contra sua CD de Classe. Use <strong>Reflexos</strong> para Ácido, Elétrico ou Fogo e <strong>Fortitude</strong> para Frio, Sônico ou Veneno.</p>
+                  <p>A <strong>Baforada Devorada</strong> tem uso próprio. Os aprimoramentos e as Singularidades da herança continuam vinculados à <strong>Arma de Sopro</strong>.</p>
+                </>}
+              />
+              <TalentoCard
+                titulo="Sopro do Primeiro Medo"
+                img="https://i.imgur.com/ytTuWiD.jpeg"
+                tags="Drakan · Sopro"
+                prerequisito="Hálito Elemental"
+                descricao="Seu sopro começa com um bramido grave. Por um instante, quem está no seu caminho sente o impulso de recuar diante de um dragão."
+                efeito={<>
+                  <p>Ao usar sua <strong>Arma de Sopro</strong> para causar dano em cone ou linha, você pode escolher rolar <strong>dois dados de dano a menos</strong>. Faça essa escolha antes de as criaturas na área rolarem seus salvamentos. Além do dano normal do salvamento:</p>
+                  <ul>
+                    <li><strong>Falha:</strong> A criatura fica <strong>Frightened 1</strong>.</li>
+                    <li><strong>Falha crítica:</strong> A criatura fica <strong>Frightened 2</strong>.</li>
+                  </ul>
+                  <p>A aplicação de <strong>Frightened</strong> tem os traços <strong>Medo, Emoção e Mental</strong>. A atividade gasta o uso da Arma de Sopro normalmente.</p>
+                </>}
+              />
+              <TalentoCard
+                titulo="Instinto de Predador"
+                img="https://i.imgur.com/1zpi9eK.jpeg"
+                tags="Drakan · Movimento"
+                descricao="Seu corpo se põe em movimento assim que você percebe a ameaça, antes que a luta comece de fato."
+                efeito={<p><strong>Ação livre.</strong> Uma vez por hora, depois de definida a iniciativa e <strong>antes do primeiro turno do combate</strong>, você pode fazer um <strong>Stride</strong>, desde que já esteja ciente da presença de pelo menos um inimigo no encontro. O combate então segue a ordem normal de iniciativa.</p>}
+              />
+              <TalentoCard
+                titulo="Cauda de Apoio"
+                img="https://i.imgur.com/ghXKWFY.jpeg"
+                tags="Drakan · Movimento"
+                descricao="Você passa a cauda por trás de um aliado e, com um puxão curto, o guia para fora da linha de ataque ou para o flanco de um inimigo."
+                efeito={<p><strong>1 ação</strong> <code>[Flourish]</code>. Escolha um aliado voluntário adjacente. <strong>Você e o aliado podem dar um Passo (<em>Step</em>) cada</strong> como parte desta ação. Cada um escolhe o próprio destino.</p>}
+              />
+              <TalentoCard
+                titulo="Ascensão Dracônica"
+                img="https://i.imgur.com/TzCy7uc.jpeg"
+                tags="Drakan · Transformação"
+                descricao="O primeiro estalo vem da coluna. Suas mãos encontram o chão, e o metal se dobra entre as escamas. Quando você ergue a cabeça, seus companheiros precisam olhar mais alto para encarar você."
+                efeito={<>
+                  <p><strong>3 ações</strong> <code>[Polymorph]</code>. Uma vez por dia, você assume sua forma de dragão por <strong>1 minuto</strong>. Seu tamanho aumenta em uma categoria, desde que haja espaço para crescer, e você ganha o <strong>traço Dragão</strong> enquanto estiver nessa forma. Seu equipamento se funde ao corpo e retorna quando a transformação termina. Você pode falar e conjurar magias que dispensem itens empunhados.</p>
+                  <p><strong>Armas Naturais.</strong> Suas armas naturais da <strong>Fisiologia Dracônica</strong> ganham <strong>1,5 metro (5 pés) de alcance</strong>. Aumente em um passo o dado de dano de cada uma, incluindo os dados já aprimorados por <strong>Arsenal Dracônico</strong>, até d12. Nas versões básicas, as <strong>garras passam a d6</strong>, a <strong>mordida a d10</strong> e a <strong>cauda a d8</strong>.</p>
+                  <p><strong>Armas Absorvidas.</strong> Ao se transformar, você pode vincular cada arma natural da <strong>Fisiologia Dracônica</strong> que possua a uma arma corpo a corpo diferente que esteja carregando, inclusive embainhada. Os vínculos duram até o fim da transformação. Cada <em>Strike</em> usa o <strong>dado base aprimorado, o tipo de dano físico e os traços da própria arma natural</strong>, e recebe as <strong>runas compatíveis e os poderes mágicos</strong> da arma vinculada. O dano adicional do item é somado ao golpe no tipo indicado pelo efeito. Você pode ativar os poderes da arma absorvida pela arma natural vinculada, que satisfaz o requisito de empunhar o item. Use os <strong>custos, a CD, os demais requisitos e os usos restantes</strong> do poder original. As <strong>Handwraps of Mighty Blows</strong> beneficiam as armas naturais sem vínculo.</p>
+                  <p><strong>Armadura Absorvida.</strong> Se estiver vestindo armadura, suas escamas incorporam a proteção e as propriedades constantes dela. Calcule sua CA usando os bônus, os limites e a proficiência dessa armadura.</p>
+                  <p><strong>Escudo Absorvido.</strong> Se estiver empunhando um escudo, ele se torna uma placa móvel do seu corpo. Você pode <strong>Erguer um Escudo</strong> com essa placa e, se possuir <strong>Shield Block</strong>, usar a Dureza e os PV do escudo absorvido normalmente.</p>
+                  <p><strong>Escamas Resilientes.</strong> Se você usar <strong>Escamas Resilientes</strong> como proteção para calcular sua CA, recebe <strong>+1 de circunstância na CA e nos testes de salvamento</strong>. Sua resistência ao Elemento da sua herança passa a ser <strong>igual ao seu nível</strong>.</p>
+                  <p><strong>Voo Rascunhado.</strong> Se possuir esse talento, use uma <strong>Velocidade de Voo de 12 metros (40 pés)</strong> nos movimentos que ele concede, ou sua própria Velocidade de Voo, se for maior. Aplique os bônus de <strong>Rajada de Asas</strong> normalmente. Você também ganha <strong>um uso adicional de Rajada de Asas</strong>, disponível até o fim da transformação.</p>
+                  <p><strong>Arma de Sopro.</strong> Na primeira vez que usar sua <strong>Arma de Sopro</strong> em cone ou linha durante a transformação, a área passa a ser um <strong>cone de 9 metros (30 pés)</strong> ou uma <strong>linha de 18 metros (60 pés)</strong>. Os dados base dessa baforada passam a ser <strong>d10</strong>, mantendo a quantidade de dados. Você gasta o uso normalmente. Os dados d10 valem apenas para essa baforada.</p>
+                  <p><strong>Desgaste.</strong> Quando a transformação termina, você fica <strong>Drained 1</strong> até suas próximas preparações diárias. Um efeito capaz de remover a condição pode encerrar esse desgaste antes. Se for reduzido a <strong>0 Pontos de Vida</strong> durante a transformação, ela termina imediatamente. Se você recuperar a consciência no mesmo combate após essa queda, fica <strong>Stunned 2</strong>.</p>
+                </>}
+              />
+              <TalentoCard
+                titulo="Adepto do Culto do Dragão"
+                tags="Drakan · Raro"
+                descricao="Há conhecimentos que não se encontram em livros, nem se herdam pelo sangue. Eles são transmitidos em rituais fechados, por aqueles que escolheram servir ao Dragão não por linhagem, mas por devoção. Você deu o primeiro passo nesse caminho."
+                img="https://i.imgur.com/bIJJkk8.png"
+                raro
+                efeito={<>
+                  <p><em>Pré-requisito: O personagem deve fazer parte de um Culto de adoração ao Dragão de sua Herança Dracônica. Este talento só pode ser selecionado com permissão explícita do Mestre.</em></p>
+                  <p>Você aprende a segunda magia do Culto do Dragão ao qual você descende. Esta magia pode ser conjurada como <strong>magia inata</strong> uma vez por dia, usando sua CD de Classe.</p>
+                  <p>As magias do Culto são poderosas além do que o corpo e a mente de um Drakan foram moldados para suportar. Cada uso cobra um <strong>preço</strong>, definido pelo Mestre de acordo com a natureza do Dragão cultuado e as circunstâncias da conjuração.</p>
+                  <p>As magias de cada Culto são reveladas ao personagem durante o jogo, conforme seu envolvimento com a organização se aprofunda.</p>
+                </>}
+              />
             </>
           }}
         </TalentosNiveis>
@@ -2570,6 +2689,24 @@ function Drakan() {
               <p>A desinformação deve ser definida antes de iniciar a atividade e não pode abranger mais de um tópico. O Mestre pode exigir testes de <strong>Enganação</strong> contra a CD de Percepção dos alvos para determinar se a desinformação é absorvida ou detectada. Uma criatura que detecte ou seja submetida a esta habilidade fica <strong>permanentemente imune</strong> a ela.</p>
               <p><strong>Missão de Energia:</strong> Na primeira vez em cada período de Downtime que você utilizar Realidade Distorcida para espalhar uma desinformação relevante para a trama, você recupera <strong>1 ponto de Energia</strong>.</p>
             </>}
+          />
+        </>,
+        9: <>
+          <TalentoCard
+            titulo="Arco da Tempestade"
+            img="https://i.imgur.com/bEof9Xz.jpeg"
+            tags="Drakan · A Tempestade · Elétrico"
+            prerequisito="Domínio do Arco"
+            descricao="Você sustenta a descarga por mais um instante. O arco alcança alvos mais distantes e chega a cada um com força suficiente para fazer o chão estalar."
+            efeito={<p>Ao conjurar <em>Electric Arc</em>, você pode gastar <strong>1 ação adicional</strong>, para um total de <strong>3 ações</strong>. Nessa conjuração, escolha <strong>até três criaturas</strong> a até <strong>18 metros (60 pés)</strong> de você e use <strong>d6 no lugar de todos os d4 de dano</strong> da magia. Cada alvo faz seu próprio <strong>salvamento básico de Reflexos</strong>.</p>}
+          />
+          <TalentoCard
+            titulo="Passo entre Relâmpagos"
+            img="https://i.imgur.com/WbkE7NW.jpeg"
+            tags="Drakan · A Tempestade · Elétrico"
+            prerequisito="Punição Trovejante"
+            descricao="O chão ainda guarda a carga do seu raio. Você se desfaz num clarão e reaparece onde ele caiu."
+            efeito={<p><strong>1 ação</strong> <code>[Flourish] [Teleportation]</code>. Escolha um espaço <strong>visível e desocupado</strong>, a até <strong>18 metros (60 pés)</strong> de você, que ainda esteja carregado pela sua <strong>Punição Trovejante</strong>. Você se teletransporta para esse espaço e consome a carga do destino. Apenas esse espaço deixa de ser <strong>Hazardous Terrain</strong> e de servir como ponto para <strong>Eco da Punição</strong>.</p>}
           />
         </>
       }}
@@ -2741,6 +2878,36 @@ function Drakan() {
               <p>Este talento possui dois usos distintos, cada um com frequência de <strong>uma vez por dia</strong>:</p>
               <p><strong>Sentido Sísmico</strong> (2 Ações) — Você pressiona as mãos contra o solo e sintoniza sua percepção com as vibrações da terra. Por <strong>1 hora</strong>, você ganha <strong>Tremorsense Impreciso</strong> de <strong>9 metros (30 pés)</strong>. Este sentido detecta apenas criaturas em contato com o mesmo solo que você e somente se estiverem em movimento.</p>
               <p><strong>Leitura do Solo</strong> (Atividade de 10 minutos) — Você mantém contato prolongado com o solo natural e absorve o histórico de vibrações acumulado na terra ao redor. Você percebe a passagem de criaturas e eventos ocorridos na área nas <strong>últimas 24 horas</strong>, detectando presença, direção aproximada e peso relativo das criaturas que passaram. Este sentido é impreciso: revela que algo passou e de onde veio, mas não identidade, número exato ou intenção. O Mestre determina o nível de detalhe disponível conforme o ambiente.</p>
+            </>}
+          />
+        </>,
+        9: <>
+          <TalentoCard
+            titulo="Nascido da Erupção"
+            img="https://i.imgur.com/Qo6NM2v.jpeg"
+            tags="Drakan · Primordus · Fogo"
+            prerequisito="Erupção"
+            descricao="A primeira onda de calor encobre sua passagem. Quando a fumaça se abre, você já está no meio do terreno que fez romper."
+            efeito={<>
+              <p>A frequência de <strong>Erupção</strong> passa a ser <strong>uma vez por hora</strong>.</p>
+              <p><strong>Uma vez entre suas preparações diárias</strong>, ao usar <strong>Erupção</strong>, você pode gastar <strong>1 ação adicional</strong>, para um total de <strong>3 ações</strong>. Para isso, deve haver um espaço <strong>visível e desocupado</strong> na área de <strong>Terra Queimada</strong> que será detonada, a até <strong>18 metros (60 pés)</strong> de você. Esse uso ganha o traço <strong>Teleportation</strong>.</p>
+              <p>Resolva o dano da <strong>Erupção</strong> para as demais criaturas na área e então teletransporte-se para um dos espaços elegíveis da área detonada. Ao chegar, você pode fazer um <em>Strike</em> corpo a corpo contra uma criatura ao seu alcance que tenha sofrido dano dessa Erupção. O resultado do salvamento dela determina o benefício:</p>
+              <ul>
+                <li><strong>Sucesso:</strong> Faça o <em>Strike</em> normalmente.</li>
+                <li><strong>Falha:</strong> Você recebe <strong>+1 de circunstância na jogada de ataque</strong>. Em um acerto, o golpe causa <strong>2 de dano adicional de Fogo</strong>.</li>
+                <li><strong>Falha crítica:</strong> Você recebe <strong>+2 de circunstância na jogada de ataque</strong>. Em um acerto, o golpe causa <strong>4 de dano adicional de Fogo</strong>.</li>
+              </ul>
+            </>}
+          />
+          <TalentoCard
+            titulo="Dique de Obsidiana"
+            img="https://i.imgur.com/DYGE2IR.jpeg"
+            tags="Drakan · Primordus · Fogo"
+            prerequisito="Terra Queimada"
+            descricao="O magma sobe pela borda da Terra Queimada e endurece em blocos de vidro negro."
+            efeito={<>
+              <p>Depois de resolver o dano de uma <strong>Arma de Sopro</strong> que crie <strong>Terra Queimada</strong>, você pode erguer um bloco de obsidiana em cada um de até <strong>dois espaços desocupados de 1,5 metro (5 pés)</strong>. Cada espaço fica <strong>fora da Terra Queimada</strong> e deve compartilhar um lado com ela. Se escolher dois espaços, eles também devem compartilhar um lado entre si.</p>
+              <p>Cada bloco se eleva <strong>1 metro acima do chão</strong> e oferece <strong>cobertura</strong> conforme a posição das criaturas. Cada um é um objeto imóvel com <strong>Dureza igual ao seu nível</strong> e <strong>PV iguais ao dobro do seu nível</strong>. Cada bloco dura <strong>10 minutos a partir da criação</strong> ou até chegar a <strong>0 PV</strong>.</p>
             </>}
           />
         </>
