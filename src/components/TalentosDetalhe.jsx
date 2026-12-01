@@ -1023,6 +1023,39 @@ function Asura() {
         </>}
         talentos={talentosPendentes}
       />
+
+      <HerancaCard
+        identificador="Herança"
+        titulo="Confluente"
+        placeholder="🧠"
+        descricao={<>Alguns Asura possuem uma atividade mental naturalmente expansiva, capaz de entrar em sintonia com outras consciências. Para um Confluente, pensamentos não precisam permanecer completamente isolados dentro de uma única mente. Ao estabelecer uma ligação psíquica, duas consciências podem compartilhar informações, antecipar perigos e até redistribuir temporariamente sua capacidade de processamento.<br /><br />Essa conexão, entretanto, exige enorme clareza mental. Quando a mente do Asura começa a sofrer os efeitos da sobrecarga cognitiva, sustentar outra consciência junto à sua torna-se impossível.</>}
+        elemento="A definir"
+        sing1={<>
+          <p><strong>Descrição.</strong> Sua mente é naturalmente sensível à presença e aos padrões de outras consciências. Pensamentos, emoções e fenômenos psíquicos possuem nuances que você reconhece com uma facilidade incomum.</p>
+          <p><strong>Efeito.</strong> Você se torna Treinado em Occultism. Se já for Treinado em Occultism por outra fonte, torne-se Treinado em Society ou em uma Lore relacionada à mente, sonhos, fenômenos psíquicos ou comportamento, a critério do GM.</p>
+        </>}
+        sing2={<>
+          <p><strong>Descrição.</strong> Sua atividade mental consegue se estender além dos limites do próprio pensamento, estabelecendo uma conexão silenciosa e temporária com outra mente. Enquanto essa ligação permanece estável, fragmentos de conhecimento e raciocínio podem atravessar a fronteira entre as duas consciências.</p>
+          <p><strong>Efeito.</strong> Você recebe a ação Conexão Sináptica.</p>
+          <p><strong>Conexão Sináptica</strong> (1 Ação)<br /><code>[Concentrate] [Mental]</code><br /><strong>Requisito:</strong> Você não está Stupefied.</p>
+          <p>Escolha uma criatura voluntária que você possa ver a até 30 pés. Durante 10 minutos, enquanto vocês permanecerem a até 60 pés um do outro, você e o alvo podem se comunicar mentalmente. Essa comunicação permite transmitir palavras e conceitos simples, mas não memórias completas, imagens detalhadas ou emoções. Para compreender palavras transmitidas dessa forma, vocês devem compartilhar pelo menos um idioma.</p>
+          <p>Enquanto a Conexão Sináptica estiver ativa, você recebe +1 circumstance bonus em Recall Knowledge realizado utilizando uma perícia na qual a criatura conectada seja Trained ou superior. A criatura deve estar consciente para conceder esse benefício. Você só pode manter uma Conexão Sináptica por vez. Estabelecer uma nova conexão encerra a anterior. Caso você fique Stupefied, a conexão se desfaz imediatamente.</p>
+        </>}
+        sing3={<>
+          <p><strong>Descrição.</strong> Através da conexão, você percebe ameaças dirigidas à outra criatura quase no mesmo instante que ela. Pequenos ajustes transmitidos diretamente à mente do aliado podem melhorar seus reflexos e sua capacidade de reação. Em situações críticas, você pode sobrecarregar o vínculo para transformar essa percepção compartilhada em uma resposta muito mais intensa.</p>
+          <p><strong>Efeito.</strong> Você recebe a reação Reflexo Sincronizado.</p>
+          <p><strong>Reflexo Sincronizado</strong> (Reação)<br /><code>[Concentrate] [Mental]</code><br /><strong>Requisito:</strong> Você possui uma Conexão Sináptica ativa com a criatura.<br /><strong>Gatilho:</strong> A criatura conectada está prestes a realizar um saving throw ou é alvo de um Strike.</p>
+          <p>Se o gatilho for um saving throw, a criatura recebe +1 circumstance bonus nesse saving throw. Se o gatilho for um Strike, ela recebe +1 circumstance bonus na CA contra esse Strike.</p>
+          <p>Uma vez a cada 10 minutos, ao utilizar Reflexo Sincronizado, você pode sobrecarregar a conexão. Nesse caso, o bônus concedido aumenta para +2. Se o Strike ou efeito que provocou a reação causar dano à criatura conectada, reduza esse dano em uma quantidade igual ao seu nível, mínimo 1. Após resolver um Reflexo Sincronizado sobrecarregado, a Conexão Sináptica se desfaz e você fica Stupefied 1.</p>
+        </>}
+        sing4={<>
+          <p><strong>Descrição.</strong> Uma conexão suficientemente profunda permite mais do que compartilhar pensamentos. Por alguns instantes, você pode transferir parte de sua própria capacidade de processamento para a criatura conectada, acelerando sua percepção, seus reflexos e sua tomada de decisões. Quando esse impulso termina, porém, sua própria mente precisa compensar o esforço realizado.</p>
+          <p><strong>Efeito.</strong> Você recebe a reação Aceleração Delegada.</p>
+          <p><strong>Aceleração Delegada</strong> (Reação)<br /><code>[Concentrate] [Mental]</code><br /><strong>Frequência:</strong> Uma vez a cada 10 minutos.<br /><strong>Requisito:</strong> Você possui uma Conexão Sináptica ativa com a criatura.<br /><strong>Gatilho:</strong> O turno da criatura conectada começa.</p>
+          <p>A criatura fica Quickened 1 até o final daquele turno. Ela pode utilizar a ação adicional concedida por Quickened apenas para Stride ou Strike. No início do seu próximo turno, você fica Slowed 1 até o final desse turno. Utilizar Aceleração Delegada não encerra sua Conexão Sináptica.</p>
+        </>}
+        talentos={talentosPendentes}
+      />
     </div>
   </>;
 }
