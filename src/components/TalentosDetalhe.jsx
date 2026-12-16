@@ -1056,6 +1056,61 @@ function Asura() {
         </>}
         talentos={talentosPendentes}
       />
+
+      <HerancaCard
+        identificador="Herança"
+        titulo="Telúrico"
+        placeholder="🧠"
+        descricao={<>Muito antes de erguerem suas cidades sobre a superfície, os Asura habitavam as profundezas de Tyria, onde a ausência de luz, a complexidade das cavernas e o constante risco de desabamentos exigiam uma compreensão extraordinária do espaço. Alguns Asura ainda preservam adaptações sensoriais dessa antiga existência subterrânea, acompanhadas de uma capacidade excepcional de interpretar as estruturas que os cercam.<br /><br />Para um Telúrico, cada ambiente é uma composição de distâncias, ângulos, tensões e volumes. Sua mente reconstrói continuamente a geometria do mundo ao seu redor, permitindo-lhe compreender desde a formação de uma caverna natural até os princípios que sustentam as mais complexas obras de engenharia arcana.</>}
+        elemento="A definir"
+        sing1={<>
+          <p><strong>Descrição.</strong> Sua percepção espacial proporciona uma compreensão intuitiva da formação de ambientes naturais, da disposição de estruturas e dos princípios responsáveis por sua sustentação.</p>
+          <p><strong>Efeito.</strong> Você se torna Treinado em Survival ou em uma Lore relacionada à arquitetura, geologia ou exploração subterrânea, à sua escolha e a critério do GM.</p>
+        </>}
+        sing2={<>
+          <p><strong>Descrição.</strong> Sua mente organiza constantemente as informações do ambiente em uma representação tridimensional do espaço. Distâncias, inclinações e irregularidades são processadas com tamanha naturalidade que se orientar exige uma parcela insignificante de sua atenção.</p>
+          <p><strong>Efeito.</strong> Você recebe Low-Light Vision e +1 de bônus de circunstância em testes de Perception para Seek ao procurar passagens secretas, compartimentos ocultos ou irregularidades estruturais. Você também consegue determinar com precisão as dimensões, distâncias e inclinações de estruturas visíveis, assim como reproduzir mapas detalhados de ambientes que tenha percorrido nas últimas 24 horas.</p>
+          <p>Durante uma viagem, você pode exercer a Função de Guia simultaneamente a outra Função de Viagem à sua escolha. Você realiza os testes de cada função separadamente e permanece sujeito aos requisitos, restrições e penalidades de ambas.</p>
+        </>}
+        sing3={<>
+          <p><strong>Descrição.</strong> Sua percepção arcana consegue interpretar a maneira como a energia mágica se propaga através da matéria. Ao analisar pequenas alterações nesse fluxo, sua mente reconstrói estruturas que normalmente permaneceriam ocultas aos seus sentidos.</p>
+          <p><strong>Efeito.</strong> Você recebe a habilidade Tomografia Arcana.</p>
+          <p><strong>Tomografia Arcana</strong> (Ação Livre)<br /><code>[Arcane] [Concentrate] [Detection]</code><br /><strong>Frequência:</strong> Uma vez a cada 10 minutos.<br /><strong>Gatilho:</strong> Você conjura voluntariamente Detect Magic.</p>
+          <p>Além dos efeitos normais da magia, você emite um pulso de reconhecimento espacial através de sua emanação. O GM realiza um único teste secreto de Perception para Seek em seu nome, comparando o resultado às DCs de detecção de passagens secretas, compartimentos ocultos, cavidades, pisos falsos, armadilhas físicas e outras irregularidades estruturais presentes na área. Você pode utilizar Survival no lugar de Perception para esse teste e recebe +1 de bônus de circunstância, independentemente da perícia utilizada.</p>
+          <p>Esse reconhecimento pode atravessar até 5 pés de terra, pedra, madeira ou materiais semelhantes, respeitando os limites da emanação. Caso você tenha escolhido Forçar sua Sensibilidade ao conjurar Detect Magic, a profundidade aumenta para 10 pés e o bônus de circunstância aumenta para +2.</p>
+          <p>Você identifica a localização e a natureza estrutural das irregularidades detectadas, mas não recebe informações sobre criaturas ou objetos armazenados nesses espaços, tampouco sobre como desativar mecanismos. Você ainda deve atender aos requisitos mínimos de proficiência em Perception para detectar Hazards.</p>
+        </>}
+        sing4={<>
+          <p><strong>Descrição.</strong> Sua compreensão da geometria espacial permite transformar cálculos abstratos em estruturas temporárias de energia arcana solidificada. Os mesmos princípios que sustentavam as antigas cidadelas subterrâneas dos Asura podem ser reproduzidos em escala reduzida, mesmo sob a pressão de um combate.</p>
+          <p><strong>Efeito.</strong> Você recebe a habilidade Arquitetura Projetada.</p>
+          <p><strong>Arquitetura Projetada</strong> (2 Ações)<br /><code>[Arcane] [Concentrate] [Force] [Manipulate]</code><br /><strong>Frequência:</strong> Uma vez a cada 10 minutos.<br /><strong>Alcance:</strong> 30 pés.<br /><strong>Duração:</strong> 1 minuto.</p>
+          <p>Escolha uma das configurações abaixo e manifeste uma estrutura de energia arcana em um espaço desocupado que você possa ver dentro do alcance.</p>
+          <p><strong>Passarela.</strong> Você cria uma superfície sólida de até 15 pés de comprimento e 5 pés de largura, horizontal ou inclinada, ancorada em pelo menos uma superfície sólida. A estrutura pode assumir a forma de uma ponte, rampa ou escadaria e suporta simultaneamente até duas criaturas Médias ou menores e seus equipamentos.</p>
+          <p><strong>Baluarte.</strong> Você cria uma barreira vertical de até 10 pés de comprimento e 3 pés de altura, apoiada sobre uma superfície sólida. A barreira concede Standard Cover às criaturas protegidas por ela, permitindo que utilizem Take Cover normalmente. Criaturas de ambos os lados podem se beneficiar dessa cobertura.</p>
+          <p>A resistência da estrutura aumenta conforme seu nível, de acordo com a tabela abaixo.</p>
+          <div style={{ overflowX: 'auto' }}>
+            <table aria-label="Resistência da Arquitetura Projetada por nível">
+              <thead>
+                <tr><th scope="col">Nível</th><th scope="col">Dureza</th><th scope="col">PV</th><th scope="col">Broken Threshold</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1 a 4</td><td>5</td><td>20</td><td>10</td></tr>
+                <tr><td>5 a 8</td><td>7</td><td>28</td><td>14</td></tr>
+                <tr><td>9 a 12</td><td>10</td><td>40</td><td>20</td></tr>
+                <tr><td>13 a 16</td><td>14</td><td>56</td><td>28</td></tr>
+                <tr><td>17 ou superior</td><td>18</td><td>72</td><td>36</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Independentemente de suas dimensões, a estrutura possui uma única reserva de PV. Caso fique Broken, ela se desfaz imediatamente. Você pode dissipá-la como uma Ação Livre durante seu turno.</p>
+          <p><strong>Sobrecarga Estrutural</strong></p>
+          <p>Caso não esteja Stupefied, você pode sobrecarregar sua mente para aplicar uma das modificações abaixo, ficando Stupefied 1 após resolver seus efeitos. Cada utilização de Arquitetura Projetada pode receber apenas uma modificação.</p>
+          <p><strong>Expansão Estrutural.</strong> Ao manifestar a estrutura, dobre seu comprimento máximo. Sua largura, altura e capacidade de sustentação permanecem inalteradas.</p>
+          <p><strong>Construção Emergencial.</strong> Você utiliza Arquitetura Projetada com apenas 1 ação.</p>
+          <p><strong>Reconfiguração Espacial.</strong> Enquanto a estrutura estiver ativa, você pode gastar 1 ação com o traço Concentrate para reposicioná-la dentro do alcance, alterar sua orientação ou substituir sua configuração pela outra, podendo combinar essas alterações. A estrutura deve respeitar os requisitos de sua nova configuração e conserva seus PV atuais e sua duração restante.</p>
+        </>}
+        talentos={talentosPendentes}
+      />
     </div>
   </>;
 }
