@@ -818,13 +818,6 @@ function Asura() {
 
     <h2>🎲 Habilidades</h2>
 
-    <HabilidadeCard titulo="Estabilização Mental" img="https://i.imgur.com/sJHuiBb.jpeg" placeholder="🧠">
-      <p><strong>Descrição.</strong> A mente de um Asura raramente conhece o silêncio. Pensamentos, cálculos e estímulos se acumulam em uma velocidade que poucas criaturas seriam capazes de suportar. Com alguns instantes de concentração, porém, um Asura consegue ordenar esse caos e recuperar parte de sua clareza.</p>
-      <p><strong>Efeito.</strong> Você ganha a seguinte habilidade:</p>
-      <p><strong>Restauração Cognitiva</strong> (1 a 3 Ações)<br /><code>[Concentrate]</code><br /><em>Frequência: Uma vez a cada <strong>10 minutos</strong>.</em></p>
-      <p>Você pode gastar de <strong>1 a 3 ações</strong> para estabilizar sua mente. Reduza o valor da condição <strong>Stupefied</strong> recebida através de habilidades Asura em uma quantidade igual ao número de ações utilizadas.</p>
-    </HabilidadeCard>
-
     <HabilidadeCard titulo="Sensibilidade Arcana" img="https://i.imgur.com/obyngUP.jpeg" placeholder="🧠">
       <p><strong>Descrição.</strong> Para um Asura, magia nunca é verdadeiramente invisível. As menores oscilações arcanas pressionam sua mente como ruídos constantes ao fundo de seus pensamentos. Quando necessário, um Asura pode abrir ainda mais seus sentidos para esse fluxo, embora tamanha percepção cobre seu preço.</p>
       <p><strong>Efeito.</strong> Você recebe <strong>Detect Magic</strong> como uma magia inata arcana à vontade. Ademais, enquanto estiver consciente, você percebe continuamente a presença de magia como se estivesse utilizando <strong>Detect Magic</strong>, mas sua emanação é reduzida para <strong>15 pés</strong>. Por fim, quando conjura <strong>Detect Magic</strong> voluntariamente, você utiliza apenas <strong>1 ação</strong>, em vez de seu número normal de ações. Ao conjurá-la dessa forma, caso não esteja <strong>Stupefied</strong>, você pode escolher <strong>Forçar sua Sensibilidade</strong>. Se o fizer, fica <strong>Stupefied 1</strong> e aumenta a emanação de <strong>Detect Magic</strong> para <strong>60 pés</strong> durante essa utilização.</p>
@@ -836,10 +829,41 @@ function Asura() {
       <p><strong>Efeito.</strong> Enquanto estiver <strong>Stupefied 1</strong> ou superior, você lê e escreve <strong>duas vezes mais rápido</strong>, reduzindo pela metade o tempo necessário para essas tarefas. Este benefício se aplica em atividades como <strong>Decipher Writing</strong> e <strong>Research</strong>, desde que elas envolvam predominantemente leitura, escrita ou análise de textos e documentos.</p>
     </HabilidadeCard>
 
+    <HabilidadeCard titulo="Estabilização Mental" img="https://i.imgur.com/sJHuiBb.jpeg" placeholder="🧠">
+      <p><strong>Descrição.</strong> A mente de um Asura raramente conhece o silêncio. Pensamentos, cálculos e estímulos se acumulam em uma velocidade que poucas criaturas seriam capazes de suportar. Com alguns instantes de concentração, porém, um Asura consegue ordenar esse caos e recuperar parte de sua clareza.</p>
+      <p><strong>Efeito.</strong> Você ganha a seguinte habilidade:</p>
+      <p><strong>Restauração Cognitiva</strong> (1 a 3 Ações)<br /><code>[Concentrate]</code><br /><em>Frequência: Uma vez a cada <strong>10 minutos</strong>.</em></p>
+      <p>Você pode gastar de <strong>1 a 3 ações</strong> para estabilizar sua mente. Reduza o valor da condição <strong>Stupefied</strong> recebida através de habilidades Asura em uma quantidade igual ao número de ações utilizadas.</p>
+    </HabilidadeCard>
+
     <details className="talentos-ancestralidade">
       <summary>📀 Talentos de Ancestralidade Independentes</summary>
       <div className="talentos-corpo">
-        <TalentosNiveis>{talentosPendentes}</TalentosNiveis>
+        <TalentosNiveis>
+          {{
+            ...talentosPendentes,
+            1: <>
+              <TalentoCard
+                titulo="Scan"
+                tags="Asura"
+                descricao="Sua mente é capaz de interpretar os padrões mágicos e estruturais de uma criatura em uma fração de segundo, identificando vulnerabilidades e calculando maneiras mais eficientes de direcionar sua magia contra ela."
+                efeito={<>
+                  <p>Ao escolher <strong>Forçar sua Sensibilidade</strong> durante a conjuração de <strong>Detect Magic</strong>, você pode selecionar uma criatura inimiga que possa ver dentro da emanação da magia e realizar um teste de <strong>Recall Knowledge</strong> sobre ela como parte da mesma ação. Além dos efeitos normais de Recall Knowledge, aplique os seguintes benefícios de acordo com o resultado do teste.</p>
+                  <ul>
+                    <li><strong>Sucesso Crítico.</strong> Você recebe os benefícios de um Sucesso, mas ambos os bônus aumentam em 1 para cada ponto de Stupefied que possuir.</li>
+                    <li><strong>Sucesso.</strong> Você recebe um bônus de circunstância de +1 na próxima jogada de ataque de magia contra a criatura analisada e na sua DC de magia contra ela até o final do turno.</li>
+                    <li><strong>Falha.</strong> Você recebe uma informação menor sobre a criatura, à escolha do GM.</li>
+                    <li><strong>Falha Crítica.</strong> Aplique os efeitos normais de uma Falha Crítica em Recall Knowledge.</li>
+                  </ul>
+                  <p><strong>Sobrecarga Mental.</strong> Até o final deste turno, caso falhe no Flat Check de Stupefied ao conjurar uma magia que tenha a criatura analisada como alvo ou que a inclua em sua área de efeito, a magia é conjurada normalmente. Entretanto, você sofre <strong>1d4 de dano direto por Rank da magia</strong>, sem direito a um salvamento, e a magia causa <strong>2d4 de dano mental adicional por Rank da magia</strong>. Caso a magia afete mais de uma criatura, o dano mental adicional é reduzido para <strong>1d4 por Rank da magia</strong> para cada criatura afetada.</p>
+                  <p>O dano mental adicional utiliza o mesmo teste de resistência da magia, seguindo as regras de um salvamento básico, independentemente dos efeitos originais da magia. Caso a magia utilize uma jogada de ataque, o dano adicional é aplicado integralmente em um Sucesso e dobrado em um Sucesso Crítico. O dano sofrido por você permanece inalterado, independentemente da quantidade de criaturas afetadas ou dos resultados obtidos.</p>
+                  <p>A Sobrecarga Mental não se aplica a truques.</p>
+                  <p>Ao final do turno em que utilizar <strong>Scan</strong>, você fica <strong>Stunned 1</strong>, independentemente do resultado do teste de Recall Knowledge.</p>
+                </>}
+              />
+            </>
+          }}
+        </TalentosNiveis>
       </div>
     </details>
 
