@@ -845,7 +845,7 @@ function Asura() {
             1: <>
               <TalentoCard
                 titulo="Scan"
-                tags="Asura"
+                tags="Asura · Arcano · Conhecimento · Sobrecarga"
                 descricao="Sua mente é capaz de interpretar os padrões mágicos e estruturais de uma criatura em uma fração de segundo, identificando vulnerabilidades e calculando maneiras mais eficientes de direcionar sua magia contra ela."
                 efeito={<>
                   <p>Ao escolher <strong>Forçar sua Sensibilidade</strong> durante a conjuração de <strong>Detect Magic</strong>, você pode selecionar uma criatura inimiga que possa ver dentro da emanação da magia e realizar um teste de <strong>Recall Knowledge</strong> sobre ela como parte da mesma ação. Além dos efeitos normais de Recall Knowledge, aplique os seguintes benefícios de acordo com o resultado do teste.</p>
