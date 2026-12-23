@@ -849,8 +849,8 @@ function Asura() {
         identificador="Herança"
         titulo="Taumacinético"
         placeholder="🧠"
-        descricao="A preencher."
-        elemento="A definir"
+        descricao="O Taumacinético possui uma aptidão natural para sincronizar a canalização de energia arcana com o movimento de suas armas. Essa capacidade permite que ele combine a conjuração de truques com ataques corpo a corpo. Ao explorar os efeitos de sua própria sobrecarga mental, consegue intensificar a energia mágica conduzida através de seus golpes."
+        elemento="Canalização · Combate"
         sing1={<>
           <p><strong>Descrição.</strong> Seu treinamento combina preparo físico e precisão.</p>
           <p><strong>Efeito.</strong> Você se torna treinado em Atletismo ou Acrobacia, à sua escolha.</p>
@@ -885,8 +885,8 @@ function Asura() {
         identificador="Herança"
         titulo="Elementalista"
         placeholder="🧠"
-        descricao="A preencher."
-        elemento="A definir"
+        descricao="O Elementalista possui uma compreensão intuitiva das propriedades que governam as manifestações elementais. Ao concentrar seus estudos em um elemento específico, consegue reconhecer sua presença e identificar suas interações com diferentes criaturas. O domínio desses princípios permite que ele converta manifestações elementais e atenue os efeitos da energia que o atinge."
+        elemento="Arcano · Elemental"
         sing1={<>
           <p><strong>Descrição.</strong> Seu estudo dos elementos lhe deu uma sólida compreensão dos fenômenos naturais e das estruturas mágicas que os governam.</p>
           <p><strong>Efeito.</strong> Você se torna Treinado em Natureza. Caso já seja Treinado em Natureza por outra fonte, você pode se tornar Treinado em Arcana, Occultism ou em uma perícia de Lore relacionada à magia, elementos ou fenômenos naturais, a critério do GM.</p>
@@ -919,8 +919,8 @@ function Asura() {
         identificador="Herança"
         titulo="Tecnosináptico"
         placeholder="🧠"
-        descricao="A preencher."
-        elemento="A definir"
+        descricao="O Tecnosináptico possui uma facilidade natural para compreender o funcionamento de mecanismos e a interação entre seus componentes. Essa aptidão permite que ele identifique dispositivos tecnológicos e desenvolva engenhocas destinadas a diferentes finalidades. Ao acelerar seu processamento mental, consegue executar reparos emergenciais e reconstruir invenções anteriormente utilizadas."
+        elemento="Mecânica · Invenção"
         sing1={<>
           <p><strong>Descrição.</strong> Sua mente possui uma facilidade incomum para compreender mecanismos, desmontar estruturas e imaginar como diferentes peças poderiam funcionar em conjunto.</p>
           <p><strong>Efeito.</strong> Você se torna Treinado em Crafting ou Thievery, à sua escolha. Caso já seja Treinado na perícia escolhida por outra fonte, você pode se tornar Treinado em Arcana, Nature, Occultism, Religion, Society ou em uma Lore relacionada à tecnologia, a critério do GM.</p>
@@ -995,8 +995,8 @@ function Asura() {
         identificador="Herança"
         titulo="Nexial"
         placeholder="🧠"
-        descricao="Alguns Asura possuem uma compreensão incomum das conexões entre dois pontos do espaço. Para eles, distância é menos uma barreira e mais um problema que pode ser contornado. Essa predisposição se manifesta através da criação de pequenos portais temporários, inicialmente capazes de transportar objetos leves, mas que, com esforço suficiente, podem permitir a passagem do próprio Asura ou até de outras criaturas."
-        elemento="A definir"
+        descricao="O Nexial possui uma compreensão intuitiva das relações entre diferentes pontos do espaço. Através de pequenos portais temporários, consegue transportar objetos leves e realizar deslocamentos instantâneos de curta distância. À medida que aperfeiçoa seus cálculos dimensionais, torna-se capaz de estabelecer passagens suficientemente estáveis para transportar outras criaturas."
+        elemento="Dimensional · Mobilidade"
         sing1={<>
           <p><strong>Descrição.</strong> Mesmo antes de conseguir produzir portais estáveis, você desenvolveu uma compreensão intuitiva das estruturas mágicas responsáveis por conectar diferentes pontos do espaço.</p>
           <p><strong>Efeito.</strong> Você se torna Treinado em Arcana. Se já for Treinado em Arcana por outra fonte, torne-se Treinado em Society ou em uma Lore relacionada a portais, teletransporte, fenômenos dimensionais ou estruturas espaciais, a critério do GM.</p>
@@ -1028,8 +1028,8 @@ function Asura() {
         identificador="Herança"
         titulo="Confluente"
         placeholder="🧠"
-        descricao={<>Alguns Asura possuem uma atividade mental naturalmente expansiva, capaz de entrar em sintonia com outras consciências. Para um Confluente, pensamentos não precisam permanecer completamente isolados dentro de uma única mente. Ao estabelecer uma ligação psíquica, duas consciências podem compartilhar informações, antecipar perigos e até redistribuir temporariamente sua capacidade de processamento.<br /><br />Essa conexão, entretanto, exige enorme clareza mental. Quando a mente do Asura começa a sofrer os efeitos da sobrecarga cognitiva, sustentar outra consciência junto à sua torna-se impossível.</>}
-        elemento="A definir"
+        descricao="O Confluente possui uma sensibilidade natural à atividade mental de outras criaturas. Ao estabelecer uma conexão psíquica, consegue compartilhar pensamentos, acessar fragmentos de conhecimento e antecipar ameaças dirigidas à criatura conectada. Uma ligação suficientemente profunda permite que ele transfira temporariamente parte de sua própria capacidade de processamento mental."
+        elemento="Cognição · Sincronização"
         sing1={<>
           <p><strong>Descrição.</strong> Sua mente é naturalmente sensível à presença e aos padrões de outras consciências. Pensamentos, emoções e fenômenos psíquicos possuem nuances que você reconhece com uma facilidade incomum.</p>
           <p><strong>Efeito.</strong> Você se torna Treinado em Occultism. Se já for Treinado em Occultism por outra fonte, torne-se Treinado em Society ou em uma Lore relacionada à mente, sonhos, fenômenos psíquicos ou comportamento, a critério do GM.</p>
@@ -1061,8 +1061,8 @@ function Asura() {
         identificador="Herança"
         titulo="Telúrico"
         placeholder="🧠"
-        descricao={<>Muito antes de erguerem suas cidades sobre a superfície, os Asura habitavam as profundezas de Tyria, onde a ausência de luz, a complexidade das cavernas e o constante risco de desabamentos exigiam uma compreensão extraordinária do espaço. Alguns Asura ainda preservam adaptações sensoriais dessa antiga existência subterrânea, acompanhadas de uma capacidade excepcional de interpretar as estruturas que os cercam.<br /><br />Para um Telúrico, cada ambiente é uma composição de distâncias, ângulos, tensões e volumes. Sua mente reconstrói continuamente a geometria do mundo ao seu redor, permitindo-lhe compreender desde a formação de uma caverna natural até os princípios que sustentam as mais complexas obras de engenharia arcana.</>}
-        elemento="A definir"
+        descricao="O Telúrico possui uma percepção particularmente desenvolvida das propriedades geométricas e estruturais do ambiente. Sua mente reconstrói continuamente o espaço ao seu redor, permitindo que ele reconheça irregularidades e identifique estruturas ocultas. Através da aplicação de seus cálculos espaciais, consegue materializar construções temporárias de energia arcana solidificada."
+        elemento="Geometria · Arquitetura"
         sing1={<>
           <p><strong>Descrição.</strong> Sua percepção espacial proporciona uma compreensão intuitiva da formação de ambientes naturais, da disposição de estruturas e dos princípios responsáveis por sua sustentação.</p>
           <p><strong>Efeito.</strong> Você se torna Treinado em Survival ou em uma Lore relacionada à arquitetura, geologia ou exploração subterrânea, à sua escolha e a critério do GM.</p>
