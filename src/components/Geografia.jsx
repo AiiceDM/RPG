@@ -8,15 +8,15 @@ const regioes = [
   {
     id: 1,
     pontos: '100,972 201,1030 399,982 354,824 180,771 79,895',
-    nome: 'Ring of Fire',
+    nome: 'Anel de Fogo',
     resumo: 'Um arquipélago vulcânico de rocha negra e magma exposto, lar do Dragão Primordial do Fogo e da Destruição, Primordus, e de suas crias, os Destroyers. A hostilidade do terreno e a presença constante dessas criaturas tornam a região completamente inabitável, acessível apenas aos aventureiros mais poderosos de Tyria.',
     imagem: 'https://wiki-de.guildwars2.com/images/3/32/Feuerherzh%C3%BCgel.jpg'
   },
   {
     id: 2,
     pontos: '769,982 926,771 737,645 634,704 703,953',
-    nome: "Crestfallen's Retreat",
-    resumo: "Crestfallen's Retreat cerca o ninho do dragão de cristal Kralkatorrik, onde formações afiadas brotam do solo e criaturas corrompidas pela Marca vagam sem distinção. Ainda assim, cidades-estado protegidas por muralhas de obsidiana sobrevivem nas bordas seguras, comerciando água e fragmentos cristalinos.",
+    nome: "Refúgio dos Desolados",
+    resumo: "O Refúgio dos Desolados cerca o ninho do dragão de cristal Kralkatorrik, onde formações afiadas brotam do solo e criaturas corrompidas pela Marca vagam sem distinção. Ainda assim, cidades-estado protegidas por muralhas de obsidiana sobrevivem nas bordas seguras, comerciando água e fragmentos cristalinos.",
     imagem: 'https://res.cloudinary.com/cook-becker/image/fetch/q_auto:good,f_auto,w_1920/https://candb.com/site/candb/images/artwork/majula-gate_dark-souls2.jpg'
   },
   {
@@ -29,14 +29,14 @@ const regioes = [
   {
     id: 22,
     pontos: '547,525 550,559 569,704 413,703 359,525',
-    nome: 'Sea of Sorrows',
+    nome: 'Mar dos Lamentos',
     resumo: 'Uma rica e próspera região litorânea. É uma área fortemente civilizada e segura, abrigando a capital ancestral dos Quaggan e a grande cidade costeira miscigenada de Lion\'s Arch. A região acumula imensa riqueza devido ao intenso tráfego de navios e comerciantes. Nas extensões além do mar, o terreno é recortado por rios e afluentes frequentes, criando um ambiente de elevada umidade.',
     imagem: 'https://d3qqidoz8mm2hm.cloudfront.net/wp-content/uploads/wallpapers/lost-shores-1920x1200.jpg'
   },
   {
     id: 4,
     pontos: '451,982 602,1083 751,1083 703,953 434,824 391,889',
-    nome: 'Ruins of Orr',
+    nome: 'Ruínas de Orr',
     resumo: 'Um dos territórios mais letais de toda Tyria, dominado por Zaithan, o Dragão Primordial da Morte, e por seus servos Risen, mortos-vivos que compensam a fraqueza individual com números avassaladores. Uma única civilização resiste em suas bordas, sustentada por reforços de todas as capitais para impedir que os Risen se alastrem pelo continente.',
     imagem: 'https://wiki.guildwars2.com/images/5/55/Straits_of_Devastation_loading_screen.jpg'
   },
@@ -64,7 +64,7 @@ const regioes = [
   {
     id: 8,
     pontos: '434,824 703,953 634,704 569,704 413,703',
-    nome: 'Metaphor Exodus',
+    nome: 'Metáfora de Exodus',
     resumo: 'Esta região é moldada por Exodus, uma divindade de Lion\'s Arch com o poder de trazer fragmentos do mundo antigo para Tyria. Grupos considerados dignos podem fundar Províncias nessas terras pelo evento Grancrest Senki, assumindo o controle de uma área por meio de um brasão arcano. Entre províncias estabelecidas e vastas zonas inexploradas, a região é um mosaico de civilização e mistério.',
     imagem: 'https://i.pinimg.com/736x/2d/67/ba/2d67baf80cb59c8285d0e0d13da5d6d4.jpg'
   },
@@ -85,21 +85,21 @@ const regioes = [
   {
     id: 11,
     pontos: '926,771 769,982 761,1018 788,1073 949,1073 972,848',
-    nome: "Scavenger's Causeway",
+    nome: "Passagem dos Saqueadores",
     resumo: 'Uma região de surpresas imprevisíveis, onde ruínas de um mundo perdido surgem e desaparecem sem aviso, trazendo consigo criaturas e artefatos de uma era esquecida. Cada expedição revela vestígios inexplicáveis do passado, tornando este lugar tão fascinante quanto mortalmente imprevisível para qualquer aventureiro.',
     imagem: 'https://d3b4yo2b5lbfy.cloudfront.net/wp-content/uploads/2014/06/eaa74Brisban.jpg'
   },
   {
     id: 12,
     pontos: '250,297 290,145 150,175 64,343 150,431',
-    nome: 'Sablesmire Isles',
+    nome: 'Ilhas de Sablesmire',
     resumo: 'O arquipélago de Sablesmire reúne quatro ilhas, das quais três são cobertas por uma vegetação tão densa que mantém a mata num azul-escuro permanente. Entre os fungos-lampião bioluminescentes vivem os Esgar, predadores que imitam vozes humanas para atrair suas presas, deixando apenas a quarta ilha segura para ancoragem.',
     imagem: 'https://cdnb.artstation.com/p/assets/images/images/029/067/783/large/lorenzo-lanfranconi-mtg-inspired-7.jpg?1596367465'
   },
   {
     id: 13,
     pontos: '634,704 737,645 647,505 538,432 550,559 569,704',
-    nome: 'Shiverpeak Mountains',
+    nome: 'Cordilheira de Shiverpeak',
     resumo: 'Uma vasta cordilheira civilizada e relativamente segura, porém marcada por um frio cortante e altitudes desconfortáveis para a maioria da população de Tyria. Este território gélido é o lar de Hoelbrak, a capital dos Norn, e de The Sanctuary, a morada dos Kodan. A região é pontilhada por vilarejos nevados e fortes robustos que protegem os corajosos viajantes e comerciantes locais.',
     imagem: 'https://d3qqidoz8mm2hm.cloudfront.net/wp-content/uploads/wallpapers/Feb_Wallpaper-1920x1200.jpg'
   },
@@ -113,63 +113,63 @@ const regioes = [
   {
     id: 15,
     pontos: '703,381 817,381 883,432 883,365 883,260 848,208 804,198 727,246 713,321',
-    nome: 'Nebreus Deadlands',
+    nome: 'Terras Mortas de Nebreus',
     resumo: 'Uma floresta rasteira e alagada, perpetuamente submersa em uma neblina fina. Este ambiente pantanoso e lúgubre é o habitat de aberrações e monstruosidades letais.',
     imagem: 'https://i.ytimg.com/vi/jsnSPFWwChM/maxresdefault.jpg'
   },
   {
     id: 16,
     pontos: '150,431 64,343 79,444 77,525 191,563 255,644 281,509',
-    nome: 'Maguuma Wastes',
+    nome: 'Ermos de Maguuma',
     resumo: 'A porção central da grande selva vermelha. Um território letal dominado pelo ninho de Mordremoth, o Dragão dos Espinhos, e infestado por suas criaturas corruptoras.',
     imagem: 'https://cdna.artstation.com/p/assets/images/images/013/881/386/large/yanli-wang-painting-149-uplox.jpg?1541505162'
   },
   {
     id: 17,
     pontos: '359,525 325,438 281,509 255,644 413,703',
-    nome: 'Tarnished Coast',
+    nome: 'Costa Maculada',
     resumo: 'Uma floresta tropical densa, lar de duas grandes capitais: Rata Sum, sede tecnológica dos Asura, e The Grove, o sagrado núcleo dos Sylvari. A região é consideravelmente segura, mas vive uma dualidade constante entre a preservação pregada pelos Sylvari e a exploração científica dos Asura.',
     imagem: 'https://wiki.guildwars2.com/images/thumb/6/60/Waterfall.jpg/1200px-Waterfall.jpg'
   },
   {
     id: 18,
     pontos: '321,390 250,297 150,431 281,509 325,438',
-    nome: 'Heart of Maguuma',
+    nome: 'Coração de Maguuma',
     resumo: 'Uma floresta impenetrável e corrompida pela presença adormecida de Mordremoth, o Dragão Primordial dos Espinhos. Sua influência permeia o solo e as criaturas do lugar, tornando a região completamente inabitável. Exércitos de Tyria mantêm bases em suas bordas para conter o avanço dos Mordrem, servos do dragão.',
     imagem: 'https://assetsio.gnwcdn.com/gw2heartofthorns.jpg?width=1828&height=893&fit=bounds&quality=85&format=jpg&auto=webp'
   },
   {
     id: 19,
     pontos: '490,165 508,125 593,117 593,42 391,18 391,74',
-    nome: 'Cerobbi Steppe',
+    nome: 'Estepe de Cerobbi',
     resumo: 'Uma vasta zona de transição onde florestas verdejantes encontram o frio rigoroso. Rica em minas e ruínas desconhecidas, sua exploração é dificultada pela presença de feras letais e sociedades hostis a visitantes.',
     imagem: 'https://images.squarespace-cdn.com/content/v1/670447eeba89c103beabb9a5/9c330af7-31bc-4b84-bab2-45bb7874fe01/Snowy+Ruins.jpg?format=1000w'
   },
   {
     id: 20,
     pontos: '647,505 703,381 713,321 593,324 620,365 538,432',
-    nome: 'Frostgorge Sound',
+    nome: 'Estreito de Frostgorge',
     resumo: 'A região abriga os templos das Bestas Ancestrais, cujas formas espectrais de lobos e ursos aparecem nas tempestades mais violentas. Além da fauna gélida hostil, as tribos dos Vraskir atacam sem hesitar qualquer forasteiro que cruze os limites sagrados sem os ritos adequados.',
     imagem: 'https://wiki.guildwars2.com/images/c/c1/Thunderhead_Peaks_loading_screen.jpg'
   },
   {
     id: 21,
     pontos: '526,272 526,203 490,165 391,74 434,203 450,324',
-    nome: 'Phon Coast',
-    resumo: 'Phon Coast se estende por enseadas recortadas e dezenas de vilarejos que vivem da pesca e do sal. No inverno, os pescadores evitam águas profundas por causa das serpentes-de-bruma, e cada vila mantém um farol de óleo de peixe-lampião para se proteger e guiar embarcações.',
+    nome: 'Costa de Phon',
+    resumo: 'A Costa de Phon se estende por enseadas recortadas e dezenas de vilarejos que vivem da pesca e do sal. No inverno, os pescadores evitam águas profundas por causa das serpentes-de-bruma, e cada vila mantém um farol de óleo de peixe-lampião para se proteger e guiar embarcações.',
     imagem: 'https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/b121b656-fc74-4971-a27b-7614f53e4731/dfnjwi5-9a5dc223-6a4f-4597-afe5-936e12bf5d26.jpg/v1/fill/w_1270,h_629,q_70,strp/coastal_landscape___fantasy__concept_art__by_chrisgartiste_dfnjwi5-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9OTUyIiwicGF0aCI6Ii9mL2IxMjFiNjU2LWZjNzQtNDk3MS1hMjdiLTc2MTRmNTNlNDczMS9kZm5qd2k1LTlhNWRjMjIzLTZhNGYtNDU5Ny1hZmU1LTkzNmUxMmJmNWQyNi5qcGciLCJ3aWR0aCI6Ijw9MTkyMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.9JKFMtY5G8CVTumD-A0fzZG6XaPUNHs9fT6OJAjw-TM'
   },
   {
     id: 23,
     pontos: '255,644 413,703 434,824 354,824 180,771',
-    nome: 'Sulfurous Wastelands',
+    nome: 'Ermos Sulfurosos',
     resumo: 'Uma área desolada composta por ilhas pontiagudas varridas por ventos sulfurosos, sobrevoadas por criaturas voadoras de alta periculosidade. Sob a superfície árida, cavernas escondem depósitos de minerais raros de grande valor estético e dureza, como diamantes, turquesas e opalas.',
     imagem: 'https://static.wikia.nocookie.net/gwwikia/images/9/92/The_Sulfurous_Wastes.jpg/revision/latest?cb=20070131135010'
   },
   {
     id: 24,
     pontos: '77,525 191,563 255,644 180,771 78,698',
-    nome: 'Woodland Cascades',
+    nome: 'Cascatas Silvestres',
     resumo: 'Uma floresta fantástica pontuada por portais que conectam a planos distintos, onde ilusões misteriosas e criaturas de toda ordem habitam entre flora e fauna únicas no mundo. A região abriga locais considerados maravilhas naturais, atraindo estudantes corajosos e seres de outros planos que cruzam os portais em busca de refúgio.',
     imagem: 'https://i.ytimg.com/vi/dvLQ-3CUcuM/maxresdefault.jpg'
   }

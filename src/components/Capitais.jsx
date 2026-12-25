@@ -14,7 +14,7 @@ const capitais = [
   {
     id: 'lions-arch',
     nome: "Lion's Arch",
-    regiao: 'Sea of Sorrows',
+    regiao: 'Mar dos Lamentos',
     x: 50.0,
     y: 63.0,
     pagina: 'capital-lions-arch',
@@ -34,7 +34,7 @@ const capitais = [
   {
     id: 'hoelbrak',
     nome: 'Hoelbrak',
-    regiao: 'Shiverpeak Mountains',
+    regiao: 'Cordilheira de Shiverpeak',
     x: 61.4,
     y: 51.0,
     pagina: 'capital-hoelbrak',
@@ -44,7 +44,7 @@ const capitais = [
   {
     id: 'sanctuary',
     nome: 'The Sanctuary',
-    regiao: 'Shiverpeak Mountains',
+    regiao: 'Cordilheira de Shiverpeak',
     x: 65.7,
     y: 34.4,
     pagina: 'capital-sanctuary',
@@ -54,7 +54,7 @@ const capitais = [
   {
     id: 'rata-sum',
     nome: 'Rata Sum',
-    regiao: 'Tarnished Coast',
+    regiao: 'Costa Maculada',
     x: 41.0,
     y: 53.9,
     pagina: 'capital-rata-sum',
@@ -64,7 +64,7 @@ const capitais = [
   {
     id: 'the-grove',
     nome: 'The Grove',
-    regiao: 'Tarnished Coast',
+    regiao: 'Costa Maculada',
     x: 36.2,
     y: 58.3,
     pagina: 'capital-the-grove',
@@ -74,7 +74,7 @@ const capitais = [
   {
     id: 'micholt-grounds',
     nome: 'Micholt Grounds',
-    regiao: 'Woodland Cascades',
+    regiao: 'Cascatas Silvestres',
     x: 26.0,
     y: 54.8,
     pagina: 'capital-micholt-grounds',
@@ -94,7 +94,7 @@ const capitais = [
   {
     id: 'moorookoo',
     nome: 'Moorookoo',
-    regiao: 'Sea of Sorrows',
+    regiao: 'Mar dos Lamentos',
     x: 51.8,
     y: 57.2,
     pagina: 'capital-moorookoo',

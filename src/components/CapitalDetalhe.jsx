@@ -9,7 +9,7 @@ const dadosCapitais = {
   },
   'capital-lions-arch': {
     nome: "Lion's Arch",
-    regiao: 'Sea of Sorrows',
+    regiao: 'Mar dos Lamentos',
     imagem: 'https://d3qqidoz8mm2hm.cloudfront.net/wp-content/uploads/wallpapers/lost-shores-1920x1200.jpg',
     descricao: 'Em construção.'
   },
@@ -21,31 +21,31 @@ const dadosCapitais = {
   },
   'capital-hoelbrak': {
     nome: 'Hoelbrak',
-    regiao: 'Shiverpeak Mountains',
+    regiao: 'Cordilheira de Shiverpeak',
     imagem: 'https://d3qqidoz8mm2hm.cloudfront.net/wp-content/uploads/wallpapers/Feb_Wallpaper-1920x1200.jpg',
     descricao: 'Em construção.'
   },
   'capital-sanctuary': {
     nome: 'The Sanctuary',
-    regiao: 'Shiverpeak Mountains',
+    regiao: 'Cordilheira de Shiverpeak',
     imagem: 'https://d3qqidoz8mm2hm.cloudfront.net/wp-content/uploads/wallpapers/Feb_Wallpaper-1920x1200.jpg',
     descricao: 'Em construção.'
   },
   'capital-rata-sum': {
     nome: 'Rata Sum',
-    regiao: 'Tarnished Coast',
+    regiao: 'Costa Maculada',
     imagem: 'https://wiki.guildwars2.com/images/thumb/6/60/Waterfall.jpg/1200px-Waterfall.jpg',
     descricao: 'Em construção.'
   },
   'capital-the-grove': {
     nome: 'The Grove',
-    regiao: 'Tarnished Coast',
+    regiao: 'Costa Maculada',
     imagem: 'https://wiki.guildwars2.com/images/thumb/6/60/Waterfall.jpg/1200px-Waterfall.jpg',
     descricao: 'Em construção.'
   },
   'capital-micholt-grounds': {
     nome: 'Micholt Grounds',
-    regiao: 'Woodland Cascades',
+    regiao: 'Cascatas Silvestres',
     imagem: '',
     descricao: 'Em construção.'
   },
@@ -57,7 +57,7 @@ const dadosCapitais = {
   },
   'capital-moorookoo': {
     nome: 'Moorookoo',
-    regiao: 'Sea of Sorrows',
+    regiao: 'Mar dos Lamentos',
     imagem: '',
     descricao: 'Em construção.'
   }
