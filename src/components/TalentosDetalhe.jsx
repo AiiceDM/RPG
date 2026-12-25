@@ -872,6 +872,24 @@ function Asura() {
                   <p><strong>Sobrecarga Mental.</strong> Uma vez por Preparações Diárias, caso já tenha consumido a utilização compartilhada deste talento e falhe no Flat Check de Stupefied ao conjurar uma magia, você recupera essa utilização, independentemente de a magia ser interrompida ou conjurada normalmente. Caso a magia conjurada seja um truque, essa recuperação somente pode ocorrer durante um combate.</p>
                 </>}
               />
+              <TalentoCard
+                titulo="Transdução"
+                tags="Asura · Movimento · Vitalidade · Sobrecarga"
+                descricao="Você aprendeu a intensificar deliberadamente sua atividade cerebral, permitindo que o excesso de estímulos mágicos percorra seu sistema nervoso. Durante breves instantes, seus reflexos se tornam mais rápidos e seu organismo adquire uma resistência incomum."
+                efeito={<>
+                  <p>Você recebe a seguinte ação livre.</p>
+                  <p><strong>Induzir Sobrecarga</strong> (Ação Livre)<br />
+                    <strong>Frequência.</strong> Uma vez a cada 10 minutos.<br />
+                    <strong>Gatilho.</strong> Você está prestes a realizar um Flat Check decorrente da condição Stupefied ao conjurar uma magia.</p>
+                  <p>Você força sua mente além dos seus limites habituais, aumentando em <strong>5 a DC do Flat Check de Stupefied</strong> para essa conjuração.</p>
+                  <p><strong>Sobrecarga Mental.</strong> Caso falhe no Flat Check, independentemente de a magia ser interrompida ou conjurada normalmente, você recebe os seguintes benefícios até o final do seu próximo turno.</p>
+                  <ul>
+                    <li>Um bônus de circunstância de <strong>+5 pés de deslocamento</strong>.</li>
+                    <li>Uma quantidade de <strong>Pontos de Vida temporários igual ao seu nível + seu modificador de Inteligência</strong> (mínimo 1).</li>
+                  </ul>
+                  <p><strong>Recuperação.</strong> Ao final de um turno seu posterior à utilização deste talento, caso não tenha tentado conjurar nenhuma magia durante aquele turno, exceto truques, você recupera imediatamente a utilização de <strong>Induzir Sobrecarga</strong>.</p>
+                </>}
+              />
             </>
           }}
         </TalentosNiveis>
