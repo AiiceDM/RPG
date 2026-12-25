@@ -1256,7 +1256,43 @@ function Asura() {
           <p><strong>Aceleração Delegada</strong> (Reação)<br /><code>[Concentrate] [Mental]</code><br /><strong>Frequência:</strong> Uma vez a cada 10 minutos.<br /><strong>Requisito:</strong> Você possui uma Conexão Sináptica ativa com a criatura.<br /><strong>Gatilho:</strong> O turno da criatura conectada começa.</p>
           <p>A criatura fica Quickened 1 até o final daquele turno. Ela pode utilizar a ação adicional concedida por Quickened apenas para Stride ou Strike. No início do seu próximo turno, você fica Slowed 1 até o final desse turno. Utilizar Aceleração Delegada não encerra sua Conexão Sináptica.</p>
         </>}
-        talentos={talentosPendentes}
+        talentos={{
+          ...talentosPendentes,
+          1: <>
+            <TalentoCard
+              titulo="Condutor de Marionetes"
+              tags="Asura · Confluente · Suporte · Sobrecarga"
+              descricao="Sua mente é capaz de projetar filamentos psíquicos que se conectam ao sistema nervoso de outras criaturas. Como um titereiro conduzindo suas marionetes, você transmite impulsos capazes de coordenar movimentos, reflexos e até mesmo processos de conjuração. Cada filamento, entretanto, suporta uma única transmissão antes de se desfazer."
+              efeito={<>
+                <p>Você recebe a ação <strong>Transmitir Comando</strong>.</p>
+                <p><strong>Transmitir Comando</strong> (1 a 3 Ações)<br />
+                  <code>[Concentrate] [Mental]</code><br />
+                  <strong>Requisitos.</strong> Você iniciou seu turno Stupefied, ainda possui essa condição e não gastou nenhuma das ações disponíveis neste turno.</p>
+                <p><strong>Alcance.</strong> 30 pés.<br />
+                  <strong>Frequência.</strong> Cada comando pode ser utilizado uma vez por Preparações Diárias.</p>
+                <p>Escolha uma criatura aliada voluntária que você possa ver dentro do alcance e transmita um dos comandos abaixo. O aliado pode utilizar sua <strong>reação</strong> para executar imediatamente o comando recebido, utilizando suas próprias estatísticas e recursos. Você determina os alvos, a direção, o deslocamento e as demais escolhas relacionadas à execução do comando, respeitando as limitações da criatura. Você não precisa possuir uma Conexão Sináptica ativa com o aliado.</p>
+                <div className="talento-tabela-rolagem" role="region" aria-label="Comandos do Confluente" tabIndex={0}>
+                  <table aria-label="Opções de Transmitir Comando">
+                    <thead>
+                      <tr><th scope="col">Comando</th><th scope="col">Custo</th><th scope="col">Efeito</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td><strong>Golpeie!</strong></td><td>1 ação</td><td>O aliado realiza um Strike corpo a corpo.</td></tr>
+                      <tr><td><strong>Dispare!</strong></td><td>1 ação</td><td>O aliado realiza um Strike à distância.</td></tr>
+                      <tr><td><strong>Proteja-se!</strong></td><td>1 ação</td><td>O aliado realiza Raise a Shield.</td></tr>
+                      <tr><td><strong>Avance!</strong></td><td>1 ação</td><td>O aliado realiza um Stride.</td></tr>
+                      <tr><td><strong>Interaja!</strong></td><td>1 ação</td><td>O aliado realiza um Interact.</td></tr>
+                      <tr><td><strong>Conjure!</strong></td><td>1 a 3 ações</td><td>O aliado conjura um truque que tenha disponível. Você deve gastar uma quantidade de ações igual à exigida pela conjuração.</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p>O aliado deve atender aos requisitos da ação ou atividade realizada. Cada comando possui uma utilização individual, independentemente da criatura escolhida.</p>
+                <p><strong>Sobrecarga Mental.</strong> Após resolver <strong>Transmitir Comando</strong>, reduza em 1 o valor de Stupefied recebido através de habilidades Asura. Caso essa redução remova completamente a condição Stupefied, você estabelece automaticamente uma <strong>Conexão Sináptica</strong> com o aliado que executou o comando, sem gastar ações adicionais.</p>
+                <p><strong>Recuperação.</strong> Após utilizar <strong>Transmitir Comando</strong>, você recupera sua utilização ao realizar outra ação ou atividade com o traço Manipulate. Essa recuperação não restaura comandos consumidos.</p>
+              </>}
+            />
+          </>
+        }}
       />
 
       <HerancaCard
