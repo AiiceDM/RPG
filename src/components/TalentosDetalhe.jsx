@@ -1121,7 +1121,8 @@ function Asura() {
                 <p><strong>Alcance.</strong> 30 pés.</p>
                 <p>Faça um ataque à distância contra uma criatura, utilizando Destreza e sua proficiência com armas simples. A sucata é considerada uma arma improvisada, mas você ignora a penalidade de −2 normalmente aplicada a esses ataques.</p>
                 <p>Em um acerto, você causa <strong>1d6 + seu modificador de Inteligência</strong> de dano Cortante, Perfurante ou Contundente, à sua escolha. O dano aumenta em 1d6 nos níveis 5, 9, 13 e 17.</p>
-                <p><strong>Propriedades Residuais.</strong> Caso tenha consumido uma Engenhoca durante o último minuto, você pode aplicar ao disparo a propriedade da última Engenhoca consumida. Declare sua utilização antes da rolagem. Cada Engenhoca consumida concede sua propriedade residual uma única vez, independentemente do resultado, sem impedir disparos convencionais ou sua posterior recuperação através de Reciclagem de Engenhocas.</p>
+                <p><strong>Propriedades Residuais.</strong> Ao consumir uma Engenhoca, você pode guardar um resíduo de <strong>Bulk L</strong> até suas próximas Preparações Diárias. Você pode descartá-lo a qualquer momento. Antes da rolagem de <strong>Descarte Balístico</strong>, você pode consumir um dos resíduos que carrega, à sua escolha, para aplicar a propriedade correspondente ao disparo, independentemente do resultado.</p>
+                <p>Disparos convencionais não exigem resíduos. Ao recuperar uma Engenhoca através de <strong>Reciclagem de Engenhocas</strong>, você perde o resíduo correspondente, caso ainda o possua.</p>
                 <details className="heranca-secao">
                   <summary>Consultar propriedades residuais</summary>
                   <div className="talento-tabela-rolagem" role="region" aria-label="Propriedades residuais das Engenhocas" tabIndex={0}>
