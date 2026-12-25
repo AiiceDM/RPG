@@ -1330,6 +1330,91 @@ body {
 .povo-texto h3 { margin-top: var(--s4); }
 .povo-texto h3:first-child { margin-top: 0; }
 
+/* Pelagens das Heranças Asura */
+.asura-subtitulo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 var(--s3);
+}
+
+.asura-subtitulo h4 {
+  font: 600 0.95rem/1.5 var(--font-gothic);
+  letter-spacing: 0.025em;
+  color: var(--fg-accent);
+}
+
+.asura-tracos p {
+  color: var(--fg);
+  line-height: 1.5;
+}
+
+.asura-pelagem {
+  display: flex;
+  position: relative;
+}
+
+.asura-tom {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 34px;
+  background: none;
+  border: 0;
+  border-radius: var(--r-sm);
+  cursor: pointer;
+}
+
+.asura-tom::before {
+  content: '';
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--tom);
+  border: 1px solid rgba(232,228,230,0.28);
+}
+
+.asura-tom:is(:hover, :focus-visible)::before {
+  outline: 1px solid var(--fg-gold);
+  outline-offset: 2px;
+}
+
+.asura-tom::after {
+  content: attr(aria-label);
+  position: absolute;
+  left: calc(100% + var(--s2));
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+  display: none;
+  padding: var(--s1) var(--s2);
+  font: 500 0.8rem/1.5 var(--font-ui);
+  color: var(--fg);
+  background: var(--surface);
+  border: 1px solid var(--border-gold);
+  border-radius: var(--r-sm);
+  pointer-events: none;
+}
+
+.asura-tom:hover::after,
+.asura-pelagem:not(:has(:hover)) .asura-tom:focus-visible::after { display: block; }
+
+@media (max-width: 540px) {
+  .asura-tom { position: relative; }
+  .asura-tom::after { inset: auto auto 100%; transform: none; }
+  .asura-tom:first-child::after { left: 0; }
+  .asura-tom:last-child::after { right: 0; }
+}
+
+@media (pointer: coarse) {
+  .asura-tom { width: clamp(28px, 9vw, 44px); height: 44px; }
+  .asura-tom:focus::after { display: block; }
+}
+
+@media (max-width: 350px) {
+  .asura-subtitulo { column-gap: var(--s1); }
+}
+
 @media (max-width: 600px) {
   .povo-secao-flex { flex-direction: column; }
   .povo-img-placeholder { width: 100%; min-width: unset; aspect-ratio: 16 / 9; }

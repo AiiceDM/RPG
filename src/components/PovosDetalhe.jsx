@@ -71,6 +71,29 @@ function Humano({ setPaginaAtual }) {
   </>;
 }
 
+function TracosAsura({ nome, tons, children }) {
+  return (
+    <section className="asura-tracos">
+      <div className="asura-subtitulo">
+        <h4>{nome}</h4>
+        <div className="asura-pelagem" role="group" aria-label={`Tons de pelagem do ${nome}`}>
+          {tons.map(([tom, cor]) => (
+            <button
+              key={tom}
+              type="button"
+              className="asura-tom"
+              aria-label={tom}
+              style={{ '--tom': cor }}
+              onClick={evento => evento.currentTarget.focus()}
+            />
+          ))}
+        </div>
+      </div>
+      <p>{children}</p>
+    </section>
+  );
+}
+
 function Asura() {
   return <>
     <blockquote>
@@ -80,31 +103,54 @@ function Asura() {
 
     <IdiomaPadrao />
 
-    <h2>História</h2>
-    <div className="povo-secao-flex">
-      <div className="povo-texto">
-        <p>Originalmente habitantes das profundezas de Tyria, os Asura governavam uma civilização subterrânea vasta e tecnologicamente superior, conectada por uma rede de portais mágicos. Esta era de ouro terminou abruptamente com o despertar do Dragão Ancião Primordus. Seus campeões, os Destruidores, inundaram as cavernas com fogo e magma, dizimando as grandes cidadelas. Forçados a fugir para a superfície, os sobreviventes emergiram não como refugiados desesperados, mas como conquistadores intelectuais prontos para reivindicar um novo domínio.</p>
-        <p>Recusando-se a viver na sujeira, os Asura ergueram Rata Sum, um monumento geométrico flutuante que serve como sua capital e centro de pesquisa. Esta metrópole cúbica abriga os três grandes Colégios (Estática, Dinâmica e Sinergética). De lá, eles controlam uma rede de Portais que conecta toda Tyria, tornando-se indispensáveis para o comércio e transporte global.</p>
-        <p>A conexão inata dos Asura com a Alquimia Eterna é uma bênção e uma maldição. Sua "Sensibilidade Arcana" faz com que percebam a magia de forma multissensorial — vendo auras e ouvindo frequências estáticas que outras raças ignoram. O resultado disso é uma enxaqueca crônica quase cultural. Para um Asura, o mundo é barulhento e visualmente poluído. Essa dor constante é a principal causa de sua personalidade notoriamente rabugenta, impaciente e mordaz.</p>
-        <p>Fisicamente diminutos, os Asura compensaram sua falta de força bruta com a Golemancia. Seus golens — construtos de pedra, metal e cristal — servem como protetores, trabalhadores e armas de guerra, permitindo que um único Asura exerça a força de um exército. Para eles, resolver um problema com os punhos é um sinal primitivo de falha cognitiva.</p>
-        <p>A sociedade Asura é construída sobre uma meritocracia implacável e uma arrogância cultural profunda. Eles veem as outras raças (a quem chamam pejorativamente de "Baakahs") como lentas e simplórias. Embora essa postura supremacista gere ressentimento entre Humanos, Charr e Norn, ninguém ousa desprezar os Asura, pois todos sabem que, sem a tecnologia dos portais e a genialidade de Rata Sum, Tyria pararia.</p>
-      </div>
-      <div className="povo-img-placeholder">🧬</div>
-    </div>
+    <h2>Origem e História</h2>
+    <p>Os Asura são originários das profundezas de Tyria, onde, durante incontáveis gerações, habitaram um vasto complexo de cavernas e galerias subterrâneas. Naturalmente adaptados à escuridão e hábeis escaladores, construíram suas primeiras cidades nas paredes de imensas cavernas, interligando diferentes níveis através de pontes suspensas e engenhosos mecanismos de elevação. Sua extraordinária inteligência, aliada a uma sensibilidade natural à magia, permitiu que identificassem as correntes de energia mágica que percorrem o interior de Tyria, conhecidas como Linhas Ley.</p>
+    <p>Os primeiros indícios da ruína dessa civilização manifestaram-se através de perturbações inexplicáveis no fluxo das Linhas Ley. O aumento progressivo da temperatura nas galerias mais profundas e o desaparecimento de sucessivas expedições antecederam a chegada dos Destruidores, criaturas de rocha e magma a serviço de Primordus, o Dragão Primordial do Fogo e da Destruição. Incapazes de conter seu avanço, os Asura abandonaram suas cidades e iniciaram um longo êxodo em direção à superfície.</p>
+    <p>Para um povo habituado à escuridão e ao confinamento das cavernas, a superfície revelou-se um ambiente particularmente hostil. A intensidade da luz solar e a imensidão do céu aberto causavam profundo desconforto aos sobreviventes, que encontraram abrigo sob as densas copas das florestas da Costa Maculada. Ao longo das gerações, os Asura adaptaram-se à vida na superfície, perdendo gradualmente a capacidade de enxergar na escuridão absoluta e parte das características que favoreciam sua sobrevivência no subterrâneo.</p>
+    <p>A lembrança da destruição de suas antigas cidades, entretanto, permaneceu viva entre as gerações seguintes. Ao planejarem a construção de uma nova capital, os Asura decidiram que jamais voltariam a confiar a segurança de sua civilização ao solo sob seus pés. Após identificarem uma extensa convergência de Linhas Ley na região, desenvolveram mecanismos capazes de canalizar sua energia para suspender estruturas de proporções cada vez maiores. Assim nasceu Rata Sum, a monumental cidade cúbica que hoje flutua acima das mesmas florestas que outrora ofereceram abrigo aos seus ancestrais.</p>
 
-    <h2>Heranças</h2>
-    <div className="povo-secao-flex">
-      <div className="povo-img-placeholder">🧬</div>
-      <div className="povo-texto">
-        <ul>
-          <li><strong>Eletrostático:</strong> Nascido em laboratórios de alta energia, você não apenas resiste à eletricidade — você a consome e libera como uma arma.</li>
-          <li><strong>Habitante da Escuridão:</strong> Seus genes carregam a memória da vida no subsolo profundo, antes da expulsão por Primordus. Seus olhos são maiores e mais sensíveis, adaptados para o invisível.</li>
-          <li><strong>Audição Absoluta:</strong> Suas orelhas captam o campo de batalha como uma partitura, processando a posição exata dos inimigos mesmo sem vê-los.</li>
-          <li><strong>Mente Blindada:</strong> A enxaqueca constante causada pela Sensibilidade Arcana fez você desenvolver uma barreira mental natural. Sua mente é uma fortaleza de teimosia e foco.</li>
-          <li><strong>Hiper-Processador:</strong> Seus neurônios disparam em uma frequência mais alta que a das outras raças. Você vê o combate como uma equação matemática a ser resolvida, processando fraquezas em milissegundos.</li>
-        </ul>
-      </div>
-    </div>
+    <h2>Anatomia e Fisiologia</h2>
+    <p>Os Asura são criaturas de pequena estatura, medindo entre 60 centímetros e 1 metro de altura. Possuem membros delgados, cabeças proporcionalmente grandes, olhos expressivos e pequenos dentes pontiagudos. Uma pelagem curta e aveludada recobre seus corpos, enquanto suas longas orelhas móveis frequentemente denunciam emoções que suas expressões faciais tentam disfarçar.</p>
+    <p>Com uma expectativa de vida entre 80 e 150 anos, os Asura possuem uma sensibilidade natural às manifestações mágicas desde o nascimento. Assim como a exposição à luz intensa pode ofuscar a visão, o excesso de estímulos mágicos pode provocar dores de cabeça, desorientação e dificuldades de concentração.</p>
+
+    <h3>Particularidades das Heranças</h3>
+    <p>A coloração da pelagem e determinadas características anatômicas variam conforme a Herança de cada indivíduo, embora a ascendência familiar também influencie sua aparência.</p>
+
+    <TracosAsura nome="Taumacinético" tons={[
+      ['Pêssego', '#E4B299'], ['Cobre', '#BC704D'], ['Terracota', '#AA4E3C'], ['Carmim', '#8B3440'], ['Mogno', '#552B2C']
+    ]}>
+      Possui uma constituição mais robusta, orelhas inclinadas para trás e faixas longitudinais de pigmentação escura nos antebraços.
+    </TracosAsura>
+
+    <TracosAsura nome="Elementalista" tons={[
+      ['Marfim', '#EFE1C6'], ['Mel', '#E0B562'], ['Âmbar', '#D69242'], ['Cobre', '#BC704D'], ['Canela', '#884A32']
+    ]}>
+      Apresenta manchas irregulares na pelagem e íris ramificadas cuja coloração varia conforme sua Hipótese Elemental.
+    </TracosAsura>
+
+    <TracosAsura nome="Tecnosináptico" tons={[
+      ['Prata', '#C5C9CB'], ['Zinco', '#A2AEAB'], ['Aço', '#748998'], ['Ardósia', '#535D6C'], ['Grafite', '#393941']
+    ]}>
+      As orelhas se dividem em duas pontas, e pequenas pintas formam desenhos simétricos nas têmporas.
+    </TracosAsura>
+
+    <TracosAsura nome="Nexial" tons={[
+      ['Névoa', '#D6DDEA'], ['Celeste', '#9DBEDB'], ['Aço', '#748998'], ['Safira', '#496A9F'], ['Índigo', '#3E416D']
+    ]}>
+      Os anéis concêntricos que circundam as pupilas se repetem na pelagem junto à base das orelhas.
+    </TracosAsura>
+
+    <TracosAsura nome="Confluente" tons={[
+      ['Pérola', '#F6F1EB'], ['Névoa', '#D6DDEA'], ['Rosé', '#E6C5C3'], ['Lavanda', '#BAADCF'], ['Malva', '#98778F']
+    ]}>
+      Possui pelagem particularmente macia e orelhas longas e pendentes, cujos movimentos tendem a se sincronizar com os de outros Asura durante uma conversa.
+    </TracosAsura>
+
+    <TracosAsura nome="Telúrico" tons={[
+      ['Marfim', '#EFE1C6'], ['Areia', '#D3BA96'], ['Argila', '#AD896F'], ['Castanho', '#785446'], ['Basalto', '#4A4140']
+    ]}>
+      Seus grandes olhos escuros, unhas curvas e pelagem espessa preservam características dos antigos habitantes das profundezas de Tyria.
+    </TracosAsura>
   </>;
 }
 
