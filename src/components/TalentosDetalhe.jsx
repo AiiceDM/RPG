@@ -1101,7 +1101,77 @@ function Asura() {
           <p><strong>Reciclagem de Engenhocas:</strong> Faça um teste de Crafting contra a DC padrão do seu nível. Em um Sucesso, recupere uma Engenhoca consumida desde suas últimas Preparações Diárias. Em um Sucesso Crítico, recupere duas Engenhocas consumidas.</p>
           <p>Após resolver qualquer um dos efeitos, você fica Stupefied 1.</p>
         </>}
-        talentos={talentosPendentes}
+        talentos={{
+          ...talentosPendentes,
+          1: <>
+            <TalentoCard
+              titulo="Engenharia Reversa"
+              tags="Asura · Tecnosináptico · Combate · Sobrecarga"
+              descricao="Mesmo após cumprirem sua finalidade, suas invenções ainda possuem componentes de valor inestimável. Com alguns ajustes improvisados e uma rápida análise de suas propriedades, você consegue transformar sucatas aparentemente inúteis em projéteis surpreendentemente eficientes."
+              efeito={<>
+                <p>Você recebe a ação <strong>Descarte Balístico</strong>.</p>
+                <p><strong>Descarte Balístico</strong> (1 Ação)<br />
+                  <code>[Attack] [Concentrate]</code><br />
+                  <strong>Requisitos.</strong> Você iniciou seu turno Stupefied, ainda possui essa condição e não gastou nenhuma das ações disponíveis neste turno. Você possui pelo menos uma Engenhoca consumida e ainda não recuperada desde suas últimas Preparações Diárias.</p>
+                <p><strong>Alcance.</strong> 30 pés.</p>
+                <p>Faça um ataque à distância contra uma criatura, utilizando Destreza e sua proficiência com armas simples. A sucata é considerada uma arma improvisada, mas você ignora a penalidade de −2 normalmente aplicada a esses ataques.</p>
+                <p>Em um acerto, você causa <strong>1d6 + seu modificador de Inteligência</strong> de dano Cortante, Perfurante ou Contundente, à sua escolha. O dano aumenta em 1d6 nos níveis 5, 9, 13 e 17.</p>
+                <p><strong>Propriedades Residuais.</strong> Caso tenha consumido uma Engenhoca durante o último minuto, você pode aplicar ao disparo a propriedade da última Engenhoca consumida. Declare sua utilização antes da rolagem. Cada Engenhoca consumida concede sua propriedade residual uma única vez, independentemente do resultado, sem impedir disparos convencionais ou sua posterior recuperação através de Reciclagem de Engenhocas.</p>
+                <details className="heranca-secao">
+                  <summary>Consultar propriedades residuais</summary>
+                  <div className="talento-tabela-rolagem" role="region" aria-label="Propriedades residuais das Engenhocas" tabIndex={0}>
+                    <table aria-label="Propriedades residuais de Descarte Balístico">
+                      <thead>
+                        <tr><th scope="col">Engenhoca</th><th scope="col">Propriedade Residual</th></tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td><strong>Restaurador de Integridade Estrutural</strong></td>
+                          <td>Ao acertar uma criatura Large ou menor, empurre-a 5 pés para longe de você, ou 10 pés em um Sucesso Crítico.</td>
+                        </tr>
+                        <tr>
+                          <td><strong>Corretor Vetorial de Trajetória</strong></td>
+                          <td>O ataque ignora os benefícios de Lesser Cover e Standard Cover.</td>
+                        </tr>
+                        <tr>
+                          <td><strong>Proxy Taumatúrgico</strong></td>
+                          <td>O alcance do disparo aumenta para 60 pés.</td>
+                        </tr>
+                        <tr>
+                          <td><strong>Compensador de Momento Reverso</strong></td>
+                          <td>Você pode substituir a jogada de ataque por um salvamento básico de Reflex contra uma DC igual a 10 + seu modificador de Inteligência + seu bônus de proficiência com armas simples. Nesse caso, a habilidade perde o traço Attack e não aumenta sua MAP.</td>
+                        </tr>
+                        <tr>
+                          <td><strong>Redistribuidor de Momento Angular</strong></td>
+                          <td>Escolha um segundo inimigo adjacente ao alvo. Utilize as mesmas rolagens de ataque e dano, comparando individualmente suas CAs. O alvo secundário sofre metade do dano. O disparo conta como um único ataque para fins de MAP.</td>
+                        </tr>
+                        <tr>
+                          <td><strong>Estabilizador Somático de Contingência</strong></td>
+                          <td>Ao acertar, um aliado adjacente ao alvo recupera PV iguais à metade do dano causado. Para determinar a cura, trate um Sucesso Crítico como um Sucesso. Não beneficia criaturas com Void Healing.</td>
+                        </tr>
+                        <tr>
+                          <td><strong>Sonda Parallax</strong></td>
+                          <td>Ao acertar, o alvo fica Off-Guard contra o próximo Strike realizado contra ele até o início do seu próximo turno.</td>
+                        </tr>
+                        <tr>
+                          <td><strong>Fixador Vetorial Autônomo</strong></td>
+                          <td>Ao acertar, o alvo sofre uma penalidade de circunstância de 10 pés em seus deslocamentos durante 1 minuto. Ele pode gastar 1 ação com o traço Manipulate para encerrar o efeito antecipadamente.</td>
+                        </tr>
+                        <tr>
+                          <td><strong>Matriz Instrumental Polimórfica</strong></td>
+                          <td>Os dados de dano do disparo aumentam de d6 para d8.</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </details>
+                <p><strong>Sobrecarga Mental.</strong> Após resolver <strong>Descarte Balístico</strong>, reduza em 1 o valor de Stupefied recebido através de habilidades Asura.</p>
+                <p><strong>Interação com Inventor.</strong> Se você possuir a classe Inventor, pode superaquecer os componentes utilizados em <strong>Descarte Balístico</strong>, causando <strong>1 ponto de dano de Fogo adicional por dado de dano base do disparo</strong>.</p>
+                <p><strong>Recuperação.</strong> Após utilizar <strong>Descarte Balístico</strong>, você recupera sua utilização ao realizar outra ação ou atividade com o traço Manipulate. Essa recuperação não restaura propriedades residuais consumidas.</p>
+              </>}
+            />
+          </>
+        }}
       />
 
       <HerancaCard
