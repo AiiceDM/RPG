@@ -1047,50 +1047,55 @@ function Asura() {
           <p><strong>Descrição.</strong> Sua mente transforma problemas cotidianos em protótipos descartáveis. Algumas peças, uma boa hipótese e uma quantidade questionável de confiança costumam ser suficientes para produzir exatamente a ferramenta necessária.</p>
           <p><strong>Efeito.</strong> Durante suas Preparações Diárias, escolha 3 Engenhocas diferentes da tabela abaixo e construa uma unidade de cada uma. Cada Engenhoca possui Bulk L, é consumida após sua utilização e não pode ser escolhida mais de uma vez durante as mesmas Preparações Diárias.</p>
           <p>Você não pode ativar Engenhocas enquanto estiver Stupefied. Para ativar uma Engenhoca, ela deve estar a até 30 pés de você e em sua linha de visão, salvo quando especificado o contrário. Caso ative uma segunda Engenhoca durante a mesma rodada, após resolver seus efeitos você fica Stupefied 1.</p>
-          <table aria-label="Engenhocas do Tecnosináptico">
-            <thead>
-              <tr><th scope="col">Engenhoca</th><th scope="col">Efeito</th></tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Restaurador de Integridade Estrutural</strong></td>
-                <td>Acople a Engenhoca a um escudo. Quando o escudo sofrer dano através de Shield Block, você pode ativá-la como reação para restaurar 4 HP ao escudo após o dano ser aplicado. A restauração aumenta para 8 como Expert em Crafting, 12 como Master e 16 como Legendary. Caso você tenha utilizado sua reação para realizar o Shield Block, pode ativar a Engenhoca como parte dessa mesma reação.</td>
-              </tr>
-              <tr>
-                <td><strong>Corretor Vetorial de Trajetória</strong></td>
-                <td>Acoplar esta Engenhoca a uma munição exige 1 ação com o traço Manipulate. Quando a munição for utilizada em um Strike, você pode consumir a Engenhoca para ignorar o bônus de AC concedido por Lesser Cover, Standard Cover ou Greater Cover. Ela não permite atingir um alvo completamente protegido por cobertura.</td>
-              </tr>
-              <tr>
-                <td><strong>Proxy Taumatúrgico</strong></td>
-                <td>A Engenhoca pode ser carregada por uma criatura, presa a um objeto ou permanecer em qualquer outro local adequado. Quando você conjurar uma magia, pode consumi-la como ação livre para considerar a posição do Proxy como a origem da magia ao determinar alcance e linha de efeito. Não funciona com magias de alcance pessoal ou Emanations.</td>
-              </tr>
-              <tr>
-                <td><strong>Compensador de Momento Reverso</strong></td>
-                <td>Acople a Engenhoca a uma arma com Backswing. Quando o usuário dessa arma acertar um Strike após ter falhado em um Strike anterior com ela durante o mesmo turno, você pode consumir a Engenhoca como reação para adicionar 1d4 de dano ao ataque. O dano aumenta em 1d4 nos níveis 5, 9, 13 e 17. Você não precisa ser o usuário da arma para ativá-la.</td>
-              </tr>
-              <tr>
-                <td><strong>Redistribuidor de Momento Angular</strong></td>
-                <td>Acople a Engenhoca a uma arma com Sweep. Quando o usuário obtiver uma Falha, mas não uma Falha Crítica, em um Strike contra uma segunda ou terceira criatura diferente durante seu turno, você pode consumir a Engenhoca como reação. O alvo sofre 1d4 de dano do mesmo tipo físico da arma. O dano aumenta em 1d4 nos níveis 5, 9, 13 e 17. Você não precisa ser o usuário da arma para ativá-la.</td>
-              </tr>
-              <tr>
-                <td><strong>Estabilizador Somático de Contingência</strong></td>
-                <td>Acople a Engenhoca a uma criatura. Quando o portador sofrer dano físico de um acerto crítico e permanecer acima de 0 HP, você pode consumi-la como reação para restaurar 1d6 HP. A cura aumenta em 1d6 nos níveis 5, 9, 13 e 17. Esta Engenhoca não pode curar criaturas com o traço Void Healing.</td>
-              </tr>
-              <tr>
-                <td><strong>Sonda Parallax</strong></td>
-                <td>Com 1 ação, lance a Sonda em um espaço desocupado a até 30 pés. Até o início do seu próximo turno, você pode enxergar e ouvir a partir do espaço ocupado por ela. A Sonda não exige linha de visão após ser lançada. Ao final do efeito, ela é consumida.</td>
-              </tr>
-              <tr>
-                <td><strong>Fixador Vetorial Autônomo</strong></td>
-                <td>Com 1 ação, dispare o Fixador contra uma superfície adequada. Ele cria um ponto de ancoragem capaz de prender uma corda e auxiliar em escaladas, descidas, travessias ou sustentação de objetos. O Fixador permanece funcional por 10 minutos ou até você desativá-lo, sendo então consumido.</td>
-              </tr>
-              <tr>
-                <td><strong>Matriz Instrumental Polimórfica</strong></td>
-                <td>Com 1 ação, transforme a Engenhoca em um healer's toolkit, thieves' toolkit, picareta, pá, ferramentas simples de construção ou pé de cabra. Ela fornece os instrumentos necessários para uma única atividade ou tarefa apropriada, sem conceder bônus de item, sendo consumida ao final dessa utilização.</td>
-              </tr>
-            </tbody>
-          </table>
-          <p>A progressão de dano e cura das Engenhocas correspondentes é de 1 dado nos níveis 1 a 4, 2 dados no 5º nível, 3 dados no 9º, 4 dados no 13º e 5 dados no 17º.</p>
+          <details className="heranca-secao">
+            <summary>Consultar Engenhocas</summary>
+            <div className="talento-tabela-rolagem" role="region" aria-label="Efeitos das Engenhocas" tabIndex={0}>
+              <table aria-label="Engenhocas do Tecnosináptico">
+                <thead>
+                  <tr><th scope="col">Engenhoca</th><th scope="col">Efeito</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Restaurador de Integridade Estrutural</strong></td>
+                    <td>Acople a Engenhoca a um escudo. Quando o escudo sofrer dano através de Shield Block, você pode ativá-la como reação para restaurar 4 HP ao escudo após o dano ser aplicado. A restauração aumenta para 8 como Expert em Crafting, 12 como Master e 16 como Legendary. Caso você tenha utilizado sua reação para realizar o Shield Block, pode ativar a Engenhoca como parte dessa mesma reação.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Corretor Vetorial de Trajetória</strong></td>
+                    <td>Acoplar esta Engenhoca a uma munição exige 1 ação com o traço Manipulate. Quando a munição for utilizada em um Strike, você pode consumir a Engenhoca para ignorar o bônus de AC concedido por Lesser Cover, Standard Cover ou Greater Cover. Ela não permite atingir um alvo completamente protegido por cobertura.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Proxy Taumatúrgico</strong></td>
+                    <td>A Engenhoca pode ser carregada por uma criatura, presa a um objeto ou permanecer em qualquer outro local adequado. Quando você conjurar uma magia, pode consumi-la como ação livre para considerar a posição do Proxy como a origem da magia ao determinar alcance e linha de efeito. Não funciona com magias de alcance pessoal ou Emanations.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Compensador de Momento Reverso</strong></td>
+                    <td>Acople a Engenhoca a uma arma com Backswing. Quando o usuário dessa arma acertar um Strike após ter falhado em um Strike anterior com ela durante o mesmo turno, você pode consumir a Engenhoca como reação para adicionar 1d4 de dano ao ataque. O dano aumenta em 1d4 nos níveis 5, 9, 13 e 17. Você não precisa ser o usuário da arma para ativá-la.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Redistribuidor de Momento Angular</strong></td>
+                    <td>Acople a Engenhoca a uma arma com Sweep. Quando o usuário obtiver uma Falha, mas não uma Falha Crítica, em um Strike contra uma segunda ou terceira criatura diferente durante seu turno, você pode consumir a Engenhoca como reação. O alvo sofre 1d4 de dano do mesmo tipo físico da arma. O dano aumenta em 1d4 nos níveis 5, 9, 13 e 17. Você não precisa ser o usuário da arma para ativá-la.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Estabilizador Somático de Contingência</strong></td>
+                    <td>Acople a Engenhoca a uma criatura. Quando o portador sofrer dano físico de um acerto crítico e permanecer acima de 0 HP, você pode consumi-la como reação para restaurar 1d6 HP. A cura aumenta em 1d6 nos níveis 5, 9, 13 e 17. Esta Engenhoca não pode curar criaturas com o traço Void Healing.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Sonda Parallax</strong></td>
+                    <td>Com 1 ação, lance a Sonda em um espaço desocupado a até 30 pés. Até o início do seu próximo turno, você pode enxergar e ouvir a partir do espaço ocupado por ela. A Sonda não exige linha de visão após ser lançada. Ao final do efeito, ela é consumida.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Fixador Vetorial Autônomo</strong></td>
+                    <td>Com 1 ação, dispare o Fixador contra uma superfície adequada. Ele cria um ponto de ancoragem capaz de prender uma corda e auxiliar em escaladas, descidas, travessias ou sustentação de objetos. O Fixador permanece funcional por 10 minutos ou até você desativá-lo, sendo então consumido.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Matriz Instrumental Polimórfica</strong></td>
+                    <td>Com 1 ação, transforme a Engenhoca em um healer's toolkit, thieves' toolkit, picareta, pá, ferramentas simples de construção ou pé de cabra. Ela fornece os instrumentos necessários para uma única atividade ou tarefa apropriada, sem conceder bônus de item, sendo consumida ao final dessa utilização.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="heranca-secao-corpo">A progressão de dano e cura das Engenhocas correspondentes é de 1 dado nos níveis 1 a 4, 2 dados no 5º nível, 3 dados no 9º, 4 dados no 13º e 5 dados no 17º.</p>
+          </details>
         </>}
         sing4={<>
           <p><strong>Descrição.</strong> Para você, uma engenhoca utilizada não é necessariamente uma engenhoca perdida. Sob pressão, sua mente consegue reconstruir componentes descartados ou executar reparos que normalmente exigiriam muito mais cuidado, embora esse processamento acelerado cobre seu preço.</p>
