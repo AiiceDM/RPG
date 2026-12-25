@@ -1005,7 +1005,27 @@ function Asura() {
           <p><strong>Decodificação Elemental</strong> (Reação)<br /><code>[Arcane] [Concentrate]</code><br /><strong>Frequência:</strong> Uma vez por hora<br /><strong>Gatilho:</strong> Você sofreria dano correspondente ao elemento de sua Hipótese Elemental, causado por uma criatura hostil ou hazard.</p>
           <p>Reduza o dano recebido em uma quantidade igual a 2 × seu nível. Em seguida, recupere o uso de Metáfora Elemental e fique Stupefied 1. Caso já possua um valor maior de Stupefied, ele não é reduzido.</p>
         </>}
-        talentos={talentosPendentes}
+        talentos={{
+          ...talentosPendentes,
+          1: <>
+            <TalentoCard
+              titulo="Bifurcação Elemental"
+              tags="Asura · Elementalista · Combate · Sobrecarga"
+              descricao="Você aprendeu a converter o excesso de atividade mental em uma concentração excepcional de energia elemental. Ao atingir seu limite de estabilidade, essa energia se propaga para além do ponto de impacto, manifestando-se em labaredas, fragmentos cristalinos ou arcos elétricos, conforme sua Hipótese Elemental."
+              efeito={<>
+                <p>Você recebe a ação <strong>Bifurcação</strong>.</p>
+                <p><strong>Bifurcação</strong> (1 Ação)<br />
+                  <code>[Arcane] [Concentrate]</code><br />
+                  <strong>Requisitos.</strong> Você iniciou seu turno Stupefied, ainda possui essa condição e não gastou nenhuma das ações disponíveis neste turno.</p>
+                <p>Até o final do seu turno atual, a próxima utilização de <strong>Axioma Elemental</strong> tem seu alcance aumentado para <strong>60 pés</strong> e seus dados de dano aumentados de d4 para <strong>d6</strong>.</p>
+                <p>Ademais, você pode escolher uma segunda criatura inimiga adjacente ao alvo principal. Utilize a mesma jogada de ataque de magia e a mesma rolagem de dano para ambas as criaturas, comparando o resultado do ataque individualmente com suas respectivas CAs. O dano causado ao alvo secundário é reduzido à <strong>metade</strong>.</p>
+                <p>A Multiple Attack Penalty não aumenta entre os alvos e essa conjuração conta como um único ataque para fins de determinação dessa penalidade.</p>
+                <p><strong>Sobrecarga Mental.</strong> Após resolver <strong>Bifurcação</strong>, reduza em 1 o valor de Stupefied recebido através de habilidades Asura.</p>
+                <p><strong>Recuperação.</strong> Após utilizar <strong>Bifurcação</strong>, você recupera sua utilização ao realizar outra ação ou atividade com o traço Manipulate.</p>
+              </>}
+            />
+          </>
+        }}
       />
 
       <HerancaCard
