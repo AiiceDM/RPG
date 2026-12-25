@@ -967,7 +967,7 @@ function Asura() {
                 <p>Esta habilidade não constitui um Strike e não sofre nem aumenta sua Multiple Attack Penalty.</p>
                 <p><strong>Sobrecarga Mental.</strong> Após resolver esta habilidade, reduza em 1 o valor de Stupefied recebido através de habilidades Asura.</p>
                 <p><strong>Interação com Magus.</strong> Uma vez a cada 10 minutos, ao concluir <strong>Propagar Impacto</strong>, você pode recarregar seu Spellstrike.</p>
-                <p><strong>Recuperação.</strong> Após utilizar <strong>Propagar Impacto</strong>, você recupera sua utilização ao realizar outra ação ou atividade com o traço Manipulate.</p>
+                <p><strong>Recuperação.</strong> Gaste <strong>1 ação</strong> exclusivamente para recuperar o uso de <strong>Propagar Impacto</strong>. Essa ação tem o traço <strong>Manipulate</strong>. Outras ações ou atividades com esse traço não a substituem.</p>
               </>}
             />
           </>
@@ -1021,7 +1021,7 @@ function Asura() {
                 <p>Ademais, você pode escolher uma segunda criatura inimiga adjacente ao alvo principal. Utilize a mesma jogada de ataque de magia e a mesma rolagem de dano para ambas as criaturas, comparando o resultado do ataque individualmente com suas respectivas CAs. O dano causado ao alvo secundário é reduzido à <strong>metade</strong>.</p>
                 <p>A Multiple Attack Penalty não aumenta entre os alvos e essa conjuração conta como um único ataque para fins de determinação dessa penalidade.</p>
                 <p><strong>Sobrecarga Mental.</strong> Após resolver <strong>Bifurcação</strong>, reduza em 1 o valor de Stupefied recebido através de habilidades Asura.</p>
-                <p><strong>Recuperação.</strong> Após utilizar <strong>Bifurcação</strong>, você recupera sua utilização ao realizar outra ação ou atividade com o traço Manipulate.</p>
+                <p><strong>Recuperação.</strong> Gaste <strong>1 ação</strong> exclusivamente para recuperar o uso de <strong>Bifurcação</strong>. Essa ação tem o traço <strong>Manipulate</strong>. Outras ações ou atividades com esse traço não a substituem.</p>
               </>}
             />
           </>
@@ -1167,7 +1167,7 @@ function Asura() {
                 </details>
                 <p><strong>Sobrecarga Mental.</strong> Após resolver <strong>Descarte Balístico</strong>, reduza em 1 o valor de Stupefied recebido através de habilidades Asura.</p>
                 <p><strong>Interação com Inventor.</strong> Se você possuir a classe Inventor, pode superaquecer os componentes utilizados em <strong>Descarte Balístico</strong>, causando <strong>1 ponto de dano de Fogo adicional por dado de dano base do disparo</strong>.</p>
-                <p><strong>Recuperação.</strong> Após utilizar <strong>Descarte Balístico</strong>, você recupera sua utilização ao realizar outra ação ou atividade com o traço Manipulate. Essa recuperação não restaura propriedades residuais consumidas.</p>
+                <p><strong>Recuperação.</strong> Gaste <strong>1 ação</strong> exclusivamente para recuperar o uso de <strong>Descarte Balístico</strong>. Essa ação tem o traço <strong>Manipulate</strong>. Outras ações ou atividades com esse traço não a substituem. Essa recuperação não restaura propriedades residuais consumidas.</p>
               </>}
             />
           </>
@@ -1219,7 +1219,7 @@ function Asura() {
                 <p><strong>Alcance.</strong> 15 pés.</p>
                 <p>Escolha uma criatura voluntária que você possa ver dentro do alcance. Você abre dois portais interligados, fazendo com que você e a criatura escolhida troquem instantaneamente de posição através de teletransporte. Após a troca, a criatura escolhida fica <strong>temporariamente imune à sua Permutação durante 1 hora</strong>.</p>
                 <p><strong>Sobrecarga Mental.</strong> Após resolver <strong>Permutação</strong>, reduza em 1 o valor de Stupefied recebido através de habilidades Asura.</p>
-                <p><strong>Recuperação.</strong> Após utilizar <strong>Permutação</strong>, você recupera sua utilização ao realizar outra ação ou atividade com o traço Manipulate.</p>
+                <p><strong>Recuperação.</strong> Gaste <strong>1 ação</strong> exclusivamente para recuperar o uso de <strong>Permutação</strong>. Essa ação tem o traço <strong>Manipulate</strong>. Outras ações ou atividades com esse traço não a substituem.</p>
               </>}
             />
           </>
@@ -1288,7 +1288,7 @@ function Asura() {
                 </div>
                 <p>O aliado deve atender aos requisitos da ação ou atividade realizada. Cada comando possui uma utilização individual, independentemente da criatura escolhida.</p>
                 <p><strong>Sobrecarga Mental.</strong> Após resolver <strong>Transmitir Comando</strong>, reduza em 1 o valor de Stupefied recebido através de habilidades Asura. Caso essa redução remova completamente a condição Stupefied, você estabelece automaticamente uma <strong>Conexão Sináptica</strong> com o aliado que executou o comando, sem gastar ações adicionais.</p>
-                <p><strong>Recuperação.</strong> Após utilizar <strong>Transmitir Comando</strong>, você recupera sua utilização ao realizar outra ação ou atividade com o traço Manipulate. Essa recuperação não restaura comandos consumidos.</p>
+                <p><strong>Recuperação.</strong> Gaste <strong>1 ação</strong> exclusivamente para recuperar o uso de <strong>Transmitir Comando</strong>. Essa ação tem o traço <strong>Manipulate</strong>. Outras ações ou atividades com esse traço não a substituem. Essa recuperação não restaura comandos consumidos.</p>
               </>}
             />
           </>
@@ -1365,7 +1365,7 @@ function Asura() {
                 <p>Escolha dois quadrados adjacentes sobre uma superfície sólida dentro do alcance. Você provoca uma deformação temporária em sua geometria, transformando ambos os espaços em <strong>terreno difícil até o início do seu próximo turno</strong>.</p>
                 <p>Cada criatura Large ou menor em contato com a superfície afetada no momento da manifestação deve realizar um único salvamento de Reflex. Em uma Falha, a criatura cai <strong>Prone</strong>. Em uma Falha Crítica, ela também sofre <strong>1d6 de dano contundente</strong>.</p>
                 <p><strong>Sobrecarga Mental.</strong> Após resolver <strong>Desnivelar</strong>, reduza em 1 o valor de Stupefied recebido através de habilidades Asura.</p>
-                <p><strong>Recuperação.</strong> Após utilizar <strong>Desnivelar</strong>, você recupera sua utilização ao realizar outra ação ou atividade com o traço Manipulate.</p>
+                <p><strong>Recuperação.</strong> Gaste <strong>1 ação</strong> exclusivamente para recuperar o uso de <strong>Desnivelar</strong>. Essa ação tem o traço <strong>Manipulate</strong>. Outras ações ou atividades com esse traço não a substituem.</p>
               </>}
             />
           </>
