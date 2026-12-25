@@ -890,6 +890,23 @@ function Asura() {
                   <p><strong>Recuperação.</strong> Ao final de um turno seu posterior à utilização deste talento, caso não tenha tentado conjurar nenhuma magia durante aquele turno, exceto truques, você recupera imediatamente a utilização de <strong>Induzir Sobrecarga</strong>.</p>
                 </>}
               />
+              <TalentoCard
+                titulo="Espectrometria"
+                tags="Asura · Detecção · Investigação · Conhecimento"
+                descricao="Sua sensibilidade às oscilações arcanas permite que você reconheça padrões mágicos de complexidade incomum. Ao intensificar sua percepção, você consegue distinguir diferentes manifestações simultaneamente e reconhecer vestígios de energia que permanecem impregnados no ambiente."
+                efeito={<>
+                  <p>Uma vez por hora, ao escolher <strong>Forçar sua Sensibilidade</strong> durante a conjuração de <strong>Detect Magic</strong>, você pode receber os benefícios do próximo patamar de Heightened disponível para essa magia, sem alterar seu Rank efetivo. A partir do <strong>7º nível</strong>, quando já possui acesso aos benefícios de Heightened (4th), você recebe a seguinte melhoria exclusiva ao utilizar este talento.</p>
+                  <p><strong>Heightened (5th).</strong> Você recebe os benefícios de Heightened (4th), mas consegue determinar o Rank ou nível e a localização de até <strong>três fontes mágicas distintas</strong>, começando pelas mais poderosas. Em caso de empate, o GM determina quais fontes são identificadas.</p>
+                  <p><strong>Resíduos Mágicos.</strong> Ao aplicar Heightened (5th), você também percebe a presença de resíduos deixados por magias conjuradas dentro da área abrangida pela emanação durante a última hora, cujos efeitos já tenham terminado. Esses resíduos não são contabilizados entre as três fontes mágicas detectadas. Você pode escolher ignorar resíduos provenientes de manifestações mágicas das quais esteja plenamente ciente.</p>
+                  <p>Caso detecte resíduos mágicos, o GM realiza um único teste secreto de <strong>Arcana</strong> em seu nome, utilizando a DC padrão correspondente ao Rank da magia que originou os resíduos mais poderosos detectados.</p>
+                  <ul>
+                    <li><strong>Sucesso Crítico.</strong> Você identifica a tradição mágica, o Rank da magia e o tempo aproximado transcorrido desde sua conjuração.</li>
+                    <li><strong>Sucesso.</strong> Você identifica a tradição mágica e o Rank da magia.</li>
+                    <li><strong>Falha.</strong> Você reconhece apenas a presença de resíduos mágicos.</li>
+                    <li><strong>Falha Crítica.</strong> Você recebe informações equivocadas sobre a tradição mágica ou o Rank da magia, a critério do GM.</li>
+                  </ul>
+                </>}
+              />
             </>
           }}
         </TalentosNiveis>
