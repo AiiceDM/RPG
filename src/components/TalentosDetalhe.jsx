@@ -864,7 +864,7 @@ function Asura() {
               />
               <TalentoCard
                 titulo="Repositório"
-                tags="Asura"
+                tags="Asura · Magia Inata · Versatilidade · Sobrecarga"
                 descricao="Para você, as diferentes tradições mágicas representam maneiras distintas de manipular os mesmos princípios fundamentais da magia. Através de cálculos e experimentações, você desenvolveu um método próprio para reproduzir fenômenos mágicos de diferentes origens."
                 efeito={<>
                   <p>Ao adquirir este talento, escolha duas tradições mágicas diferentes entre Arcana, Divina, Ocultista e Primal. Escolha uma magia diferente de <strong>Rank 1</strong> de cada uma das tradições selecionadas. Essas escolhas são permanentes.</p>
