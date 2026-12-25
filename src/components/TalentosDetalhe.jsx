@@ -862,6 +862,16 @@ function Asura() {
                   <p>Ao final do turno em que utilizar <strong>Scan</strong>, você fica <strong>Stunned 1</strong>, independentemente do resultado do teste de Recall Knowledge.</p>
                 </>}
               />
+              <TalentoCard
+                titulo="Repositório"
+                tags="Asura"
+                descricao="Para você, as diferentes tradições mágicas representam maneiras distintas de manipular os mesmos princípios fundamentais da magia. Através de cálculos e experimentações, você desenvolveu um método próprio para reproduzir fenômenos mágicos de diferentes origens."
+                efeito={<>
+                  <p>Ao adquirir este talento, escolha duas tradições mágicas diferentes entre Arcana, Divina, Ocultista e Primal. Escolha uma magia diferente de <strong>Rank 1</strong> de cada uma das tradições selecionadas. Essas escolhas são permanentes.</p>
+                  <p>Você recebe ambas as magias como magias inatas de suas respectivas tradições, utilizando <strong>Inteligência</strong> como atributo de conjuração. Essas magias compartilham uma única utilização por <strong>Preparações Diárias</strong>, permitindo que você escolha qual delas conjurar a cada utilização. Ambas permanecem no Rank 1 quando conjuradas através deste talento.</p>
+                  <p><strong>Sobrecarga Mental.</strong> Uma vez por Preparações Diárias, caso já tenha consumido a utilização compartilhada deste talento e falhe no Flat Check de Stupefied ao conjurar uma magia, você recupera essa utilização, independentemente de a magia ser interrompida ou conjurada normalmente. Caso a magia conjurada seja um truque, essa recuperação somente pode ocorrer durante um combate.</p>
+                </>}
+              />
             </>
           }}
         </TalentosNiveis>
