@@ -948,7 +948,30 @@ function Asura() {
           <p>O truque é resolvido normalmente, em vez de ser interrompido. Se causar dano, acrescente 1d6 por ponto de Stupefied, até 3d6, de um dos tipos de dano do truque, à sua escolha.</p>
           <p>Após resolver completamente Convergência de Impacto ou Spellstrike, reduza a 0 todo o Stupefied recebido através de habilidades Asura.</p>
         </>}
-        talentos={talentosPendentes}
+        talentos={{
+          ...talentosPendentes,
+          1: <>
+            <TalentoCard
+              titulo="Extrapolação Cinética"
+              tags="Asura · Taumacinético · Combate · Sobrecarga"
+              descricao="Você aprendeu a converter o excesso de atividade mental em energia cinética, conduzindo-a através de sua arma. Ao desferir um golpe, uma projeção arcana reproduz e prolonga seu movimento, propagando a força do impacto para além do alcance natural da arma."
+              efeito={<>
+                <p>Você recebe a ação <strong>Propagar Impacto</strong>.</p>
+                <p><strong>Propagar Impacto</strong> (1 Ação)<br />
+                  <code>[Arcane] [Concentrate]</code><br />
+                  <strong>Requisitos.</strong> Você está empunhando uma arma corpo a corpo, iniciou seu turno Stupefied, ainda possui essa condição e não gastou nenhuma das ações disponíveis neste turno.</p>
+                <p><strong>Área.</strong> Linha de 15 pés.<br />
+                  <strong>Salvamento.</strong> Reflex básico contra sua DC de classe ou DC de magia, a que for maior.</p>
+                <p>Você desfere um golpe com sua arma, projetando uma manifestação arcana de seu movimento através da área. As criaturas na linha sofrem dano igual aos dados de dano da arma empunhada, preservando seu tipo de dano original, sem adicionar seu modificador de atributo.</p>
+                <p>Para determinar o dano, considere também as alterações nos dados de dano da arma, os bônus e os danos adicionais provenientes de suas propriedades, runas, magias e demais efeitos que aumentariam o dano de um Strike realizado com ela. Cada parcela de dano preserva seu respectivo tipo. Efeitos exclusivos de acertos críticos não se aplicam.</p>
+                <p>Esta habilidade não constitui um Strike e não sofre nem aumenta sua Multiple Attack Penalty.</p>
+                <p><strong>Sobrecarga Mental.</strong> Após resolver esta habilidade, reduza em 1 o valor de Stupefied recebido através de habilidades Asura.</p>
+                <p><strong>Interação com Magus.</strong> Uma vez a cada 10 minutos, ao concluir <strong>Propagar Impacto</strong>, você pode recarregar seu Spellstrike.</p>
+                <p><strong>Recuperação.</strong> Após utilizar <strong>Propagar Impacto</strong>, você recupera sua utilização ao realizar outra ação ou atividade com o traço Manipulate.</p>
+              </>}
+            />
+          </>
+        }}
       />
 
       <HerancaCard
