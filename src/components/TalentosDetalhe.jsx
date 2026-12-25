@@ -1347,7 +1347,29 @@ function Asura() {
           <p><strong>Construção Emergencial.</strong> Você utiliza Arquitetura Projetada com apenas 1 ação.</p>
           <p><strong>Reconfiguração Espacial.</strong> Enquanto a estrutura estiver ativa, você pode gastar 1 ação com o traço Concentrate para reposicioná-la dentro do alcance, alterar sua orientação ou substituir sua configuração pela outra, podendo combinar essas alterações. A estrutura deve respeitar os requisitos de sua nova configuração e conserva seus PV atuais e sua duração restante.</p>
         </>}
-        talentos={talentosPendentes}
+        talentos={{
+          ...talentosPendentes,
+          1: <>
+            <TalentoCard
+              titulo="Geometria Instável"
+              tags="Asura · Telúrico · Controle · Sobrecarga"
+              descricao="Sua compreensão das relações geométricas entre superfícies permite que você manipule temporariamente suas propriedades estruturais. Com uma breve projeção de energia arcana, você altera ângulos e inclinações do terreno, comprometendo o equilíbrio daqueles que o atravessam."
+              efeito={<>
+                <p>Você recebe a ação <strong>Desnivelar</strong>.</p>
+                <p><strong>Desnivelar</strong> (1 Ação)<br />
+                  <code>[Arcane] [Concentrate]</code><br />
+                  <strong>Requisitos.</strong> Você iniciou seu turno Stupefied, ainda possui essa condição e não gastou nenhuma das ações disponíveis neste turno.</p>
+                <p><strong>Alcance.</strong> 30 pés.<br />
+                  <strong>Área.</strong> Dois quadrados de 5 pés adjacentes entre si.<br />
+                  <strong>Salvamento.</strong> Reflex contra sua DC de classe ou DC de magia, a que for maior.</p>
+                <p>Escolha dois quadrados adjacentes sobre uma superfície sólida dentro do alcance. Você provoca uma deformação temporária em sua geometria, transformando ambos os espaços em <strong>terreno difícil até o início do seu próximo turno</strong>.</p>
+                <p>Cada criatura Large ou menor em contato com a superfície afetada no momento da manifestação deve realizar um único salvamento de Reflex. Em uma Falha, a criatura cai <strong>Prone</strong>. Em uma Falha Crítica, ela também sofre <strong>1d6 de dano contundente</strong>.</p>
+                <p><strong>Sobrecarga Mental.</strong> Após resolver <strong>Desnivelar</strong>, reduza em 1 o valor de Stupefied recebido através de habilidades Asura.</p>
+                <p><strong>Recuperação.</strong> Após utilizar <strong>Desnivelar</strong>, você recupera sua utilização ao realizar outra ação ou atividade com o traço Manipulate.</p>
+              </>}
+            />
+          </>
+        }}
       />
     </div>
   </>;
