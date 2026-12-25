@@ -1204,7 +1204,26 @@ function Asura() {
           <p>Quando conjurar Friendfetch e escolher apenas uma criatura voluntária como alvo, você pode modificar a manifestação da magia. Em vez de realizar o movimento normalmente causado por Friendfetch, pequenos portais se abrem ao redor do alvo e no ponto de destino. A criatura se teleporta para qualquer espaço desocupado que você possa ver dentro do alcance da magia.</p>
           <p>Se escolher dois alvos, Friendfetch funciona normalmente.</p>
         </>}
-        talentos={talentosPendentes}
+        talentos={{
+          ...talentosPendentes,
+          1: <>
+            <TalentoCard
+              titulo="Inversão de Coordenadas"
+              tags="Asura · Nexial · Mobilidade · Sobrecarga"
+              descricao="Sua mente consegue processar simultaneamente as coordenadas espaciais de duas criaturas. Ao sincronizar a abertura de pequenos portais interdimensionais, você consegue inverter suas posições no espaço em uma fração de segundo."
+              efeito={<>
+                <p>Você recebe a ação <strong>Permutação</strong>.</p>
+                <p><strong>Permutação</strong> (1 Ação)<br />
+                  <code>[Arcane] [Concentrate] [Teleportation]</code><br />
+                  <strong>Requisitos.</strong> Você iniciou seu turno Stupefied, ainda possui essa condição e não gastou nenhuma das ações disponíveis neste turno.</p>
+                <p><strong>Alcance.</strong> 15 pés.</p>
+                <p>Escolha uma criatura voluntária que você possa ver dentro do alcance. Você abre dois portais interligados, fazendo com que você e a criatura escolhida troquem instantaneamente de posição através de teletransporte. Após a troca, a criatura escolhida fica <strong>temporariamente imune à sua Permutação durante 1 hora</strong>.</p>
+                <p><strong>Sobrecarga Mental.</strong> Após resolver <strong>Permutação</strong>, reduza em 1 o valor de Stupefied recebido através de habilidades Asura.</p>
+                <p><strong>Recuperação.</strong> Após utilizar <strong>Permutação</strong>, você recupera sua utilização ao realizar outra ação ou atividade com o traço Manipulate.</p>
+              </>}
+            />
+          </>
+        }}
       />
 
       <HerancaCard
