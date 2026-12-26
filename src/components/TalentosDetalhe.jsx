@@ -1007,6 +1007,18 @@ function Asura() {
                   <p>Realize duas ações dentre <strong>Recall Knowledge</strong>, <strong>Seek</strong> e <strong>Sense Motive</strong>, em qualquer combinação e na ordem que desejar. Caso realize a mesma ação duas vezes, escolha alvos, áreas ou assuntos distintos para cada utilização.</p>
                 </>}
               />
+              <TalentoCard
+                titulo="Análise Comparativa"
+                tags="Asura · Intelecto · Combate · Estratégia"
+                descricao="Pequenas alterações na postura, na respiração e no comportamento de uma criatura fornecem informações valiosas sobre suas capacidades físicas e mentais. Ao observar como ela reage a determinada ameaça, você consegue deduzir sua suscetibilidade a outros estímulos."
+                efeito={<>
+                  <p>Você recebe a reação <strong>Comparar Defesas</strong>.</p>
+                  <p><strong>Comparar Defesas</strong> (Reação)<br />
+                    <code>[Concentrate]</code><br />
+                    <strong>Gatilho.</strong> Uma criatura que você possa observar realiza um salvamento de Fortitude, Reflex ou Will.</p>
+                  <p>Escolha um dos outros dois tipos de salvamento. O GM informa se o modificador do salvamento escolhido é <strong>superior, inferior ou igual</strong> ao modificador do salvamento que desencadeou sua reação, sem revelar seus valores numéricos.</p>
+                </>}
+              />
             </>
           }}
         </TalentosNiveis>
