@@ -1058,6 +1058,29 @@ function Asura() {
                 <p><strong>Recuperação.</strong> Após utilizar <strong>Propagar Impacto</strong>, você precisa gastar <strong>1 ação</strong> com o traço <strong>Manipulate</strong> para recuperar seu uso.</p>
               </>}
             />
+            <TalentoCard
+              titulo="Ponto de Apoio"
+              tags="Asura · Taumacinético · Mobilidade · Arcano"
+              descricao="Você aprendeu a manipular as forças cinéticas que atuam sobre sua arma, permitindo que ela permaneça temporariamente suspensa no espaço. Ao utilizar sua própria arma como ponto de apoio, você consegue impulsionar seu corpo, deslizar pelo ar e amortecer quedas que normalmente seriam perigosas."
+              efeito={<>
+                <p>Você recebe as habilidades <strong>Deslize Cinético</strong> e <strong>Ancoragem Aérea</strong>.</p>
+                <p><strong>Deslize Cinético</strong> (1 Ação)<br />
+                  <code>[Arcane] [Move]</code><br />
+                  <strong>Frequência.</strong> Uma vez a cada <strong>10 minutos</strong>.<br />
+                  <strong>Requisito.</strong> Você está empunhando uma arma corpo a corpo e sobre uma superfície sólida.</p>
+                <p>Você posiciona sua arma sob seus pés e desliza sobre ela através do ar. Desloque-se até <strong>15 pés horizontalmente</strong>, podendo alcançar uma superfície até <strong>5 pés acima</strong> daquela de onde partiu, sem realizar testes de Athletics.</p>
+                <p>Durante esse movimento, você ignora terreno difícil terrestre e pode passar por cima de uma criatura <strong>Média ou menor</strong> sem realizar Tumble Through, desde que exista espaço suficiente para sua passagem. Assim como Step, esse deslocamento não desencadeia reações provocadas pelo movimento.</p>
+                <p>Ao final do deslocamento, você pode permanecer sobre sua arma até o final do seu turno atual, utilizando-a como superfície sólida para realizar um novo Leap. Enquanto estiver sobre ela, você não pode utilizá-la para realizar ataques.</p>
+                <p>Ao deixar sua arma ou ao final do turno, ela retorna automaticamente às suas mãos. Caso não esteja sobre uma superfície capaz de sustentá-lo ao final do turno, você cai normalmente.</p>
+                <p><strong>Recuperação.</strong> Ao utilizar <strong>Convergência de Impacto</strong>, você recupera o uso de Deslize Cinético.</p>
+                <p><strong>Ancoragem Aérea</strong> (Reação)<br />
+                  <code>[Arcane] [Concentrate]</code><br />
+                  <strong>Gatilho.</strong> Você está prestes a atingir uma superfície em decorrência de uma queda.<br />
+                  <strong>Requisito.</strong> Você está empunhando uma arma corpo a corpo.</p>
+                <p>Você fixa momentaneamente sua arma no espaço, utilizando-a para desacelerar sua queda. Para determinar o dano recebido, considere a distância da queda <strong>20 pés menor</strong>.</p>
+                <p>Caso não sofra dano da queda, você pode aterrissar de pé em um espaço desocupado a até 5 pés do ponto em que normalmente aterrissaria.</p>
+              </>}
+            />
           </>
         }}
       />
