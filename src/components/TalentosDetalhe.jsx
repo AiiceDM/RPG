@@ -995,6 +995,18 @@ function Asura() {
                   <p>A utilização da perícia escolhida exige uma argumentação ou demonstração pertinente à situação, a critério do GM. As demais regras e limitações das ações permanecem inalteradas.</p>
                 </>}
               />
+              <TalentoCard
+                titulo="Processamento Paralelo"
+                tags="Asura · Intelecto · Percepção · Sobrecarga"
+                descricao="Você aprendeu a organizar o excesso de estímulos provocado pela sobrecarga cognitiva em diferentes linhas de raciocínio. Mesmo comprometendo a precisão de suas análises, sua mente consegue processar simultaneamente informações de naturezas distintas."
+                efeito={<>
+                  <p>Você recebe a ação <strong>Bifurcar Pensamento</strong>.</p>
+                  <p><strong>Bifurcar Pensamento</strong> (1 Ação)<br />
+                    <code>[Concentrate] [Flourish] [Secret]</code><br />
+                    <strong>Requisito.</strong> Você está <strong>Stupefied</strong>.</p>
+                  <p>Realize duas ações dentre <strong>Recall Knowledge</strong>, <strong>Seek</strong> e <strong>Sense Motive</strong>, em qualquer combinação e na ordem que desejar. Caso realize a mesma ação duas vezes, escolha alvos, áreas ou assuntos distintos para cada utilização.</p>
+                </>}
+              />
             </>
           }}
         </TalentosNiveis>
