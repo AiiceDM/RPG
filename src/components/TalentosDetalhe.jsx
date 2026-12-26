@@ -1301,6 +1301,24 @@ function Asura() {
                 <p><strong>Recuperação.</strong> Após utilizar <strong>Descarte Balístico</strong>, você precisa gastar <strong>1 ação</strong> com o traço <strong>Manipulate</strong> para recuperar seu uso.</p>
               </>}
             />
+            <TalentoCard
+              titulo="Projeto em Aberto"
+              tags="Asura · Tecnosináptico · Invenção · Versatilidade"
+              descricao="Você desenvolveu uma metodologia de construção modular que permite compartilhar componentes entre diferentes invenções. Ao adiar a instalação de determinadas peças ou reorganizar mecanismos existentes, você consegue adaptar suas Engenhocas às necessidades do momento."
+              efeito={<>
+                <p>Durante suas Preparações Diárias, você pode deixar uma de suas três Engenhocas parcialmente construída, adiando a escolha de sua finalidade. Essa Engenhoca é considerada um <strong>Projeto em Aberto</strong>, possui <strong>Bulk L</strong> e não pode ser ativada enquanto estiver incompleta.</p>
+                <p>Você pode manter apenas um Projeto em Aberto simultaneamente e recebe as habilidades <strong>Finalizar Projeto</strong> e <strong>Revisar Projeto</strong>.</p>
+                <p><strong>Finalizar Projeto</strong> (1 Ação)<br />
+                  <code>[Manipulate]</code><br />
+                  <strong>Requisito.</strong> Você possui um Projeto em Aberto.</p>
+                <p>Conclua a construção de seu Projeto em Aberto, transformando-o em uma Engenhoca à sua escolha que ainda não tenha sido preparada desde suas últimas Preparações Diárias.</p>
+                <p><strong>Revisar Projeto</strong> (10 minutos)<br />
+                  <code>[Exploration] [Manipulate]</code><br />
+                  <strong>Frequência.</strong> Uma vez por Preparações Diárias.<br />
+                  <strong>Requisito.</strong> Você não possui um Projeto em Aberto.</p>
+                <p>Desmonte parcialmente uma de suas Engenhocas ainda não utilizadas, transformando-a em um <strong>Projeto em Aberto</strong>. Você pode realizar essa atividade mesmo que tenha concluído todas as suas Engenhocas durante suas Preparações Diárias.</p>
+              </>}
+            />
           </>
         }}
       />
