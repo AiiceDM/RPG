@@ -76,7 +76,7 @@ function TracosAsura({ nome, tons, children }) {
     <section className="asura-tracos">
       <div className="asura-subtitulo">
         <h4>{nome}</h4>
-        <div className="asura-pelagem" role="group" aria-label={`Tons de pelagem do ${nome}`}>
+        <div className="asura-tons-pele" role="group" aria-label={`Tons de pele do ${nome}`}>
           {tons.map(([tom, cor]) => (
             <button
               key={tom}
@@ -108,7 +108,7 @@ function Asura() {
     <p>A lembrança da destruição de suas antigas cidades, entretanto, permaneceu viva entre as gerações seguintes. Ao planejarem a construção de uma nova capital, os Asura decidiram que jamais voltariam a confiar a segurança de sua civilização ao solo sob seus pés. Após identificarem uma extensa convergência de Linhas Ley na região, desenvolveram mecanismos capazes de canalizar sua energia para suspender estruturas de proporções cada vez maiores. Assim nasceu Rata Sum, a monumental cidade cúbica que hoje flutua acima das mesmas florestas que outrora ofereceram abrigo aos seus ancestrais.</p>
 
     <h2>Anatomia e Fisiologia</h2>
-    <p>Os Asura são criaturas de pequena estatura, medindo entre 60 centímetros e 1 metro de altura. Possuem membros delgados, cabeças proporcionalmente grandes, olhos expressivos e pequenos dentes pontiagudos. Uma pelagem curta e aveludada recobre seus corpos, enquanto suas longas orelhas móveis frequentemente denunciam emoções que suas expressões faciais tentam disfarçar.</p>
+    <p>Os Asura medem entre 60 centímetros e 1 metro de altura. Possuem membros delgados, cabeças proporcionalmente grandes, olhos expressivos e pequenos dentes pontiagudos. Assim como os humanos, têm cabelos e uma pele de textura lisa, com pelos finos e pouco visíveis. A cor da pele e as marcas naturais que a adornam variam conforme a Herança. Suas longas orelhas móveis frequentemente denunciam emoções que suas expressões faciais tentam disfarçar.</p>
     <p>Com uma expectativa de vida entre 80 e 150 anos, os Asura possuem uma sensibilidade natural às manifestações mágicas desde o nascimento. Assim como a exposição à luz intensa pode ofuscar a visão, o excesso de estímulos mágicos pode provocar dores de cabeça, desorientação e dificuldades de concentração.</p>
 
     <h2>Sociedade</h2>
@@ -136,7 +136,7 @@ function Asura() {
     <TracosAsura nome="Elementalista" tons={[
       ['Marfim', '#EFE1C6'], ['Mel', '#E0B562'], ['Âmbar', '#D69242'], ['Cobre', '#BC704D'], ['Canela', '#884A32']
     ]}>
-      <p>Apresenta manchas irregulares na pelagem e íris ramificadas cuja coloração varia conforme sua Hipótese Elemental.</p>
+      <p>Apresenta manchas irregulares na pele e íris ramificadas cuja coloração varia conforme sua Hipótese Elemental.</p>
       <p>Nas cavernas onde surgiram os Elementalistas, a energia das Linhas Ley se manifestava em veios de rocha incandescente, formações de gelo e descargas elétricas. Os Elementalistas reconhecem nessas manifestações uma mesma energia, que conseguem converter de uma forma em outra. Nas oficinas da capital, alguns a armazenam em pequenos cristais capazes de alimentar um mecanismo ou conservar as provisões de uma expedição.</p>
     </TracosAsura>
 
@@ -150,21 +150,21 @@ function Asura() {
     <TracosAsura nome="Nexial" tons={[
       ['Névoa', '#D6DDEA'], ['Celeste', '#9DBEDB'], ['Aço', '#748998'], ['Safira', '#496A9F'], ['Índigo', '#3E416D']
     ]}>
-      <p>Os anéis concêntricos que circundam as pupilas se repetem na pelagem junto à base das orelhas.</p>
+      <p>Os anéis concêntricos que circundam as pupilas se repetem na pele junto à base das orelhas.</p>
       <p>Em algumas galerias, as Linhas Ley distorciam o espaço a ponto de aproximar trechos distantes de uma mesma caverna. Os Nexiais herdaram a capacidade de reproduzir esse fenômeno em pequena escala, abrindo passagens que duram uma fração de segundo. Nos andaimes de Rata Sum, basta esse instante para um Nexial recuperar uma ferramenta caída no andar de baixo.</p>
     </TracosAsura>
 
     <TracosAsura nome="Confluente" tons={[
       ['Pérola', '#F6F1EB'], ['Névoa', '#D6DDEA'], ['Rosé', '#E6C5C3'], ['Lavanda', '#BAADCF'], ['Malva', '#98778F']
     ]}>
-      <p>Possui pelagem particularmente macia e orelhas longas e pendentes, cujos movimentos tendem a se sincronizar com os de outros Asura durante uma conversa.</p>
+      <p>Possui pele particularmente macia e orelhas longas e pendentes, cujos movimentos tendem a se sincronizar com os de outros Asura durante uma conversa.</p>
       <p>Em certas comunidades subterrâneas, as correntes de magia favoreciam a sintonia entre duas mentes. Os Confluentes herdaram a capacidade de estabelecer esse vínculo e compartilhar pensamentos. Durante uma expedição, um Confluente pode receber em silêncio o aviso de um batedor que avistou uma ameaça e, pelo mesmo vínculo, tomar para si parte do medo do companheiro.</p>
     </TracosAsura>
 
     <TracosAsura nome="Telúrico" tons={[
       ['Marfim', '#EFE1C6'], ['Areia', '#D3BA96'], ['Argila', '#AD896F'], ['Castanho', '#785446'], ['Basalto', '#4A4140']
     ]}>
-      <p>Seus grandes olhos escuros, unhas curvas e pelagem espessa preservam características dos antigos habitantes das profundezas de Tyria.</p>
+      <p>Os grandes olhos escuros, as unhas curvas e a pele mais espessa são traços herdados dos antigos habitantes das profundezas de Tyria.</p>
       <p>Nas profundezas de Tyria, os ancestrais dos Telúricos percebiam as vibrações da rocha por meio da magia que a atravessava. Essa sensibilidade permite aos seus descendentes reconhecer espaços ocultos além das paredes e calcular onde uma estrutura precisa de apoio. Nas escavações da Costa Maculada, um Telúrico pode ser o primeiro a perceber uma galeria soterrada e a erguer uma escora de energia arcana para que os demais entrem em segurança.</p>
     </TracosAsura>
   </>;

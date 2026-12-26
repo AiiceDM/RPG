@@ -1330,7 +1330,7 @@ body {
 .povo-texto h3 { margin-top: var(--s4); }
 .povo-texto h3:first-child { margin-top: 0; }
 
-/* Pelagens das Heranças Asura */
+/* Tons de pele das Heranças Asura */
 .asura-subtitulo {
   display: flex;
   flex-wrap: wrap;
@@ -1344,7 +1344,7 @@ body {
   color: var(--fg-accent);
 }
 
-.asura-pelagem {
+.asura-tons-pele {
   display: flex;
   position: relative;
 }
@@ -1392,7 +1392,7 @@ body {
 }
 
 .asura-tom:hover::after,
-.asura-pelagem:not(:has(:hover)) .asura-tom:focus-visible::after { display: block; }
+.asura-tons-pele:not(:has(:hover)) .asura-tom:focus-visible::after { display: block; }
 
 @media (max-width: 540px) {
   .asura-tom { position: relative; }
