@@ -907,6 +907,21 @@ function Asura() {
                   </ul>
                 </>}
               />
+              <TalentoCard
+                titulo="Registro Cognitivo"
+                tags="Asura · Intelecto · Memória · Investigação"
+                descricao="Sua mente é capaz de registrar informações visuais com precisão extraordinária, preservando detalhes que normalmente escapariam à percepção consciente. Ao revisitar essas lembranças, você consegue examinar acontecimentos passados como se estivesse novamente diante deles."
+                efeito={<>
+                  <p>Você recebe a ação <strong>Registrar Memória</strong>.</p>
+                  <p><strong>Registrar Memória</strong> (1 Ação)<br />
+                    <code>[Concentrate] [Mental]</code><br />
+                    <strong>Frequência.</strong> Uma vez por hora.</p>
+                  <p>Registre mentalmente uma cena, ambiente, objeto ou documento que possa observar. A memória permanece disponível até suas próximas Preparações Diárias e preserva todos os detalhes que estavam ao alcance de sua visão no momento do registro, mesmo aqueles que tenham passado despercebidos.</p>
+                  <p>Você pode consultar essa memória à vontade, reproduzir fielmente textos, símbolos, desenhos e inscrições, assim como realizar <strong>Recall Knowledge</strong> sobre elementos registrados, seguindo suas regras habituais.</p>
+                  <p>Ademais, uma vez por memória registrada, você pode realizar <strong>Seek</strong> retrospectivamente, substituindo seu modificador de Sabedoria pelo de Inteligência no teste de Perception.</p>
+                  <p>Você pode manter apenas uma memória registrada por vez. Registrar uma nova memória encerra os benefícios da anterior, preservando suas lembranças naturais daquele acontecimento.</p>
+                </>}
+              />
             </>
           }}
         </TalentosNiveis>
