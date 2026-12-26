@@ -953,6 +953,33 @@ function Asura() {
                   <p><strong>Manutenção.</strong> Você pode manter apenas uma automação por vez, independentemente de sua linha de visão. A automação se encerra após executar sua instrução, ao término de sua duração, caso você estabeleça uma nova automação ou se afaste mais de 60 pés da inscrição.</p>
                 </>}
               />
+              <TalentoCard
+                titulo="Hipótese Tática"
+                tags="Asura · Intelecto · Estratégia · Combate"
+                descricao="Sua mente processa constantemente os padrões comportamentais de seus adversários, formulando hipóteses sobre suas próximas ações e antecipando oportunidades táticas."
+                efeito={<>
+                  <p>Você recebe a ação livre <strong>Formular Hipótese</strong>.</p>
+                  <p><strong>Formular Hipótese</strong> (Ação Livre)<br />
+                    <code>[Concentrate]</code><br />
+                    <strong>Frequência.</strong> Uma vez a cada <strong>10 minutos</strong>.<br />
+                    <strong>Gatilho.</strong> Seu turno termina.</p>
+                  <p>Escolha uma criatura inimiga que você possa observar a até <strong>60 pés</strong> e formule uma das seguintes hipóteses sobre a primeira ação ou atividade que ela realizará em seu próximo turno.</p>
+                  <ul>
+                    <li><strong>Ofensiva.</strong> A criatura realizará um Strike com uma arma ou ataque desarmado.</li>
+                    <li><strong>Deslocamento.</strong> A criatura realizará um Stride ou Step.</li>
+                    <li><strong>Conjuração.</strong> A criatura conjurará uma magia.</li>
+                    <li><strong>Manipulação.</strong> A criatura realizará uma ação com o traço Manipulate, exceto a conjuração de uma magia.</li>
+                  </ul>
+                  <p>Caso sua hipótese esteja correta, você pode utilizar sua <strong>Reação</strong> para obter um dos seguintes benefícios.</p>
+                  <ul>
+                    <li><strong>Mobilidade.</strong> Após a resolução da ação prevista, realize um Step ou Stride de até metade do seu deslocamento.</li>
+                    <li><strong>Defesa.</strong> Você recebe um bônus de circunstância de <strong>+2</strong> na CA ou no salvamento contra a ação prevista.</li>
+                    <li><strong>Vulnerabilidade.</strong> Até o final do seu próximo turno, a criatura fica <strong>Off-Guard</strong> contra sua próxima jogada de ataque contra ela ou sofre uma penalidade de circunstância de <strong>-1</strong> no primeiro salvamento contra a próxima magia que você conjurar contra ela, à sua escolha.</li>
+                  </ul>
+                  <p>Alternativamente, caso utilize outra reação em resposta à ação prevista, você pode recuperar essa reação imediatamente após sua resolução.</p>
+                  <p><strong>Recuperação.</strong> Caso você remova completamente a condição <strong>Stupefied</strong> através de <strong>Restauração Cognitiva</strong>, você recupera o uso de <strong>Formular Hipótese</strong>.</p>
+                </>}
+              />
             </>
           }}
         </TalentosNiveis>
