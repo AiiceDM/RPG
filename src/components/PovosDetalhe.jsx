@@ -89,7 +89,7 @@ function TracosAsura({ nome, tons, children }) {
           ))}
         </div>
       </div>
-      <p>{children}</p>
+      {children}
     </section>
   );
 }
@@ -111,45 +111,6 @@ function Asura() {
     <p>Os Asura são criaturas de pequena estatura, medindo entre 60 centímetros e 1 metro de altura. Possuem membros delgados, cabeças proporcionalmente grandes, olhos expressivos e pequenos dentes pontiagudos. Uma pelagem curta e aveludada recobre seus corpos, enquanto suas longas orelhas móveis frequentemente denunciam emoções que suas expressões faciais tentam disfarçar.</p>
     <p>Com uma expectativa de vida entre 80 e 150 anos, os Asura possuem uma sensibilidade natural às manifestações mágicas desde o nascimento. Assim como a exposição à luz intensa pode ofuscar a visão, o excesso de estímulos mágicos pode provocar dores de cabeça, desorientação e dificuldades de concentração.</p>
 
-    <h3>Particularidades das Heranças</h3>
-    <p>A coloração da pelagem e determinadas características anatômicas variam conforme a Herança de cada indivíduo, embora a ascendência familiar também influencie sua aparência.</p>
-
-    <TracosAsura nome="Taumacinético" tons={[
-      ['Pêssego', '#E4B299'], ['Cobre', '#BC704D'], ['Terracota', '#AA4E3C'], ['Carmim', '#8B3440'], ['Mogno', '#552B2C']
-    ]}>
-      Possui uma constituição mais robusta, orelhas inclinadas para trás e faixas longitudinais de pigmentação escura nos antebraços.
-    </TracosAsura>
-
-    <TracosAsura nome="Elementalista" tons={[
-      ['Marfim', '#EFE1C6'], ['Mel', '#E0B562'], ['Âmbar', '#D69242'], ['Cobre', '#BC704D'], ['Canela', '#884A32']
-    ]}>
-      Apresenta manchas irregulares na pelagem e íris ramificadas cuja coloração varia conforme sua Hipótese Elemental.
-    </TracosAsura>
-
-    <TracosAsura nome="Tecnosináptico" tons={[
-      ['Prata', '#C5C9CB'], ['Zinco', '#A2AEAB'], ['Aço', '#748998'], ['Ardósia', '#535D6C'], ['Grafite', '#393941']
-    ]}>
-      As orelhas se dividem em duas pontas, e pequenas pintas formam desenhos simétricos nas têmporas.
-    </TracosAsura>
-
-    <TracosAsura nome="Nexial" tons={[
-      ['Névoa', '#D6DDEA'], ['Celeste', '#9DBEDB'], ['Aço', '#748998'], ['Safira', '#496A9F'], ['Índigo', '#3E416D']
-    ]}>
-      Os anéis concêntricos que circundam as pupilas se repetem na pelagem junto à base das orelhas.
-    </TracosAsura>
-
-    <TracosAsura nome="Confluente" tons={[
-      ['Pérola', '#F6F1EB'], ['Névoa', '#D6DDEA'], ['Rosé', '#E6C5C3'], ['Lavanda', '#BAADCF'], ['Malva', '#98778F']
-    ]}>
-      Possui pelagem particularmente macia e orelhas longas e pendentes, cujos movimentos tendem a se sincronizar com os de outros Asura durante uma conversa.
-    </TracosAsura>
-
-    <TracosAsura nome="Telúrico" tons={[
-      ['Marfim', '#EFE1C6'], ['Areia', '#D3BA96'], ['Argila', '#AD896F'], ['Castanho', '#785446'], ['Basalto', '#4A4140']
-    ]}>
-      Seus grandes olhos escuros, unhas curvas e pelagem espessa preservam características dos antigos habitantes das profundezas de Tyria.
-    </TracosAsura>
-
     <h2>Sociedade</h2>
     <p>A maior concentração de Asura em Tyria encontra-se em Rata Sum, sua capital na Costa Maculada. A região conhecida como Rata Sum Superior compreende o monumental cubo flutuante, cuja gravidade própria permite que suas construções se estendam por todas as seis faces, independentemente de sua orientação. Extremamente restritivos quanto à presença de outras ancestralidades, os Asura representam aproximadamente 95% da população dessa região.</p>
     <p>Na superfície, diretamente abaixo do grande cubo, estende-se Rata Sum Inferior, uma região urbanizada que combina construções convencionais com pequenos cubos flutuantes dotados de gravidade própria. Suas ruas abrigam mercados, guildas, oficinas e estabelecimentos frequentados por indivíduos de diversas ancestralidades. Apesar de sua importância comercial, seus habitantes são frequentemente vistos com desdém pelos residentes da região superior, inclusive pelos de sua própria ancestralidade.</p>
@@ -160,6 +121,52 @@ function Asura() {
     <p>A busca pelo conhecimento e pelo aperfeiçoamento constante constitui um dos principais fundamentos da cultura Asura. Desde cedo, seus indivíduos são incentivados a questionar teorias, desenvolver invenções e superar as realizações de seus contemporâneos. Por considerarem as conquistas individuais mais relevantes que a própria ascendência, os Asura não adotam sobrenomes de família. Tradicionalmente, são conhecidos por sua profissão seguida de seu nome, como a Arcanista Zojja, o Golemante Rikaru e a Necromante Sylvia.</p>
     <p>A extraordinária inteligência dos Asura é acompanhada por uma arrogância igualmente desenvolvida. Muitos consideram sua superioridade sobre as demais ancestralidades uma verdade incontestável, mesmo em aspectos nos quais suas limitações são evidentes. Um Asura dificilmente admitiria ser fisicamente inferior a um Norn quando, com algumas engrenagens e um cristal de energia, poderia construir um mecanismo capaz de erguer dez vezes o peso que seu interlocutor suporta.</p>
     <p>A filosofia predominante entre os Asura é conhecida como <strong>Alquimia Eterna</strong>, segundo a qual todas as coisas existentes integram uma imensa equação universal, cujos princípios podem ser compreendidos através da observação, da experimentação e da razão. A matéria, a magia, a vida e até mesmo as divindades constituem manifestações dessa complexa ordem. Embora reconheçam plenamente a existência dos deuses, a maioria dos Asura demonstra maior interesse em compreender a natureza de seus poderes do que em venerá-los. Cada descoberta representa um pequeno avanço na incessante busca pela compreensão da existência.</p>
+
+    <h2>Heranças</h2>
+    <p>A sensibilidade à magia sempre foi comum aos Asura. Muito antes da fundação de Rata Sum, porém, cada uma de suas cidades subterrâneas abrigava comunidades expostas a <strong>Linhas Ley</strong> de propriedades distintas. Ao longo de inúmeras gerações, a influência dessas correntes alterou a aparência e as aptidões de seus habitantes, dando origem às seis Heranças conhecidas hoje.</p>
+    <p>Uma Herança pode permanecer latente em uma família por várias gerações. Dois Elementalistas, por exemplo, podem ter uma filha Nexial como a bisavó. A aptidão para abrir portais acompanha essa criança desde o nascimento. A escolha de estudar Nexomancia, Necromancia ou qualquer outra disciplina dos Vértices de Rata Sum é dela.</p>
+
+    <TracosAsura nome="Taumacinético" tons={[
+      ['Pêssego', '#E4B299'], ['Cobre', '#BC704D'], ['Terracota', '#AA4E3C'], ['Carmim', '#8B3440'], ['Mogno', '#552B2C']
+    ]}>
+      <p>Possui uma constituição mais robusta, orelhas inclinadas para trás e faixas longitudinais de pigmentação escura nos antebraços.</p>
+      <p>Nas galerias onde o fluxo das Linhas Ley reagia ao movimento, os primeiros Taumacinéticos desenvolveram a capacidade de conduzir magia pelo corpo até a arma que empunhavam. Entre os que escoltam as Krewes, é comum ver o contorno luminoso de uma lâmina permanecer no ar depois de um golpe. Com um gesto, o Taumacinético pode desviar essa projeção para aparar um ataque dirigido a um companheiro.</p>
+    </TracosAsura>
+
+    <TracosAsura nome="Elementalista" tons={[
+      ['Marfim', '#EFE1C6'], ['Mel', '#E0B562'], ['Âmbar', '#D69242'], ['Cobre', '#BC704D'], ['Canela', '#884A32']
+    ]}>
+      <p>Apresenta manchas irregulares na pelagem e íris ramificadas cuja coloração varia conforme sua Hipótese Elemental.</p>
+      <p>Nas cavernas onde surgiram os Elementalistas, a energia das Linhas Ley se manifestava em veios de rocha incandescente, formações de gelo e descargas elétricas. Os Elementalistas reconhecem nessas manifestações uma mesma energia, que conseguem converter de uma forma em outra. Nas oficinas da capital, alguns a armazenam em pequenos cristais capazes de alimentar um mecanismo ou conservar as provisões de uma expedição.</p>
+    </TracosAsura>
+
+    <TracosAsura nome="Tecnosináptico" tons={[
+      ['Prata', '#C5C9CB'], ['Zinco', '#A2AEAB'], ['Aço', '#748998'], ['Ardósia', '#535D6C'], ['Grafite', '#393941']
+    ]}>
+      <p>As orelhas se dividem em duas pontas, e pequenas pintas formam desenhos simétricos nas têmporas.</p>
+      <p>Certas correntes de magia transmitiam impulsos entre os habitantes das galerias e os mecanismos que moviam seus antigos elevadores. Os Tecnosinápticos herdaram dessa convivência uma percepção intuitiva do funcionamento das máquinas. Nas oficinas de Rata Sum Inferior, um artesão com essa aptidão pode reconhecer a falha de uma engrenagem antes mesmo de abrir a carcaça de um autômato.</p>
+    </TracosAsura>
+
+    <TracosAsura nome="Nexial" tons={[
+      ['Névoa', '#D6DDEA'], ['Celeste', '#9DBEDB'], ['Aço', '#748998'], ['Safira', '#496A9F'], ['Índigo', '#3E416D']
+    ]}>
+      <p>Os anéis concêntricos que circundam as pupilas se repetem na pelagem junto à base das orelhas.</p>
+      <p>Em algumas galerias, as Linhas Ley distorciam o espaço a ponto de aproximar trechos distantes de uma mesma caverna. Os Nexiais herdaram a capacidade de reproduzir esse fenômeno em pequena escala, abrindo passagens que duram uma fração de segundo. Nos andaimes de Rata Sum, basta esse instante para um Nexial recuperar uma ferramenta caída no andar de baixo.</p>
+    </TracosAsura>
+
+    <TracosAsura nome="Confluente" tons={[
+      ['Pérola', '#F6F1EB'], ['Névoa', '#D6DDEA'], ['Rosé', '#E6C5C3'], ['Lavanda', '#BAADCF'], ['Malva', '#98778F']
+    ]}>
+      <p>Possui pelagem particularmente macia e orelhas longas e pendentes, cujos movimentos tendem a se sincronizar com os de outros Asura durante uma conversa.</p>
+      <p>Em certas comunidades subterrâneas, as correntes de magia favoreciam a sintonia entre duas mentes. Os Confluentes herdaram a capacidade de estabelecer esse vínculo e compartilhar pensamentos. Durante uma expedição, um Confluente pode receber em silêncio o aviso de um batedor que avistou uma ameaça e, pelo mesmo vínculo, tomar para si parte do medo do companheiro.</p>
+    </TracosAsura>
+
+    <TracosAsura nome="Telúrico" tons={[
+      ['Marfim', '#EFE1C6'], ['Areia', '#D3BA96'], ['Argila', '#AD896F'], ['Castanho', '#785446'], ['Basalto', '#4A4140']
+    ]}>
+      <p>Seus grandes olhos escuros, unhas curvas e pelagem espessa preservam características dos antigos habitantes das profundezas de Tyria.</p>
+      <p>Nas profundezas de Tyria, os ancestrais dos Telúricos percebiam as vibrações da rocha por meio da magia que a atravessava. Essa sensibilidade permite aos seus descendentes reconhecer espaços ocultos além das paredes e calcular onde uma estrutura precisa de apoio. Nas escavações da Costa Maculada, um Telúrico pode ser o primeiro a perceber uma galeria soterrada e a erguer uma escora de energia arcana para que os demais entrem em segurança.</p>
+    </TracosAsura>
   </>;
 }
 

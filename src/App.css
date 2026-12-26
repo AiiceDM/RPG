@@ -1344,11 +1344,6 @@ body {
   color: var(--fg-accent);
 }
 
-.asura-tracos p {
-  color: var(--fg);
-  line-height: 1.5;
-}
-
 .asura-pelagem {
   display: flex;
   position: relative;
