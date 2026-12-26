@@ -101,8 +101,6 @@ function Asura() {
       <footer>— Arcanist Zojja</footer>
     </blockquote>
 
-    <IdiomaPadrao />
-
     <h2>Origem e História</h2>
     <p>Os Asura são originários das profundezas de Tyria, onde, durante incontáveis gerações, habitaram um vasto complexo de cavernas e galerias subterrâneas. Naturalmente adaptados à escuridão e hábeis escaladores, construíram suas primeiras cidades nas paredes de imensas cavernas, interligando diferentes níveis através de pontes suspensas e engenhosos mecanismos de elevação. Sua extraordinária inteligência, aliada a uma sensibilidade natural à magia, permitiu que identificassem as correntes de energia mágica que percorrem o interior de Tyria, conhecidas como Linhas Ley.</p>
     <p>Os primeiros indícios da ruína dessa civilização manifestaram-se através de perturbações inexplicáveis no fluxo das Linhas Ley. O aumento progressivo da temperatura nas galerias mais profundas e o desaparecimento de sucessivas expedições antecederam a chegada dos Destruidores, criaturas de rocha e magma a serviço de Primordus, o Dragão Primordial do Fogo e da Destruição. Incapazes de conter seu avanço, os Asura abandonaram suas cidades e iniciaram um longo êxodo em direção à superfície.</p>

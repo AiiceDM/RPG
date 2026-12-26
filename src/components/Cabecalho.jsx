@@ -23,6 +23,16 @@ const MENUS = [
     ],
   },
   {
+    id: 'personagem',
+    label: 'Personagens',
+    itens: [
+      { label: 'Talentos e Habilidades', pagina: 'talentos-habilidades' },
+      { label: 'Rituais',                pagina: null },
+      { label: 'Vitalidade',             pagina: 'vitalidade' },
+      { label: 'Sanidade',               pagina: 'sanidade' },
+    ],
+  },
+  {
     id: 'mecanicas',
     label: 'Mecânicas',
     itens: [
@@ -33,18 +43,8 @@ const MENUS = [
     ],
   },
   {
-    id: 'personagem',
-    label: 'Personagem',
-    itens: [
-      { label: 'Talentos e Habilidades', pagina: 'talentos-habilidades' },
-      { label: 'Rituais',                pagina: null },
-      { label: 'Vitalidade',             pagina: 'vitalidade' },
-      { label: 'Sanidade',               pagina: 'sanidade' },
-    ],
-  },
-  {
     id: 'jornada',
-    label: 'Jornada',
+    label: 'Jornadas',
     itens: [
       { label: 'Exploração', pagina: 'exploracao' },
       { label: 'Masmorras',  pagina: 'masmorras' },
@@ -56,7 +56,7 @@ const MENUS = [
   },
   {
     id: 'campanhas',
-    label: 'Campanhas',
+    label: 'Campanha',
     itens: [
       { label: 'Campanha 1', pagina: null },
       { label: 'Campanha 2', pagina: null },
