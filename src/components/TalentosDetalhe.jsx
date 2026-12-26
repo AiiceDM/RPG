@@ -1019,6 +1019,53 @@ function Asura() {
                   <p>Escolha um dos outros dois tipos de salvamento. O GM informa se o modificador do salvamento escolhido é <strong>superior, inferior ou igual</strong> ao modificador do salvamento que desencadeou sua reação, sem revelar seus valores numéricos.</p>
                 </>}
               />
+              <TalentoCard
+                titulo="Uma Breve Explicação"
+                tags="Asura · Intelecto · Social · Mental"
+                descricao="Existem assuntos cuja complexidade exige uma explicação adequada, independentemente do interesse demonstrado pelos seus interlocutores. Seu entusiasmo acadêmico, aliado à extraordinária velocidade com que processa e transmite informações, permite que você monopolize a atenção daqueles suficientemente desafortunados para lhe conceder a palavra."
+                efeito={<>
+                  <p>Ao adquirir este talento, escolha uma perícia na qual seja pelo menos Treinado dentre <strong>Arcana, Crafting, Medicine, Nature, Occultism, Religion, Society</strong> ou uma <strong>Lore</strong> à sua escolha. Você recebe a atividade <strong>Palestra Improvisada</strong>.</p>
+                  <p><strong>Palestra Improvisada</strong> (2 Ações)<br />
+                    <code>[Auditory] [Concentrate] [Linguistic] [Mental]</code><br />
+                    <strong>Requisito.</strong> Você está fora de combate.<br />
+                    <strong>Alcance.</strong> 30 pés.<br />
+                    <strong>Duração.</strong> Sustentada por até 1 minuto.</p>
+                  <p>Você inicia uma explicação excessivamente detalhada sobre um assunto relacionado à perícia escolhida. Selecione uma criatura dentro do alcance que possa ouvi-lo e compreender seu idioma. A quantidade máxima de criaturas que você pode selecionar aumenta conforme sua proficiência na perícia escolhida.</p>
+                  <div className="talento-tabela-rolagem" role="region" aria-label="Ouvintes de Palestra Improvisada" tabIndex={0}>
+                    <table aria-label="Limite de criaturas por proficiência">
+                      <thead>
+                        <tr><th scope="col">Proficiência</th><th scope="col">Criaturas</th></tr>
+                      </thead>
+                      <tbody>
+                        <tr><td>Trained</td><td>1</td></tr>
+                        <tr><td>Expert</td><td>3</td></tr>
+                        <tr><td>Master</td><td>5</td></tr>
+                        <tr><td>Legendary</td><td>10</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <p>Realize um único teste da perícia escolhida, comparando o resultado individualmente com a <strong>Will DC</strong> de cada criatura.</p>
+                  <ul>
+                    <li><strong>Sucesso Crítico.</strong> A criatura fica <strong>Fascinated</strong> por você e <strong>Stupefied 1</strong> enquanto permanecer fascinada.</li>
+                    <li><strong>Sucesso.</strong> A criatura fica <strong>Fascinated</strong> por você.</li>
+                    <li><strong>Falha.</strong> A criatura não é afetada.</li>
+                    <li><strong>Falha Crítica.</strong> A criatura não é afetada e fica temporariamente imune à sua <strong>Palestra Improvisada</strong> durante <strong>1 semana</strong>.</li>
+                  </ul>
+                  <p><strong>Só Mais um Minuto...</strong> Você pode utilizar <strong>Sustain</strong> para prolongar sua explicação sem realizar novos testes. Enquanto permanecer <strong>Fascinated</strong>, a criatura não se afasta voluntariamente além do alcance da habilidade, salvo diante de perigo evidente ou de uma situação que exija sua atenção imediata, a critério do GM.</p>
+                  <p>Independentemente do resultado, cada criatura selecionada fica temporariamente imune a novas utilizações da sua <strong>Palestra Improvisada</strong> durante <strong>1 dia</strong>, exceto em caso de Falha Crítica.</p>
+                </>}
+              />
+              <TalentoCard
+                titulo="Iniciado dos Vértices de Rata Sum"
+                tags="Asura · Raro"
+                raro
+                prerequisito="Você deve ter iniciado seus estudos em um dos Vértices de Rata Sum e ser Treinado em uma Lore correspondente à sua área de estudo. Este talento só pode ser selecionado com permissão explícita do Mestre."
+                descricao="Durante sua primeira instrução em um dos Vértices de Rata Sum, você reconheceu uma equação que já havia encontrado em inúmeros tratados acadêmicos. Entretanto, diante de seus olhos, seu mestre acrescentou um último símbolo. Somente então você compreendeu por que determinadas descobertas jamais deixavam aquelas paredes."
+                efeito={<>
+                  <p>Você aprende o primeiro poder do <strong>Vértice de Rata Sum</strong> ao qual pertence.</p>
+                  <p>A natureza desse poder e as particularidades de sua utilização são reveladas pelo Mestre durante o jogo, conforme você aprofunda seus estudos e conquista a confiança dos demais integrantes do Vértice.</p>
+                </>}
+              />
             </>
           }}
         </TalentosNiveis>
