@@ -922,6 +922,37 @@ function Asura() {
                   <p>Você pode manter apenas uma memória registrada por vez. Registrar uma nova memória encerra os benefícios da anterior, preservando suas lembranças naturais daquele acontecimento.</p>
                 </>}
               />
+              <TalentoCard
+                titulo="Automação Arcana"
+                tags="Asura · Arcano · Invenção · Utilidade"
+                descricao="Através de pequenas inscrições arcanas, você consegue infundir objetos e superfícies com instruções mágicas rudimentares, permitindo que executem interações físicas simples mediante condições previamente estabelecidas."
+                efeito={<>
+                  <p>Você recebe a ação <strong>Programar Instrução</strong>.</p>
+                  <p><strong>Programar Instrução</strong> (2 Ações)<br />
+                    <code>[Arcane] [Concentrate] [Manipulate]</code></p>
+                  <p><strong>Alcance.</strong> Toque.<br />
+                    <strong>Duração.</strong> 1 hora.</p>
+                  <p>Infunda um objeto, mecanismo ou superfície com uma única instrução equivalente a uma ação de <strong>Interact</strong> que possa ser realizada com uma mão, sem exigir testes. A instrução pode, por exemplo, abrir ou fechar uma porta destrancada, puxar uma alavanca, acionar uma armadilha mecânica previamente preparada, derrubar o conteúdo de um recipiente ou produzir batidas sobre uma superfície.</p>
+                  <p>A automação não pode realizar Strikes, ativar itens mágicos, exercer força contínua ou afetar objetos vestidos, empunhados ou carregados por criaturas. Caso envolva erguer, deslocar ou derrubar um objeto solto, seu peso não pode exceder <strong>Bulk 1</strong>. Essa limitação não se aplica à operação convencional de mecanismos.</p>
+                  <p>Durante a infusão, escolha uma das seguintes condições de ativação. Salvo quando especificado, a instrução é executada automaticamente, sem consumir ações ou reações.</p>
+                  <div className="talento-tabela-rolagem" role="region" aria-label="Ativações de Automação Arcana" tabIndex={0}>
+                    <table aria-label="Condições de ativação de Programar Instrução">
+                      <thead>
+                        <tr><th scope="col">Ativação</th><th scope="col">Condição</th></tr>
+                      </thead>
+                      <tbody>
+                        <tr><td><strong>Remota</strong></td><td>Você transmite um comando mental utilizando 1 ação com o traço Concentrate.</td></tr>
+                        <tr><td><strong>Temporal</strong></td><td>Transcorre um intervalo de tempo determinado durante a infusão.</td></tr>
+                        <tr><td><strong>Tátil</strong></td><td>Uma criatura toca o objeto ou superfície infundida.</td></tr>
+                        <tr><td><strong>Verbal</strong></td><td>Uma criatura pronuncia uma palavra predeterminada a até 10 pés da inscrição.</td></tr>
+                        <tr><td><strong>Proximidade</strong></td><td>Uma criatura ingressa em um quadrado de 5 pés previamente escolhido, contendo o ponto infundido ou adjacente a ele, exceto quando o faz através de um Step.</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <p><strong>Desativação.</strong> A infusão deixa uma inscrição arcana discreta, perceptível a quem presenciar sua criação. Uma criatura que identifique a inscrição pode gastar 1 ação com o traço Manipulate para desfazê-la, desde que esteja ao seu alcance. Essa ação não ativa a automação, mesmo que sua condição seja Tátil.</p>
+                  <p><strong>Manutenção.</strong> Você pode manter apenas uma automação por vez, independentemente de sua linha de visão. A automação se encerra após executar sua instrução, ao término de sua duração, caso você estabeleça uma nova automação ou se afaste mais de 60 pés da inscrição.</p>
+                </>}
+              />
             </>
           }}
         </TalentosNiveis>
