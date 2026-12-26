@@ -1371,6 +1371,23 @@ function Asura() {
                 <p><strong>Recuperação.</strong> Após utilizar <strong>Permutação</strong>, você precisa gastar <strong>1 ação</strong> com o traço <strong>Manipulate</strong> para recuperar seu uso.</p>
               </>}
             />
+            <TalentoCard
+              titulo="Bolsas Comunicantes"
+              tags="Asura · Nexial · Teletransporte · Utilidade"
+              descricao="Você aprendeu a estabilizar pequenos portais dimensionais no interior de recipientes, permitindo que objetos sejam transportados entre eles independentemente da distância física que os separa. Através de uma conexão espacial contínua, dois indivíduos podem compartilhar o acesso aos seus equipamentos."
+              efeito={<>
+                <p>Você recebe a atividade <strong>Vincular Recipientes</strong>.</p>
+                <p><strong>Vincular Recipientes</strong> (10 minutos)<br />
+                  <code>[Arcane] [Concentrate] [Exploration] [Manipulate]</code><br />
+                  <strong>Alcance.</strong> Toque.<br />
+                  <strong>Duração.</strong> Até suas próximas Preparações Diárias ou até estabelecer uma nova conexão.</p>
+                <p>Estabeleça uma conexão dimensional entre dois recipientes não mágicos, como bolsas, mochilas, pochetes ou sacolas, com capacidade individual máxima de <strong>4 Bulk</strong>.</p>
+                <p>Enquanto a conexão permanecer ativa, os portadores podem utilizar <strong>Interact</strong> para inserir ou retirar objetos de qualquer um dos recipientes através da abertura de qualquer um deles. Ao inserir um objeto, o usuário determina em qual recipiente ele será armazenado. O Bulk de cada objeto é contabilizado normalmente para o portador do recipiente em que estiver armazenado.</p>
+                <p>A capacidade compartilhada é limitada à capacidade do menor recipiente. Os objetos transportados devem ser capazes de atravessar fisicamente a abertura de ambos os recipientes. Criaturas e recipientes extradimensionais não podem ser transportados dessa maneira.</p>
+                <p><strong>Manutenção.</strong> Você deve permanecer carregando ou vestindo um dos recipientes conectados. Caso deixe de fazê-lo ou os recipientes sejam separados por uma distância superior a <strong>500 pés</strong>, a conexão se encerra imediatamente. Você também pode encerrá-la voluntariamente a qualquer momento.</p>
+                <p>Quando a conexão é encerrada, os objetos permanecem nos respectivos recipientes em que foram armazenados.</p>
+              </>}
+            />
           </>
         }}
       />
