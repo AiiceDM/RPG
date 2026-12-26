@@ -1457,6 +1457,22 @@ function Asura() {
                 <p><strong>Recuperação.</strong> Após utilizar <strong>Transmitir Comando</strong>, você precisa gastar <strong>1 ação</strong> com o traço <strong>Manipulate</strong> para recuperar seu uso.</p>
               </>}
             />
+            <TalentoCard
+              titulo="Memória Emprestada"
+              tags="Asura · Confluente · Mental · Investigação"
+              descricao="Sua capacidade de estabelecer conexões psíquicas permite que experiências inteiras atravessem a fronteira entre duas consciências. Através dessa ligação, você consegue compartilhar fragmentos de memória, permitindo que outra mente experimente acontecimentos através dos sentidos de quem os vivenciou."
+              efeito={<>
+                <p>Você recebe a atividade <strong>Compartilhar Memória</strong>.</p>
+                <p><strong>Compartilhar Memória</strong> (1 minuto)<br />
+                  <code>[Concentrate] [Exploration] [Mental]</code><br />
+                  <strong>Frequência.</strong> Uma vez a cada <strong>10 minutos</strong>.<br />
+                  <strong>Requisito.</strong> Você possui uma Conexão Sináptica ativa com uma criatura voluntária.</p>
+                <p>Você ou a criatura conectada escolhem voluntariamente uma memória correspondente a até <strong>1 minuto de uma experiência contínua</strong>. A outra criatura vivencia essa memória através dos sentidos de quem a compartilhou, incluindo imagens, sons, odores, sensações físicas e emoções.</p>
+                <p>A memória compartilhada preserva apenas as informações que a criatura consegue recordar, incluindo eventuais imprecisões, omissões ou distorções de suas lembranças. Compartilhar uma memória não concede a compreensão de idiomas desconhecidos.</p>
+                <p>A criatura que recebe a memória pode realizar <strong>Recall Knowledge</strong> sobre elementos presentes nela como se os tivesse presenciado pessoalmente.</p>
+                <p><strong>Interação com Registro Cognitivo.</strong> Caso possua o talento Registro Cognitivo, você pode compartilhar uma memória registrada através dele, preservando integralmente seus detalhes. A criatura que recebe essa memória também pode realizar <strong>Seek</strong> retrospectivamente sobre ela, utilizando seu próprio modificador de Perception, uma vez por memória registrada.</p>
+              </>}
+            />
           </>
         }}
       />
