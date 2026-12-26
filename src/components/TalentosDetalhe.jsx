@@ -1135,6 +1135,20 @@ function Asura() {
                 <p><strong>Recuperação.</strong> Após utilizar <strong>Bifurcação</strong>, você precisa gastar <strong>1 ação</strong> com o traço <strong>Manipulate</strong> para recuperar seu uso.</p>
               </>}
             />
+            <TalentoCard
+              titulo="Contraprova Elemental"
+              tags="Asura · Elementalista · Conhecimento · Elemental"
+              descricao="Uma hipótese somente permanece válida enquanto as evidências a sustentam. Sua capacidade de analisar as propriedades elementais de outras criaturas permite que você reformule rapidamente suas teorias e identifique maneiras mais eficientes de explorar suas vulnerabilidades."
+              efeito={<>
+                <p>Você recebe a ação livre <strong>Reformular Hipótese</strong>.</p>
+                <p><strong>Reformular Hipótese</strong> (Ação Livre)<br />
+                  <code>[Concentrate]</code><br />
+                  <strong>Frequência.</strong> Uma vez por hora.<br />
+                  <strong>Gatilho.</strong> Você identifica uma Fraqueza, Resistência ou Imunidade a Fogo, Frio ou Eletricidade de uma criatura através de Recall Knowledge.</p>
+                <p>Você pode alterar sua <strong>Hipótese Elemental</strong> para Fogo, Frio ou Eletricidade, à sua escolha. Essa alteração permanece até suas próximas Preparações Diárias ou até que você utilize esta habilidade novamente.</p>
+                <p>Ademais, caso tenha identificado uma Fraqueza correspondente à sua Hipótese Elemental, independentemente de ter alterado sua escolha, aumente o valor dessa Fraqueza em uma quantidade igual à <strong>metade do seu nível (mínimo 1)</strong> até o final do seu próximo turno.</p>
+              </>}
+            />
           </>
         }}
       />
