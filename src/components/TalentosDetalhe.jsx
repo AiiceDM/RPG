@@ -1234,6 +1234,43 @@ function Asura() {
                 <p>Ademais, caso tenha identificado uma Fraqueza correspondente à sua Hipótese Elemental, independentemente de ter alterado sua escolha, aumente o valor dessa Fraqueza em uma quantidade igual à <strong>metade do seu nível (mínimo 1)</strong> até o final do seu próximo turno.</p>
               </>}
             />
+            <TalentoCard
+              titulo="Conservação de Energia"
+              tags="Asura · Elementalista · Invenção · Elemental"
+              descricao="Seus estudos sobre a conservação de energia permitiram desenvolver pequenos cristais capazes de absorver, armazenar e reproduzir manifestações elementais. Embora relativamente estáveis, a ruptura deliberada de sua estrutura cristalina provoca uma liberação descontrolada da energia acumulada."
+              efeito={<>
+                <p>Durante suas Preparações Diárias, você confecciona <strong>três Cristais Elementais</strong>, escolhendo individualmente o elemento de cada um, independentemente de sua Hipótese Elemental. Você pode confeccionar múltiplos cristais do mesmo elemento.</p>
+                <p>Seus cristais possuem Bulk desprezível e perdem suas propriedades durante suas próximas Preparações Diárias. Você recebe as ações <strong>Manipular Energia</strong> e <strong>Fragmentar Cristal</strong>.</p>
+                <p><strong>Manipular Energia</strong> (1 Ação)<br />
+                  <code>[Arcane] [Manipulate]</code><br />
+                  <strong>Frequência.</strong> Uma vez a cada 10 minutos por cristal.<br />
+                  <strong>Requisito.</strong> Você está empunhando um Cristal Elemental.</p>
+                <p>Você utiliza seu cristal para absorver ou liberar pequenas quantidades de energia elemental através do toque, conforme seu elemento.</p>
+                <div className="talento-tabela-rolagem" role="region" aria-label="Cristais de Conservação de Energia" tabIndex={0}>
+                  <table aria-label="Aplicações de Manipular Energia por cristal">
+                    <thead>
+                      <tr><th scope="col">Cristal</th><th scope="col">Aplicações</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td><strong>Fogo</strong></td><td>Extinguir pequenas chamas, aquecer objetos e ambientes ou incendiar materiais inflamáveis.</td></tr>
+                      <tr><td><strong>Frio</strong></td><td>Congelar pequenas quantidades de líquido, resfriar objetos ou conservar materiais perecíveis.</td></tr>
+                      <tr><td><strong>Eletricidade</strong></td><td>Absorver pequenas descargas elétricas, produzir faíscas ou fornecer energia a pequenos mecanismos por até 1 minuto.</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p>Essa ação não consome o cristal, não pode causar dano diretamente a criaturas nem neutralizar efeitos mágicos. Outras aplicações de natureza semelhante podem ser permitidas a critério do GM.</p>
+                <p>Você pode utilizar <strong>Fragmentar Cristal</strong> mesmo durante a recarga do cristal.</p>
+                <p><strong>Fragmentar Cristal</strong> (1 Ação)<br />
+                  <code>[Arcane] [Manipulate]</code><br />
+                  <strong>Requisito.</strong> Você possui uma mão livre ou está empunhando um Cristal Elemental.<br />
+                  <strong>Alcance.</strong> 30 pés.<br />
+                  <strong>Área.</strong> Explosão de 5 pés.<br />
+                  <strong>Duração.</strong> 1 minuto.</p>
+                <p>Você saca e arremessa um de seus Cristais Elementais contra uma superfície dentro do alcance. O cristal se estilhaça, espalhando fragmentos instáveis de energia elemental pela área, tornando-a <strong>terreno perigoso</strong>.</p>
+                <p>Cada criatura que se deslocar pela área sofre <strong>1 ponto de dano</strong> correspondente ao elemento do cristal para cada quadrado percorrido dentro dela. Esse dano aumenta em 1 no 5º nível e a cada 4 níveis posteriormente.</p>
+                <p>O cristal é destruído após a utilização. Áreas sobrepostas de Fragmentar Cristal não acumulam seus efeitos.</p>
+              </>}
+            />
           </>
         }}
       />
