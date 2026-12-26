@@ -1521,6 +1521,21 @@ function Asura() {
                 <p>Quando a conexão é encerrada, os objetos permanecem nos respectivos recipientes em que foram armazenados.</p>
               </>}
             />
+            <TalentoCard
+              titulo="Queda Oblíqua"
+              tags="Asura · Nexial · Teletransporte · Mobilidade"
+              descricao="Seus estudos sobre a conservação do momento durante transposições dimensionais permitiram compreender como a orientação de um portal influencia a trajetória daquilo que o atravessa. Ao manipular o ângulo de saída de seus portais, você consegue converter o impulso de uma queda em deslocamento horizontal."
+              efeito={<>
+                <p>Você recebe a reação <strong>Redirecionar Impulso</strong>.</p>
+                <p><strong>Redirecionar Impulso</strong> (Reação)<br />
+                  <code>[Arcane] [Concentrate] [Teleportation]</code><br />
+                  <strong>Frequência.</strong> Uma vez a cada 10 minutos.<br />
+                  <strong>Gatilho.</strong> Você ou um aliado voluntário que você possa ver a até 30 pés está prestes a atingir uma superfície após uma queda de pelo menos 10 pés.</p>
+                <p>Você abre um portal sobre a superfície que a criatura atingiria e outro orientado horizontalmente. Teleporte a criatura para um espaço desocupado à sua escolha que você possa ver, na mesma elevação, a uma distância horizontal de até a distância percorrida durante a queda, limitada a <strong>20 pés</strong>. Deve existir uma superfície sólida e contínua entre os dois portais.</p>
+                <p>Para determinar o dano de queda recebido pela criatura, reduza a distância da queda em uma quantidade igual à distância percorrida através desse teletransporte.</p>
+                <p>Caso não sofra dano de queda, a criatura aterrissa de pé.</p>
+              </>}
+            />
           </>
         }}
       />
