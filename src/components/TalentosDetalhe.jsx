@@ -1621,6 +1621,20 @@ function Asura() {
                 <p><strong>Interação com Registro Cognitivo.</strong> Caso possua o talento Registro Cognitivo, você pode compartilhar uma memória registrada através dele, preservando integralmente seus detalhes. A criatura que recebe essa memória também pode realizar <strong>Seek</strong> retrospectivamente sobre ela, utilizando seu próprio modificador de Perception, uma vez por memória registrada.</p>
               </>}
             />
+            <TalentoCard
+              titulo="Partilha Emocional"
+              tags="Asura · Confluente · Mental · Suporte"
+              descricao="Sua percepção das emoções e perturbações que afligem outras consciências permite identificar padrões de sofrimento mental e fisiológico. Através de sua conexão psíquica, você consegue redistribuir essas perturbações entre as duas mentes, assumindo voluntariamente parte do sofrimento alheio."
+              efeito={<>
+                <p>Você recebe a reação <strong>Assimilar Aflição</strong>.</p>
+                <p><strong>Assimilar Aflição</strong> (Reação)<br />
+                  <code>[Concentrate] [Mental]</code><br />
+                  <strong>Requisito.</strong> Você possui uma Conexão Sináptica ativa com a criatura.<br />
+                  <strong>Gatilho.</strong> A criatura conectada recebe a condição Frightened, Sickened ou Stupefied.</p>
+                <p>Reduza em 1 o valor da condição recebida pela criatura, removendo-a caso seu valor seja reduzido a 0. Você recebe a mesma condição com valor 1, preservando sua duração original, quando aplicável.</p>
+                <p><strong>Sobrecarga Mental.</strong> Caso receba Stupefied através desta reação, sua Conexão Sináptica se desfaz imediatamente. Para todos os efeitos, esse Stupefied é considerado proveniente de uma habilidade Asura.</p>
+              </>}
+            />
           </>
         }}
       />
