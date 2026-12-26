@@ -1056,7 +1056,7 @@ function Asura() {
                 </>}
               />
               <TalentoCard
-                titulo="Iniciado dos Vértices de Rata Sum"
+                titulo="Iniciado dos Vértices"
                 tags="Asura · Raro"
                 raro
                 prerequisito="Você deve ter iniciado seus estudos em um dos Vértices de Rata Sum e ser Treinado em uma Lore correspondente à sua área de estudo. Este talento só pode ser selecionado com permissão explícita do Mestre."
