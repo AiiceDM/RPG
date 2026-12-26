@@ -1550,6 +1550,25 @@ function Asura() {
                 <p><strong>Recuperação.</strong> Após utilizar <strong>Desnivelar</strong>, você precisa gastar <strong>1 ação</strong> com o traço <strong>Manipulate</strong> para recuperar seu uso.</p>
               </>}
             />
+            <TalentoCard
+              titulo="Sismografia"
+              tags="Asura · Telúrico · Percepção · Exploração"
+              descricao="Sua sensibilidade às vibrações que se propagam através da matéria permite que você interprete pequenas perturbações no ambiente ao seu redor. Ao refinar progressivamente essa percepção, sua mente consegue reconstruir tridimensionalmente espaços além do seu campo de visão e reconhecer manifestações mágicas através de barreiras físicas."
+              efeito={<>
+                <p>Você recebe a habilidade <strong>Leitura Sísmica</strong>.</p>
+                <p><strong>Leitura Sísmica</strong> (2 Ações)<br />
+                  <code>[Arcane] [Concentrate] [Detection]</code><br />
+                  <strong>Frequência.</strong> Uma vez a cada <strong>10 minutos</strong>.<br />
+                  <strong>Requisito.</strong> Você está em contato com uma superfície sólida.<br />
+                  <strong>Área.</strong> Emanação de 30 pés.<br />
+                  <strong>Duração.</strong> Sustentada por até 1 minuto.</p>
+                <p>Você concentra sua percepção nas vibrações que se propagam através da superfície em que se encontra, recebendo <strong>Tremorsense impreciso</strong> dentro da emanação. Essa percepção pode atravessar paredes e outras barreiras físicas, desde que exista continuidade entre as superfícies sólidas pelas quais as vibrações se propagam.</p>
+                <p>Na primeira vez em cada turno posterior à ativação que utilizar <strong>Sustain</strong>, aumente o raio da emanação em 10 pés, até o máximo de <strong>60 pés</strong>. Caso você se desloque ou perca contato com a superfície, a habilidade se encerra imediatamente.</p>
+                <p><strong>Reconstrução Espacial.</strong> Uma vez por utilização de Leitura Sísmica, a partir da terceira sustentação, você pode emitir um pulso de reconhecimento espacial como parte de Sustain. O GM realiza um único teste secreto de Perception para Seek em seu nome, abrangendo toda a emanação. Você pode utilizar Survival no lugar de Perception para esse teste.</p>
+                <p>Através desse reconhecimento, você consegue identificar a disposição, localização e dimensões aproximadas de estruturas, objetos e criaturas em contato com as superfícies analisadas, inclusive criaturas imóveis. Essa percepção não revela cores, inscrições, identidades ou o conteúdo de recipientes fechados. Criaturas percebidas exclusivamente dessa maneira permanecem Hidden para você.</p>
+                <p><strong>Ressonância Arcana.</strong> Ao utilizar Reconstrução Espacial, você pode gastar <strong>1 ação adicional</strong> para conjurar Detect Magic através da emanação de Leitura Sísmica. Para essa conjuração, a magia pode atravessar até <strong>5 pés</strong> de terra, pedra, madeira ou materiais semelhantes. Caso escolha Forçar sua Sensibilidade, essa profundidade aumenta para <strong>10 pés</strong>, mantendo os demais efeitos da habilidade.</p>
+              </>}
+            />
           </>
         }}
       />
