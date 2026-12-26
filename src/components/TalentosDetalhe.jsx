@@ -1152,6 +1152,20 @@ function Asura() {
                 <p>Caso não sofra dano da queda, você pode aterrissar de pé em um espaço desocupado a até 5 pés do ponto em que normalmente aterrissaria.</p>
               </>}
             />
+            <TalentoCard
+              titulo="Guarda Residual"
+              tags="Asura · Taumacinético · Arcano · Defesa"
+              descricao="A energia arcana conduzida através de sua arma permanece brevemente suspensa no espaço após cada golpe, preservando uma projeção translúcida de sua trajetória. Com um estímulo mental, você consegue redirecionar essa projeção para interceptar ataques inimigos."
+              efeito={<>
+                <p>Após realizar um Strike com uma arma corpo a corpo, uma projeção arcana dessa arma permanece até o início do seu próximo turno. Durante esse período, você pode utilizar a reação <strong>Interceptar Golpe</strong>.</p>
+                <p><strong>Interceptar Golpe</strong> (Reação)<br />
+                  <code>[Arcane] [Concentrate]</code><br />
+                  <strong>Gatilho.</strong> Você ou um aliado adjacente a você sofreria dano proveniente de um ataque.</p>
+                <p>Você redireciona a projeção arcana de sua arma para interceptar o ataque. Role os dados de dano da arma que originou a projeção, incluindo os dados adicionais provenientes de runas de <strong>Striking</strong>, e reduza o dano recebido pela criatura em uma quantidade igual ao resultado da rolagem, até um mínimo de 0.</p>
+                <p>Não inclua modificadores de atributo, bônus de dano ou dados adicionais provenientes de runas de propriedade, magias ou outros efeitos.</p>
+                <p><strong>Recuperação.</strong> Após utilizar <strong>Interceptar Golpe</strong>, você precisa gastar <strong>1 ação</strong> com o traço <strong>Manipulate</strong> para recuperar seu uso.</p>
+              </>}
+            />
           </>
         }}
       />
