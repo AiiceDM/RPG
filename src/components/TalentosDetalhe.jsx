@@ -1441,6 +1441,17 @@ function Asura() {
                 <p>Desmonte parcialmente uma de suas Engenhocas ainda não utilizadas, transformando-a em um <strong>Projeto em Aberto</strong>. Você pode realizar essa atividade mesmo que tenha concluído todas as suas Engenhocas durante suas Preparações Diárias.</p>
               </>}
             />
+            <TalentoCard
+              titulo="Autômato de Bolso"
+              tags="Asura · Tecnosináptico · Invenção · Tecnologia"
+              descricao="Seus estudos sobre miniaturização e transmissão de impulsos sinápticos permitiram desenvolver um pequeno autômato aracnídeo. Equipado com membros articulados e compartimentos adaptáveis, esse dispositivo funciona como uma extensão de sua conexão tecnosináptica, permitindo operar suas invenções mesmo em locais de difícil acesso."
+              efeito={<>
+                <p>Você constrói um autômato aracnídeo que funciona como um <strong>Familiar</strong>, seguindo suas regras habituais.</p>
+                <p>Seu autômato possui as habilidades de familiar <strong>Climber</strong> e <strong>Construct</strong>, recebendo esta última independentemente do requisito de Tough. Essas duas habilidades são permanentes e não podem ser substituídas durante suas Preparações Diárias.</p>
+                <p><strong>Integração Tecnológica.</strong> Você pode acoplar uma de suas Engenhocas por vez ao seu autômato. Enquanto estiver acoplada, a distância máxima para sua ativação aumenta para <strong>60 pés</strong>.</p>
+                <p>Ao comandar seu autômato, ele pode utilizar <strong>1 de suas 2 ações</strong> para ativar uma Engenhoca acoplada cuja ativação normalmente exija 1 ação, considerando seu próprio espaço como origem do efeito. Para todos os demais requisitos e efeitos, considera-se que você ativou a Engenhoca.</p>
+              </>}
+            />
           </>
         }}
       />
