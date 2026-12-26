@@ -980,6 +980,21 @@ function Asura() {
                   <p><strong>Recuperação.</strong> Caso você remova completamente a condição <strong>Stupefied</strong> através de <strong>Restauração Cognitiva</strong>, você recupera o uso de <strong>Formular Hipótese</strong>.</p>
                 </>}
               />
+              <TalentoCard
+                titulo="Autoridade Acadêmica"
+                tags="Asura · Intelecto · Conhecimento · Social"
+                descricao="Sua erudição e domínio sobre assuntos complexos permitem que você conduza interações sociais através de argumentos técnicos, demonstrações de conhecimento e elaborados raciocínios, utilizando sua superioridade intelectual para conquistar, intimidar ou ludibriar outras criaturas."
+                efeito={<>
+                  <p>Durante suas Preparações Diárias, escolha <strong>uma das abordagens acadêmicas</strong> abaixo e <strong>uma perícia</strong> na qual seja pelo menos Treinado dentre <strong>Arcana, Crafting, Occultism, Society</strong> ou uma <strong>Lore</strong> pertinente.</p>
+                  <p>Até suas próximas Preparações Diárias, você pode utilizar a perícia escolhida no lugar da perícia originalmente exigida pelas ações correspondentes à sua abordagem.</p>
+                  <ul>
+                    <li><strong>Superioridade Intelectual.</strong> Você explora falhas de raciocínio, vulnerabilidades e a ignorância de seus interlocutores para impor sua autoridade. Substitua Intimidation ao realizar <strong>Coerce</strong> ou <strong>Demoralize</strong>.</li>
+                    <li><strong>Prestígio Acadêmico.</strong> Você utiliza seus conhecimentos e descobertas para despertar admiração e conquistar a confiança de outras criaturas. Substitua Diplomacy ao realizar <strong>Make an Impression</strong> ou <strong>Request</strong>.</li>
+                    <li><strong>Sofisma Acadêmico.</strong> Você emprega terminologias complexas, argumentos técnicos e informações parcialmente verdadeiras para conferir credibilidade às suas invenções. Substitua Deception ao realizar <strong>Lie</strong> ou <strong>Create a Diversion</strong>.</li>
+                  </ul>
+                  <p>A utilização da perícia escolhida exige uma argumentação ou demonstração pertinente à situação, a critério do GM. As demais regras e limitações das ações permanecem inalteradas.</p>
+                </>}
+              />
             </>
           }}
         </TalentosNiveis>
