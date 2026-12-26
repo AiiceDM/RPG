@@ -1731,6 +1731,30 @@ function Asura() {
                 <p><strong>Ressonância Arcana.</strong> Ao utilizar Reconstrução Espacial, você pode gastar <strong>1 ação adicional</strong> para conjurar Detect Magic através da emanação de Leitura Sísmica. Para essa conjuração, a magia pode atravessar até <strong>5 pés</strong> de terra, pedra, madeira ou materiais semelhantes. Caso escolha Forçar sua Sensibilidade, essa profundidade aumenta para <strong>10 pés</strong>, mantendo os demais efeitos da habilidade.</p>
               </>}
             />
+            <TalentoCard
+              titulo="Engenharia de Sustentação"
+              tags="Asura · Telúrico · Arquitetura · Invenção"
+              descricao="Seus estudos sobre distribuição de cargas, resistência de materiais e geometria espacial permitiram aprimorar as fórmulas utilizadas na manifestação de suas estruturas arcanas. Incorporando princípios da antiga engenharia subterrânea dos Asura, você desenvolveu novas configurações capazes de solucionar problemas estruturais mais complexos."
+              efeito={<>
+                <p>Você aprende três novas configurações para sua <strong>Arquitetura Projetada</strong>, seguindo suas regras habituais de manifestação, resistência e duração.</p>
+                <p><strong>Escora</strong></p>
+                <p>Você cria uma coluna de sustentação de até <strong>10 pés de comprimento</strong> entre duas superfícies sólidas, podendo manifestá-la horizontal, vertical ou diagonalmente.</p>
+                <p>A Escora pode impedir o fechamento de portas e portões, sustentar estruturas comprometidas ou bloquear a movimentação de mecanismos. Sua capacidade máxima de sustentação é determinada pelo GM e aumenta conforme a progressão das estatísticas de resistência da estrutura.</p>
+                <p><strong>Elevador</strong></p>
+                <p>Você cria uma plataforma horizontal de <strong>5 pés por 5 pés</strong>, capaz de transportar criaturas e objetos cujo Bulk combinado, incluindo equipamentos, não exceda <strong>10 Bulk</strong>. Até duas criaturas Médias ou menores podem compartilhar o mesmo espaço enquanto estiverem sobre a plataforma.</p>
+                <p>Você pode utilizar <strong>1 ação</strong> com o traço Concentrate para deslocar a plataforma verticalmente em até 15 pés, respeitando uma distância vertical máxima de <strong>15 pés</strong> em relação ao ponto de manifestação. O movimento é interrompido caso encontre um obstáculo sólido e não pode ser utilizado para esmagar criaturas.</p>
+                <p><strong>Cúpula</strong></p>
+                <p>Você cria uma cobertura arcana de <strong>5 pés de raio e 10 pés de altura</strong>, aberta lateralmente, que protege as criaturas em seu interior contra precipitações e objetos em queda.</p>
+                <p>A Cúpula concede <strong>Standard Cover</strong> contra ataques e efeitos em área provenientes de cima. Objetos que cairiam sobre as criaturas protegidas atingem primeiramente a estrutura, causando-lhe o dano correspondente.</p>
+                <p><strong>Sobrecarga Estrutural</strong></p>
+                <p>As novas configurações também podem receber as modificações de Sobrecarga Estrutural.</p>
+                <ul>
+                  <li><strong>Expansão Estrutural.</strong> Dobra o comprimento máximo da Escora, a distância vertical máxima do Elevador ou o raio da Cúpula.</li>
+                  <li><strong>Construção Emergencial.</strong> Funciona normalmente para todas as configurações.</li>
+                  <li><strong>Reconfiguração Espacial.</strong> Permite alternar entre quaisquer configurações de Arquitetura Projetada que você conheça, preservando os PV atuais e a duração restante da estrutura.</li>
+                </ul>
+              </>}
+            />
           </>
         }}
       />
