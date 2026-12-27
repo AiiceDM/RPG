@@ -1124,6 +1124,7 @@ function Asura() {
           1: <>
             <TalentoCard
               titulo="Extrapolação Cinética"
+              img="/images/asura/herancas/extrapolacao-cinetica.jpg"
               tags="Asura · Taumacinético · Combate · Sobrecarga"
               descricao="Você aprendeu a converter o excesso de atividade mental em energia cinética, conduzindo-a através de sua arma. Ao desferir um golpe, uma projeção arcana reproduz e prolonga seu movimento, propagando a força do impacto para além do alcance natural da arma."
               efeito={<>
@@ -1143,6 +1144,7 @@ function Asura() {
             />
             <TalentoCard
               titulo="Ponto de Apoio"
+              img="/images/asura/herancas/ponto-de-apoio.jpg"
               tags="Asura · Taumacinético · Mobilidade · Arcano"
               descricao="Você aprendeu a manipular as forças cinéticas que atuam sobre sua arma, permitindo que ela permaneça temporariamente suspensa no espaço. Ao utilizar sua própria arma como ponto de apoio, você consegue impulsionar seu corpo, deslizar pelo ar e amortecer quedas que normalmente seriam perigosas."
               efeito={<>
@@ -1166,6 +1168,7 @@ function Asura() {
             />
             <TalentoCard
               titulo="Guarda Residual"
+              img="/images/asura/herancas/guarda-residual.jpg"
               tags="Asura · Taumacinético · Arcano · Defesa"
               descricao="A energia arcana conduzida através de sua arma permanece brevemente suspensa no espaço após cada golpe, preservando uma projeção translúcida de sua trajetória. Com um estímulo mental, você consegue redirecionar essa projeção para interceptar ataques inimigos."
               efeito={<>
