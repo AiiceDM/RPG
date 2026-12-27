@@ -2126,6 +2126,15 @@ body {
   display: block;
 }
 
+/* Em janelas estreitas, a margem esquerda não comporta a ampliação. */
+@media (max-width: 1160px) {
+  .talento-img-popout {
+    right: auto;
+    left: calc(100% + 10px);
+    max-width: calc(100vw - 160px);
+  }
+}
+
 .talento-card-img {
   width: 56px;
   min-width: 56px;

@@ -845,6 +845,7 @@ function Asura() {
             1: <>
               <TalentoCard
                 titulo="Scan"
+                img="/images/asura/independentes/scan.jpg"
                 tags="Asura · Arcano · Conhecimento · Sobrecarga"
                 descricao="Sua mente é capaz de interpretar os padrões mágicos e estruturais de uma criatura em uma fração de segundo, identificando vulnerabilidades e calculando maneiras mais eficientes de direcionar sua magia contra ela."
                 efeito={<>
@@ -864,6 +865,7 @@ function Asura() {
               />
               <TalentoCard
                 titulo="Repositório"
+                img="/images/asura/independentes/repositorio.jpg"
                 tags="Asura · Magia Inata · Versatilidade · Sobrecarga"
                 descricao="Para você, as diferentes tradições mágicas representam maneiras distintas de manipular os mesmos princípios fundamentais da magia. Através de cálculos e experimentações, você desenvolveu um método próprio para reproduzir fenômenos mágicos de diferentes origens."
                 efeito={<>
@@ -874,6 +876,7 @@ function Asura() {
               />
               <TalentoCard
                 titulo="Transdução"
+                img="/images/asura/independentes/transducao.jpg"
                 tags="Asura · Movimento · Vitalidade · Sobrecarga"
                 descricao="Você aprendeu a intensificar deliberadamente sua atividade cerebral, permitindo que o excesso de estímulos mágicos percorra seu sistema nervoso. Durante breves instantes, seus reflexos se tornam mais rápidos e seu organismo adquire uma resistência incomum."
                 efeito={<>
@@ -892,6 +895,7 @@ function Asura() {
               />
               <TalentoCard
                 titulo="Espectrometria"
+                img="/images/asura/independentes/espectrometria.jpg"
                 tags="Asura · Detecção · Investigação · Conhecimento"
                 descricao="Sua sensibilidade às oscilações arcanas permite que você reconheça padrões mágicos de complexidade incomum. Ao intensificar sua percepção, você consegue distinguir diferentes manifestações simultaneamente e reconhecer vestígios de energia que permanecem impregnados no ambiente."
                 efeito={<>
@@ -909,6 +913,7 @@ function Asura() {
               />
               <TalentoCard
                 titulo="Registro Cognitivo"
+                img="/images/asura/independentes/registro-cognitivo.jpg"
                 tags="Asura · Intelecto · Memória · Investigação"
                 descricao="Sua mente é capaz de registrar informações visuais com precisão extraordinária, preservando detalhes que normalmente escapariam à percepção consciente. Ao revisitar essas lembranças, você consegue examinar acontecimentos passados como se estivesse novamente diante deles."
                 efeito={<>
@@ -924,6 +929,7 @@ function Asura() {
               />
               <TalentoCard
                 titulo="Automação Arcana"
+                img="/images/asura/independentes/automacao-arcana.jpg"
                 tags="Asura · Arcano · Invenção · Utilidade"
                 descricao="Através de pequenas inscrições arcanas, você consegue infundir objetos e superfícies com instruções mágicas rudimentares, permitindo que executem interações físicas simples mediante condições previamente estabelecidas."
                 efeito={<>
@@ -955,6 +961,7 @@ function Asura() {
               />
               <TalentoCard
                 titulo="Hipótese Tática"
+                img="/images/asura/independentes/hipotese-tatica.jpg"
                 tags="Asura · Intelecto · Estratégia · Combate"
                 descricao="Sua mente processa constantemente os padrões comportamentais de seus adversários, formulando hipóteses sobre suas próximas ações e antecipando oportunidades táticas."
                 efeito={<>
@@ -982,6 +989,7 @@ function Asura() {
               />
               <TalentoCard
                 titulo="Autoridade Acadêmica"
+                img="/images/asura/independentes/autoridade-academica.jpg"
                 tags="Asura · Intelecto · Conhecimento · Social"
                 descricao="Sua erudição e domínio sobre assuntos complexos permitem que você conduza interações sociais através de argumentos técnicos, demonstrações de conhecimento e elaborados raciocínios, utilizando sua superioridade intelectual para conquistar, intimidar ou ludibriar outras criaturas."
                 efeito={<>
@@ -997,6 +1005,7 @@ function Asura() {
               />
               <TalentoCard
                 titulo="Processamento Paralelo"
+                img="/images/asura/independentes/processamento-paralelo.jpg"
                 tags="Asura · Intelecto · Percepção · Sobrecarga"
                 descricao="Você aprendeu a organizar o excesso de estímulos provocado pela sobrecarga cognitiva em diferentes linhas de raciocínio. Mesmo comprometendo a precisão de suas análises, sua mente consegue processar simultaneamente informações de naturezas distintas."
                 efeito={<>
@@ -1009,6 +1018,7 @@ function Asura() {
               />
               <TalentoCard
                 titulo="Análise Comparativa"
+                img="/images/asura/independentes/analise-comparativa.jpg"
                 tags="Asura · Intelecto · Combate · Estratégia"
                 descricao="Pequenas alterações na postura, na respiração e no comportamento de uma criatura fornecem informações valiosas sobre suas capacidades físicas e mentais. Ao observar como ela reage a determinada ameaça, você consegue deduzir sua suscetibilidade a outros estímulos."
                 efeito={<>
@@ -1021,6 +1031,7 @@ function Asura() {
               />
               <TalentoCard
                 titulo="Uma Breve Explicação"
+                img="/images/asura/independentes/uma-breve-explicacao.jpg"
                 tags="Asura · Intelecto · Social · Mental"
                 descricao="Existem assuntos cuja complexidade exige uma explicação adequada, independentemente do interesse demonstrado pelos seus interlocutores. Seu entusiasmo acadêmico, aliado à extraordinária velocidade com que processa e transmite informações, permite que você monopolize a atenção daqueles suficientemente desafortunados para lhe conceder a palavra."
                 efeito={<>
@@ -1057,6 +1068,7 @@ function Asura() {
               />
               <TalentoCard
                 titulo="Iniciado dos Vértices"
+                img="/images/asura/independentes/iniciado-dos-vertices.jpg"
                 tags="Asura · Raro"
                 raro
                 prerequisito="Você deve ter iniciado seus estudos em um dos Vértices de Rata Sum e ser Treinado em uma Lore correspondente à sua área de estudo. Este talento só pode ser selecionado com permissão explícita do Mestre."
