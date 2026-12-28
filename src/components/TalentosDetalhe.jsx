@@ -1373,6 +1373,7 @@ function Asura() {
           1: <>
             <TalentoCard
               titulo="Engenharia Reversa"
+              img="/images/asura/herancas/engenharia-reversa.jpg"
               tags="Asura · Tecnosináptico · Combate · Sobrecarga"
               descricao="Mesmo após cumprirem sua finalidade, suas invenções ainda possuem componentes de valor inestimável. Com alguns ajustes improvisados e uma rápida análise de suas propriedades, você consegue transformar sucatas aparentemente inúteis em projéteis surpreendentemente eficientes."
               efeito={<>
@@ -1440,6 +1441,7 @@ function Asura() {
             />
             <TalentoCard
               titulo="Projeto em Aberto"
+              img="/images/asura/herancas/projeto-em-aberto.jpg"
               tags="Asura · Tecnosináptico · Invenção · Versatilidade"
               descricao="Você desenvolveu uma metodologia de construção modular que permite compartilhar componentes entre diferentes invenções. Ao adiar a instalação de determinadas peças ou reorganizar mecanismos existentes, você consegue adaptar suas Engenhocas às necessidades do momento."
               efeito={<>
@@ -1458,6 +1460,7 @@ function Asura() {
             />
             <TalentoCard
               titulo="Autômato de Bolso"
+              img="/images/asura/herancas/automato-de-bolso.jpg"
               tags="Asura · Tecnosináptico · Invenção · Tecnologia"
               descricao="Seus estudos sobre miniaturização e transmissão de impulsos sinápticos permitiram desenvolver um pequeno autômato aracnídeo. Equipado com membros articulados e compartimentos adaptáveis, esse dispositivo funciona como uma extensão de sua conexão tecnosináptica, permitindo operar suas invenções mesmo em locais de difícil acesso."
               efeito={<>
@@ -1506,6 +1509,7 @@ function Asura() {
           1: <>
             <TalentoCard
               titulo="Inversão de Coordenadas"
+              img="/images/asura/herancas/inversao-de-coordenadas.jpg"
               tags="Asura · Nexial · Mobilidade · Sobrecarga"
               descricao="Sua mente consegue processar simultaneamente as coordenadas espaciais de duas criaturas. Ao sincronizar a abertura de pequenos portais interdimensionais, você consegue inverter suas posições no espaço em uma fração de segundo."
               efeito={<>
@@ -1521,6 +1525,7 @@ function Asura() {
             />
             <TalentoCard
               titulo="Bolsas Comunicantes"
+              img="/images/asura/herancas/bolsas-comunicantes.jpg"
               tags="Asura · Nexial · Teletransporte · Utilidade"
               descricao="Você aprendeu a estabilizar pequenos portais dimensionais no interior de recipientes, permitindo que objetos sejam transportados entre eles independentemente da distância física que os separa. Através de uma conexão espacial contínua, dois indivíduos podem compartilhar o acesso aos seus equipamentos."
               efeito={<>
@@ -1538,6 +1543,7 @@ function Asura() {
             />
             <TalentoCard
               titulo="Queda Oblíqua"
+              img="/images/asura/herancas/queda-obliqua.jpg"
               tags="Asura · Nexial · Teletransporte · Mobilidade"
               descricao="Seus estudos sobre a conservação do momento durante transposições dimensionais permitiram compreender como a orientação de um portal influencia a trajetória daquilo que o atravessa. Ao manipular o ângulo de saída de seus portais, você consegue converter o impulso de uma queda em deslocamento horizontal."
               efeito={<>
