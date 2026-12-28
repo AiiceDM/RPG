@@ -228,69 +228,6 @@ body {
   transition: background-color 0.4s;
 }
 
-/* Avatar / menu */
-.container-avatar { position: relative; flex-shrink: 0; }
-
-.avatar {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  cursor: pointer;
-  background-image: url('https://i.imgur.com/JnMbxdm.png');
-  background-size: cover;
-  background-position: center;
-  border: 1px solid var(--border);
-  transition: border-color 0.2s, box-shadow 0.2s;
-}
-
-.avatar:hover {
-  border-color: var(--crimson);
-  box-shadow: 0 0 12px var(--crimson-glow);
-}
-
-.menu-avatar {
-  display: none;
-  position: absolute;
-  top: calc(100% + 10px);
-  left: 0;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--r-md);
-  padding: var(--s2);
-  min-width: 210px;
-  flex-direction: column;
-  gap: var(--s1);
-  z-index: 300;
-  animation: enter 0.18s var(--ease-gothic);
-  box-shadow: 0 8px 32px rgba(0,0,0,0.5);
-}
-
-.container-avatar:hover .menu-avatar { display: flex; }
-
-.item-contato, .item-tema {
-  display: flex;
-  align-items: center;
-  gap: var(--s2);
-  text-decoration: none;
-  color: var(--fg-muted);
-  padding: var(--s2) var(--s3);
-  border-radius: var(--r-sm);
-  border: none;
-  background: none;
-  text-align: left;
-  cursor: pointer;
-  font-size: 0.8125rem;
-  font-family: var(--font-ui);
-  font-weight: 500;
-  width: 100%;
-  transition: background-color 0.2s, color 0.2s;
-}
-
-.item-contato:hover, .item-tema:hover {
-  background-color: rgba(139,10,80,0.12);
-  color: var(--fg);
-}
-
 /* Navegação principal */
 .navegacao {
   display: flex;

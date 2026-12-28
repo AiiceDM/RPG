@@ -78,20 +78,6 @@ export default function Cabecalho({ setPaginaAtual, paginaAtual = 'inicio' }) {
 
   return (
     <header className="cabecalho" role="banner">
-      <div className="container-avatar">
-        <div className="avatar" role="img" aria-label="Menu do usuário" />
-        <div className="menu-avatar" role="menu">
-          <a
-            href="#"
-            className="item-contato"
-            role="menuitem"
-            onClick={(e) => e.preventDefault()}
-          >
-            🎮 Discord: Aiice
-          </a>
-        </div>
-      </div>
-
       <nav className="navegacao" role="navigation" aria-label="Navegação principal">
         <a
           href="#"
