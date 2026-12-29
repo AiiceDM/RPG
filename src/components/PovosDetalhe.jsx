@@ -1,19 +1,5 @@
 import React from 'react';
-
-const NOMES = {
-  humano: 'Humano',
-  asura: 'Asura',
-  charr: 'Charr',
-  animus: 'Animus',
-  kodan: 'Kodan',
-  sylvari: 'Sylvari',
-  norn: 'Norn',
-  skritt: 'Skritt',
-  drakan: 'Drakan',
-  quaggan: 'Quaggan',
-  hylek: 'Hylek',
-  magnus: 'Magnus',
-};
+import CabecalhoAncestralidade from './CabecalhoAncestralidade';
 
 function IdiomaPadrao() {
   return <>
@@ -553,13 +539,11 @@ const COMPONENTES = {
 };
 
 export default function PovosDetalhe({ ancestralId, setPaginaAtual }) {
-  const nome = NOMES[ancestralId] || ancestralId;
   const Conteudo = COMPONENTES[ancestralId] || (() => <p>Ancestralidade não encontrada.</p>);
 
   return (
     <main className="pagina-site pagina-conteudo">
-      <button onClick={() => setPaginaAtual('povos')} className="botao-voltar">← Voltar aos Povos</button>
-      <h1>{nome}</h1>
+      <CabecalhoAncestralidade ancestralId={ancestralId} setPaginaAtual={setPaginaAtual} />
       <Conteudo setPaginaAtual={setPaginaAtual} />
     </main>
   );

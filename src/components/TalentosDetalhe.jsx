@@ -1,20 +1,5 @@
 import React from 'react';
-
-const NOMES = {
-  humano: 'Humano',
-  asura: 'Asura',
-  charr: 'Charr',
-  animus: 'Animus',
-  kodan: 'Kodan',
-  sylvari: 'Sylvari',
-  norn: 'Norn',
-  skritt: 'Skritt',
-  drakan: 'Drakan',
-  quaggan: 'Quaggan',
-  hylek: 'Hylek',
-  magnus: 'Magnus',
-  oficiais: 'Oficiais',
-};
+import CabecalhoAncestralidade from './CabecalhoAncestralidade';
 
 function Stats({ tamanho, idade, pv, habilidades, idiomas, deslocamento }) {
   return (
@@ -3942,13 +3927,11 @@ const COMPONENTES = {
 };
 
 export default function TalentosDetalhe({ ancestralId, setPaginaAtual }) {
-  const nome = NOMES[ancestralId] || ancestralId;
   const Conteudo = COMPONENTES[ancestralId] || (() => <p>Ancestralidade não encontrada.</p>);
 
   return (
     <main className="pagina-site pagina-conteudo">
-      <button onClick={() => setPaginaAtual('talentos-habilidades')} className="botao-voltar">← Voltar aos Talentos</button>
-      <h1>{nome}</h1>
+      <CabecalhoAncestralidade ancestralId={ancestralId} setPaginaAtual={setPaginaAtual} talentos />
       <Conteudo />
     </main>
   );
