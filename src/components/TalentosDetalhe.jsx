@@ -1221,6 +1221,7 @@ function Asura() {
           1: <>
             <TalentoCard
               titulo="Bifurcação Elemental"
+              img="/images/asura/herancas/bifurcacao-elemental.jpg"
               tags="Asura · Elementalista · Combate · Sobrecarga"
               descricao="Você aprendeu a converter o excesso de atividade mental em uma concentração excepcional de energia elemental. Ao atingir seu limite de estabilidade, essa energia se propaga para além do ponto de impacto, manifestando-se em labaredas, fragmentos cristalinos ou arcos elétricos, conforme sua Hipótese Elemental."
               efeito={<>
@@ -1237,6 +1238,7 @@ function Asura() {
             />
             <TalentoCard
               titulo="Contraprova Elemental"
+              img="/images/asura/herancas/contraprova-elemental.jpg"
               tags="Asura · Elementalista · Conhecimento · Elemental"
               descricao="Uma hipótese somente permanece válida enquanto as evidências a sustentam. Sua capacidade de analisar as propriedades elementais de outras criaturas permite que você reformule rapidamente suas teorias e identifique maneiras mais eficientes de explorar suas vulnerabilidades."
               efeito={<>
@@ -1251,6 +1253,7 @@ function Asura() {
             />
             <TalentoCard
               titulo="Conservação de Energia"
+              img="/images/asura/herancas/conservacao-de-energia.jpg"
               tags="Asura · Elementalista · Invenção · Elemental"
               descricao="Seus estudos sobre a conservação de energia permitiram desenvolver pequenos cristais capazes de absorver, armazenar e reproduzir manifestações elementais. Embora relativamente estáveis, a ruptura deliberada de sua estrutura cristalina provoca uma liberação descontrolada da energia acumulada."
               efeito={<>
