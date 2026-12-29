@@ -1596,6 +1596,7 @@ function Asura() {
           1: <>
             <TalentoCard
               titulo="Condutor de Marionetes"
+              img="/images/asura/herancas/condutor-de-marionetes.jpg"
               tags="Asura · Confluente · Suporte · Sobrecarga"
               descricao="Sua mente é capaz de projetar filamentos psíquicos que se conectam ao sistema nervoso de outras criaturas. Como um titereiro conduzindo suas marionetes, você transmite impulsos capazes de coordenar movimentos, reflexos e até mesmo processos de conjuração. Cada filamento, entretanto, suporta uma única transmissão antes de se desfazer."
               efeito={<>
@@ -1628,6 +1629,7 @@ function Asura() {
             />
             <TalentoCard
               titulo="Memória Emprestada"
+              img="/images/asura/herancas/memoria-emprestada.jpg"
               tags="Asura · Confluente · Mental · Investigação"
               descricao="Sua capacidade de estabelecer conexões psíquicas permite que experiências inteiras atravessem a fronteira entre duas consciências. Através dessa ligação, você consegue compartilhar fragmentos de memória, permitindo que outra mente experimente acontecimentos através dos sentidos de quem os vivenciou."
               efeito={<>
@@ -1644,6 +1646,7 @@ function Asura() {
             />
             <TalentoCard
               titulo="Partilha Emocional"
+              img="/images/asura/herancas/partilha-emocional.jpg"
               tags="Asura · Confluente · Mental · Suporte"
               descricao="Sua percepção das emoções e perturbações que afligem outras consciências permite identificar padrões de sofrimento mental e fisiológico. Através de sua conexão psíquica, você consegue redistribuir essas perturbações entre as duas mentes, assumindo voluntariamente parte do sofrimento alheio."
               efeito={<>
@@ -1717,6 +1720,7 @@ function Asura() {
           1: <>
             <TalentoCard
               titulo="Geometria Instável"
+              img="/images/asura/herancas/geometria-instavel.jpg"
               tags="Asura · Telúrico · Controle · Sobrecarga"
               descricao="Sua compreensão das relações geométricas entre superfícies permite que você manipule temporariamente suas propriedades estruturais. Com uma breve projeção de energia arcana, você altera ângulos e inclinações do terreno, comprometendo o equilíbrio daqueles que o atravessam."
               efeito={<>
@@ -1735,6 +1739,7 @@ function Asura() {
             />
             <TalentoCard
               titulo="Sismografia"
+              img="/images/asura/herancas/sismografia.jpg"
               tags="Asura · Telúrico · Percepção · Exploração"
               descricao="Sua sensibilidade às vibrações que se propagam através da matéria permite que você interprete pequenas perturbações no ambiente ao seu redor. Ao refinar progressivamente essa percepção, sua mente consegue reconstruir tridimensionalmente espaços além do seu campo de visão e reconhecer manifestações mágicas através de barreiras físicas."
               efeito={<>
@@ -1754,6 +1759,7 @@ function Asura() {
             />
             <TalentoCard
               titulo="Engenharia de Sustentação"
+              img="/images/asura/herancas/engenharia-de-sustentacao.jpg"
               tags="Asura · Telúrico · Arquitetura · Invenção"
               descricao="Seus estudos sobre distribuição de cargas, resistência de materiais e geometria espacial permitiram aprimorar as fórmulas utilizadas na manifestação de suas estruturas arcanas. Incorporando princípios da antiga engenharia subterrânea dos Asura, você desenvolveu novas configurações capazes de solucionar problemas estruturais mais complexos."
               efeito={<>
